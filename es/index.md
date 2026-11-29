@@ -5,42 +5,44 @@ lang: es
 
 [English](/) | **Español**
 
-# Resumen de Granada - sábado 28 de noviembre de 2026
+# Resumen de Granada - domingo 29 de noviembre de 2026
 
-**De un vistazo:** El Metro de Granada está hoy en huelga total, según Granada Digital. España vota mañana, domingo 29 de noviembre, en unas elecciones generales. No se ha dispuesto de una previsión verificada de la AEMET para Granada.
+**De un vistazo:** España vota hoy en unas elecciones generales anticipadas y la provincia de Granada cuenta con 787.255 electores inscritos. El Granada CF recibe al Ceuta en Los Cármenes a las 14:00 h.
 
 ## Próximos eventos
 
-**Sábado 28 de noviembre**
-- **Salón del Vehículo de Ocasión** - Fermasa, Granada. Del 26 al 29 de noviembre. Más de 1.000 vehículos de segunda mano, con descuentos de hasta 5.000 euros. No se indican el horario ni el precio de la entrada. [Granada Digital](https://www.granadadigital.es/fermasa-feria-vehiculos-ocasion-2026/)
-- **Sima Granada - Cádiz** - Partido de liga de fútbol sala que supone el regreso del equipo granadino a la competición liguera, descrito como un encuentro exigente. No se indican el lugar ni la hora. [Granada Digital](https://www.granadadigital.es/sima-granada-cadiz-virgili-segunda-b-futbol-sala/)
-- **Traslados del Kerygma** - Cobertura en directo de 45 traslados de hermandades (33 a hombros y 12 sobre ruedas) a lo largo de cuatro itinerarios principales. Consulte el artículo para conocer los horarios de hoy. [Granada Digital](https://www.granadadigital.es/traslados-kerygma-2026-directo/)
+**Hoy, domingo 29 de noviembre**
+- **Granada CF - Ceuta** - Estadio Los Cármenes, 14:00 h. Jornada 16. Los visitantes, el Ceuta, son colistas con cinco puntos, según El Gol Digital. [El Gol Digital](https://www.elgoldigital.com/futbol/granada-cf/granada-ceuta-hoy-previa-pacheta-lobera-jornada-16)
+- **Primer día de la novena a la Inmaculada Concepción** - Monasterio de la Concepción, misa a las 12:00 h. El dato procede de una agenda cofrade, por lo que conviene tomar los horarios como provisionales. [Granada Cofrade](https://granadacofrade.zree.es/2026/11/hoy-domingo-29-de-noviembre/)
 
-**Domingo 29 de noviembre**
-- **Elecciones generales** - Los colegios cierran a las 20:00 h y se esperan resultados provisionales a partir de las 21:00 h aproximadamente. El resultado oficial definitivo no llegará hasta el escrutinio del voto exterior, el viernes 4 de diciembre. [The Local](https://www.thelocal.es/20261127/join-our-live-qa-as-spain-heads-for-pivotal-general-election)
-- **Salón del Vehículo de Ocasión** - Último día en Fermasa. [Granada Digital](https://www.granadadigital.es/fermasa-feria-vehiculos-ocasion-2026/)
+**Martes 1 y miércoles 2 de diciembre**
+- **Espectáculos de flamenco** - Teatro Flamenco Granada y Flamenco en Palacio, con programaciones que arrancan el 1 y el 2 de diciembre, entradas desde unos 17 euros. [Agenda Cultural de Andalucía](https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/planes-de-ocio/agenda-de-conciertos-en-granada-2026-programacion-y-entradas)
+
+**Viernes 4 de diciembre**
+- **Buenos Vientos (concierto homenaje)** - Sala Aliatar. [Sala Aliatar](https://aliatar.es/calendario)
+
+**Sábado 5 y domingo 6 de diciembre**
+- **Festival TIF** - Teatro Isabel la Católica. Programación de artes escénicas para niños, jóvenes y familias, con funciones ambos días. [Agenda Cultural de Andalucía](https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/actividades/teatro-en-granada)
+- **Día del Flamenco en Andalucía (5 de diciembre)** - Actuación gratuita de la Peña Flamenca Ilurquense. [Agenda Cultural de Andalucía](https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/planes-de-ocio/agenda-de-conciertos-en-granada-2026-programacion-y-entradas)
 
 ## Noticias locales
 
-- **Huelga del Metro de Granada** - Los trabajadores están en huelga total el viernes 27 y el sábado 28 de noviembre. La información de Granada Digital no quedó plenamente confirmada en la fuente. [Granada Digital](https://www.granadadigital.es/huelga-total-metro-granada-27-28-noviembre/)
-- **Claves de los traslados del Kerygma** - Los traslados de las hermandades se producen antes de un triduo previo a la reapertura de una iglesia. Coinciden con el encendido de las luces de Navidad, y una hermandad regresa a dos barrios. [Granada Digital](https://www.granadadigital.es/traslados-kerygma-granada-claves/)
-- **Ayudas por los terremotos** - La Junta ha ordenado un anticipo de 2,6 millones de euros al Ayuntamiento de Granada por los daños de los terremotos. El pago llega antes de que se resuelva la subvención definitiva. [Granada Digital](https://www.granadadigital.es/granada-anticipio-ayudas-terremotos-junta/)
-- **Ofensiva turística en México** - La Diputación lleva a cabo una campaña en Monterrey, Guadalajara y Ciudad de México dirigida a visitantes mexicanos de alto poder adquisitivo. [Granada Digital](https://www.granadadigital.es/turismo-mexicano-granada-campana/)
-- **José Coronado y Lorca** - El actor recuerda cómo empezó su carrera con la obra de Federico García Lorca. La entrevista guarda relación con el premio honorífico de los Premios Lorca. [Granada Digital](https://www.granadadigital.es/jose-coronado-granada-lorca/)
-- **Coro Rock y Memoria** - El coro, impulsado por la Fundación Miguel Ríos, ofrece un programa terapéutico y social para personas con deterioro cognitivo. [Granada Digital](https://www.granadadigital.es/rock-memoria-coro-superpoderes-musica/)
-- **El aljibe de la Alhambra** - Un reportaje sobre la historia, las leyendas y los datos poco conocidos de la cisterna. [Granada Digital](https://www.granadadigital.es/aljibe-alhambra-granada-secretos/)
-- **Filtración de datos de LaLiga** - Un ciberataque habría afectado a datos de aficionados del Granada CF. La fuente no lo confirmó del todo. [Granada Digital](https://www.granadadigital.es/laliga-ciberataque-datos-aficionados/)
+**Granada vota con un censo más amplio** - La provincia cuenta con 787.255 electores inscritos para las elecciones generales de hoy, 21.778 más que en 2023, según Granada Digital. [Granada Digital](https://www.granadadigital.es/elecciones-generales-granada-electores/)
+
+**Escaños en juego en la provincia** - Granada elige hasta siete diputados al Congreso y cuatro senadores, según Ahora Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/todos-los-resultados-de-las-elecciones-generales-2026-2/)
+
+**El Granada CF busca la victoria frente al colista de la liga** - El equipo de Pacheta recibe en Los Cármenes al Ceuta, que acumula siete derrotas consecutivas. [El Gol Digital](https://www.elgoldigital.com/futbol/granada-cf/granada-ceuta-hoy-previa-pacheta-lobera-jornada-16)
 
 ## Noticias nacionales
 
-- **Sánchez hace un último esfuerzo antes de las urnas** - El presidente del Gobierno, Pedro Sánchez, hizo campaña el último día, el 27 de noviembre, antes de las elecciones del domingo. Los sondeos sitúan al PP por delante, lo que probablemente desembocaría en un Parlamento sin mayorías en el que podría apoyarse en Vox. Los comicios se adelantaron después de que la derecha rechazara en octubre los decretos urgentes sobre vivienda. [The Local](https://www.thelocal.es/20261127/sanchez-makes-last-bid-to-beat-the-right-ahead-of-spanish-vote)
-- **Preguntas clave de las elecciones** - La última encuesta permitida (40dB, 23 de noviembre) situaba al PP en el 31,8 %, al PSOE en el 30,9 % y a Vox en torno al 17,3 %. Un Gobierno necesita 176 escaños en el Congreso. [The Local](https://www.thelocal.es/20261127/join-our-live-qa-as-spain-heads-for-pivotal-general-election)
-- **Márquez anuncia su retirada** - Marc Márquez anunció el 27 de noviembre en el circuito de Valencia que deja MotoGP tras 13 años. Tiene 33 años y se ha sometido a varias operaciones en el brazo derecho y el hombro. [The Local](https://www.thelocal.es/20261127/spains-motogp-legend-marquez-announces-surprise-retirement)
-- **Muertes de migrantes frente a Canarias** - Al menos ocho migrantes han muerto en aguas cercanas al archipiélago. [The Local](https://www.thelocal.es/20261127/at-least-8-migrants-die-off-spains-canary-islands)
-- **Hernández de Cos sucederá a Lagarde** - El español Hernández de Cos se dispone a asumir la presidencia del BCE. [The Local](https://www.thelocal.es/20261127/spains-hernandez-de-cos-to-succeed-lagarde-as-ecb-chief)
-- **Buque cargado de diésel volcado frente a Ibiza** - La embarcación será remolcada hasta puerto. [The Local](https://www.thelocal.es/20261127/capsized-ship-carrying-diesel-off-spains-ibiza-to-be-towed-to-port)
+**España vota en unas elecciones generales anticipadas** - Casi 36 millones de votantes están llamados a las urnas, además de 2,77 millones inscritos en el extranjero. Las encuestas apuntan a un gobierno de derechas como el resultado más probable. [Rappler](https://www.rappler.com/world/europe/spain-elections-updates-november-29-2026/)
+
+**La ultraderecha de Vox podría entrar en el Gobierno** - Bloomberg informa de que Vox está en camino de asumir un papel en el Ejecutivo. Un agregador de encuestas citado por World Today News proyecta entre 127 y 133 escaños para el PP y entre 63 y 80 para Vox, suficientes para sumar una mayoría conjunta de 176. [Bloomberg](https://bloomberg.com/news/articles/2026-11-29/spain-kicks-off-a-year-of-eu-elections-with-far-right-advancing) / [World Today News](https://www.world-today-news.com/spain-votes-in-early-election-signaling-potential-end-to-eight-years-of-rule/)
+
+**El futuro de Sánchez, en juego** - La votación decide si el presidente del Gobierno socialista conserva el poder tras ocho años. [The Leader](https://theleader.info/2026/11/29/spain-goes-to-the-polls-today-in-snap-general-election)
+
+**Previsto el regreso de Puigdemont** - Carles Puigdemont planea volver a España el 12 de diciembre, según la cobertura de Al Jazeera sobre España. [Al Jazeera](https://www.aljazeera.com/where/spain/)
 
 ## Conviene saber
 
-- Los servicios del Metro de Granada se ven afectados hoy por la huelga, así que conviene salir con tiempo de sobra o utilizar el autobús. [Granada Digital](https://www.granadadigital.es/huelga-total-metro-granada-27-28-noviembre/)
-- Mañana cabe esperar cierres por la jornada electoral y colas en los colegios electorales, que cerrarán a las 20:00 h. [The Local](https://www.thelocal.es/20261127/join-our-live-qa-as-spain-heads-for-pivotal-general-election)
+- **Resultados electorales:** El Ministerio del Interior y medios locales como Ahora Granada publicarán los resultados oficiales provinciales durante la noche electoral. [Ahora Granada](https://www.ahoragranada.com/noticias/resultados-de-las-elecciones-generales-2026-en-la-provincia-de-granada/)

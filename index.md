@@ -5,42 +5,44 @@ lang: en
 
 **English** | [Español](/es/)
 
-# Granada Briefing - Saturday 28 November 2026
+# Granada Briefing - Sunday 29 November 2026
 
-**Today at a glance:** The Metro de Granada is on a full strike today, according to Granada Digital. Spain votes tomorrow, Sunday 29 November, in a general election. No verified AEMET forecast was available for Granada.
+**Today at a glance:** Spain votes in a snap general election today, and Granada province has 787,255 registered voters. Granada CF host Ceuta at Los Cármenes at 14:00.
 
 ## Upcoming happenings
 
-**Saturday 28 November**
-- **Salón del Vehículo de Ocasión** - Fermasa, Granada. Runs 26-29 November. Over 1,000 used vehicles, with discounts of up to 5,000 euros. Time and entry price not stated. [Granada Digital](https://www.granadadigital.es/fermasa-feria-vehiculos-ocasion-2026/)
-- **Sima Granada vs Cádiz** - Futsal league match marking the Granada side's return to league play, described as a demanding fixture. Venue and time not stated. [Granada Digital](https://www.granadadigital.es/sima-granada-cadiz-virgili-segunda-b-futbol-sala/)
-- **Kerygma processions** - Live coverage of 45 brotherhood transfers (33 on shoulders, 12 on carts) across four main routes. Check the article for today's timings. [Granada Digital](https://www.granadadigital.es/traslados-kerygma-2026-directo/)
+**Today, Sunday 29 November**
+- **Granada CF v Ceuta** - Estadio Los Cármenes, 14:00. Matchday 16. Visitors Ceuta are bottom of the table with five points, according to El Gol Digital. [El Gol Digital](https://www.elgoldigital.com/futbol/granada-cf/granada-ceuta-hoy-previa-pacheta-lobera-jornada-16)
+- **First day of the novena to the Inmaculada Concepción** - Monasterio de la Concepción, Mass at 12:00. The listing is from a confraternity agenda, so timings are best treated as provisional. [Granada Cofrade](https://granadacofrade.zree.es/2026/11/hoy-domingo-29-de-noviembre/)
 
-**Sunday 29 November**
-- **General election** - Polls close at 8pm, with provisional results expected from about 9pm. The full official result waits for the overseas-vote count on Friday 4 December. [The Local](https://www.thelocal.es/20261127/join-our-live-qa-as-spain-heads-for-pivotal-general-election)
-- **Salón del Vehículo de Ocasión** - Final day at Fermasa. [Granada Digital](https://www.granadadigital.es/fermasa-feria-vehiculos-ocasion-2026/)
+**Tuesday 1 and Wednesday 2 December**
+- **Flamenco shows** - Teatro Flamenco Granada and Flamenco en Palacio, programmes starting 1 and 2 December, tickets from about 17 euros. [Agenda Cultural de Andalucía](https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/planes-de-ocio/agenda-de-conciertos-en-granada-2026-programacion-y-entradas)
+
+**Friday 4 December**
+- **Buenos Vientos (tribute concert)** - Sala Aliatar. [Sala Aliatar](https://aliatar.es/calendario)
+
+**Saturday 5 and Sunday 6 December**
+- **Festival TIF** - Teatro Isabel la Católica. Performing arts programme for children, young people and families, with shows on both days. [Agenda Cultural de Andalucía](https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/actividades/teatro-en-granada)
+- **Día del Flamenco en Andalucía (5 December)** - Free performance by the Peña Flamenca Ilurquense. [Agenda Cultural de Andalucía](https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/planes-de-ocio/agenda-de-conciertos-en-granada-2026-programacion-y-entradas)
 
 ## Local news
 
-- **Metro de Granada strike** - Workers are on a full strike on Friday 27 and Saturday 28 November. Granada Digital's report was not fully confirmed in the source. [Granada Digital](https://www.granadadigital.es/huelga-total-metro-granada-27-28-noviembre/)
-- **Kerygma transfers explained** - The brotherhood transfers come ahead of a triduum before a church reopens. They coincide with the Christmas lights, and one brotherhood returns to two neighbourhoods. [Granada Digital](https://www.granadadigital.es/traslados-kerygma-granada-claves/)
-- **Earthquake aid** - The Junta has ordered an advance payment of 2.6 million euros to Granada city for earthquake damage. It comes before the final grant is resolved. [Granada Digital](https://www.granadadigital.es/granada-anticipio-ayudas-terremotos-junta/)
-- **Mexican tourism push** - The Diputación is running a campaign in Monterrey, Guadalajara and Mexico City. It targets high-spending Mexican visitors. [Granada Digital](https://www.granadadigital.es/turismo-mexicano-granada-campana/)
-- **José Coronado and Lorca** - The actor recalls starting his career with Federico García Lorca's work. The interview ties to the Lorca Awards honorary prize. [Granada Digital](https://www.granadadigital.es/jose-coronado-granada-lorca/)
-- **Rock y Memoria choir** - The choir, run by the Fundación Miguel Ríos, offers a therapeutic and social programme for people with cognitive decline. [Granada Digital](https://www.granadadigital.es/rock-memoria-coro-superpoderes-musica/)
-- **Aljibe of the Alhambra** - A feature on the cistern's history, legends and little-known facts. [Granada Digital](https://www.granadadigital.es/aljibe-alhambra-granada-secretos/)
-- **LaLiga data breach** - A cyberattack reportedly affected data of Granada CF fans. This was not fully confirmed in the source. [Granada Digital](https://www.granadadigital.es/laliga-ciberataque-datos-aficionados/)
+**Granada votes with a larger electorate** - The province has 787,255 registered voters for today's general election, 21,778 more than in 2023, according to Granada Digital. [Granada Digital](https://www.granadadigital.es/elecciones-generales-granada-electores/)
+
+**Seats at stake in the province** - Granada elects up to seven deputies to the Congreso and four senators, according to Ahora Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/todos-los-resultados-de-las-elecciones-generales-2026-2/)
+
+**Granada CF seek a win against the league's last-placed side** - Pacheta's team host Ceuta, who have lost seven in a row, at Los Cármenes. [El Gol Digital](https://www.elgoldigital.com/futbol/granada-cf/granada-ceuta-hoy-previa-pacheta-lobera-jornada-16)
 
 ## National news
 
-- **Sánchez makes final push before vote** - Prime Minister Pedro Sánchez campaigned on the last day, 27 November, before Sunday's election. Polls put the PP ahead, likely leading to a hung parliament in which it could rely on Vox. The vote was called early after the right rejected urgent housing decrees in October. [The Local](https://www.thelocal.es/20261127/sanchez-makes-last-bid-to-beat-the-right-ahead-of-spanish-vote)
-- **Election key questions** - The latest permitted poll (40dB, 23 November) had the PP at 31.8 percent, the PSOE at 30.9 percent and Vox at about 17.3 percent. A government needs 176 seats in Congress. [The Local](https://www.thelocal.es/20261127/join-our-live-qa-as-spain-heads-for-pivotal-general-election)
-- **Márquez announces retirement** - Marc Márquez said at the Valencia circuit on 27 November that he is leaving MotoGP after 13 years. He is 33 and has had multiple right-arm and shoulder surgeries. [The Local](https://www.thelocal.es/20261127/spains-motogp-legend-marquez-announces-surprise-retirement)
-- **Migrant deaths off the Canary Islands** - At least eight migrants have died in waters off the archipelago. [The Local](https://www.thelocal.es/20261127/at-least-8-migrants-die-off-spains-canary-islands)
-- **Hernández de Cos to succeed Lagarde** - Spain's Hernández de Cos is set to take over as ECB chief. [The Local](https://www.thelocal.es/20261127/spains-hernandez-de-cos-to-succeed-lagarde-as-ecb-chief)
-- **Capsized diesel ship off Ibiza** - The vessel is to be towed to port. [The Local](https://www.thelocal.es/20261127/capsized-ship-carrying-diesel-off-spains-ibiza-to-be-towed-to-port)
+**Spain votes in a snap general election** - Almost 36 million voters are eligible, plus 2.77 million registered abroad. Polls point to a right-wing government as the most likely outcome. [Rappler](https://www.rappler.com/world/europe/spain-elections-updates-november-29-2026/)
+
+**Far-right Vox could enter government** - Bloomberg reports that Vox is on track for a government role. One poll aggregation cited by World Today News projects the PP at 127-133 seats and Vox at 63-80, enough for a combined majority of 176. [Bloomberg](https://bloomberg.com/news/articles/2026-11-29/spain-kicks-off-a-year-of-eu-elections-with-far-right-advancing) / [World Today News](https://www.world-today-news.com/spain-votes-in-early-election-signaling-potential-end-to-eight-years-of-rule/)
+
+**Sánchez's future at stake** - The vote decides whether the Socialist prime minister keeps power after eight years. [The Leader](https://theleader.info/2026/11/29/spain-goes-to-the-polls-today-in-snap-general-election)
+
+**Puigdemont return planned** - Carles Puigdemont is planning to return to Spain on 12 December, according to Al Jazeera's Spain coverage. [Al Jazeera](https://www.aljazeera.com/where/spain/)
 
 ## Good to know
 
-- Metro de Granada services are affected by the strike today, so allow extra time or use buses. [Granada Digital](https://www.granadadigital.es/huelga-total-metro-granada-27-28-noviembre/)
-- Expect election-day closures and queues at polling stations tomorrow, with polls closing at 8pm. [The Local](https://www.thelocal.es/20261127/join-our-live-qa-as-spain-heads-for-pivotal-general-election)
+- **Election results:** Official provincial results will be published on election night by the Ministry of the Interior and local outlets such as Ahora Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/resultados-de-las-elecciones-generales-2026-en-la-provincia-de-granada/)
