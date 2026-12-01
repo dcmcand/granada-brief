@@ -5,55 +5,52 @@ lang: es
 
 [English](/) | **Español**
 
-# Resumen de Granada - lunes 30 de noviembre de 2026
+# Resumen de Granada - martes 1 de diciembre de 2026
 
-**De un vistazo:** Cielo despejado y tiempo seco en la ciudad de Granada, con una máxima de 16 °C y una mínima helada de en torno a -1 °C, según la AEMET. No hay avisos activos en la cuenca del Genil. Vientos flojos del nordeste.
+**De un vistazo:** Cielo despejado y tiempo seco en Granada, con una mínima de -2 °C y una máxima de 16 °C, según la AEMET. No se prevén lluvias al menos hasta el lunes 7 de diciembre y no hay avisos meteorológicos en la zona de la cuenca del Genil. Se espera una fuerte helada esta mañana.
 
 ## Próximos eventos
 
-**Lunes 30 de noviembre**
-- **Presentación de la candidatura de Granada a Capital Europea de la Cultura 2031** - Madrid, hoy. Granada presenta su candidatura ante el comité internacional de selección. Hora sin confirmar. [Motril Digital](https://www.motrildigital.news/granada-defiende-este-lunes-en-madrid-su-candidatura-a-capital-europea-de-la-cultura-2031-ante-el-comite-internacional)
+Los locales, los horarios y los precios no figuraban en las páginas del patronato de turismo salvo que se indique lo contrario. Conviene confirmarlos con los organizadores o con las taquillas.
 
-**Martes 1 de diciembre**
-- **Belén Monumental de Huétor Tájar** - Huétor Tájar (provincia), del 1 de diciembre al 6 de enero. Gran belén. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/bel%C3%A9n-monumental-sostenible-de-hu%C3%A9tor-t%C3%A1jar)
+**Hoy, martes 1 de diciembre**
+- **Belén Monumental Sostenible de Huétor Tájar** - Huétor Tájar (provincia), hasta el 6 de enero. Un belén de grandes dimensiones. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/bel%C3%A9n-monumental-sostenible-de-hu%C3%A9tor-t%C3%A1jar)
+- **Patrimonio Flamenco. La Chumbera - El Sacromonte** - Granada, en curso hasta el 12 de diciembre. Un programa sobre el patrimonio flamenco en el Sacromonte. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/patrimonio-flamenco-la-chumbera-el-sacromonte_2026)
+- **Los palacios reales de la Alhambra** - Granada, en curso hasta el 17 de enero de 2027. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/los-palacios-reales-de-la-alhambra)
 
 **Miércoles 2 de diciembre**
-- **Mercados Navideños de Granada** - Granada, del 2 de diciembre al 6 de enero. Mercadillos navideños; no se indican ubicación ni horarios. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
-- **Inverland Navidad 2026** - Granada, del 2 de diciembre al 7 de enero. Atracción navideña de temporada; no se indican detalles. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/inverland-navidad-2025)
+- **Mercados Navideños de Granada** - Granada, abren el 2 de diciembre y siguen hasta el 6 de enero. Mercadillos navideños. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
+- **Inverland Navidad 2026** - Granada, del 2 de diciembre al 7 de enero. Una atracción navideña. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/inverland-navidad-2025)
 
 **Jueves 3 de diciembre**
-- **Flamenco García Lorca** - Granada, del 3 de diciembre al 28 de febrero. Programación de flamenco durante todo el invierno; no se indican horarios ni precios. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/flamenco-garc%C3%ADa-lorca)
+- **Flamenco García Lorca** - Granada, comienza el 3 de diciembre y se prolonga hasta el 28 de febrero de 2027. Una temporada de flamenco con Lorca como hilo conductor. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/flamenco-garc%C3%ADa-lorca)
+- **Fallo sobre la Capital Europea de la Cultura 2031** - Granada conocerá si se impone a Cáceres, Oviedo y Las Palmas, según Granada Digital. [Granada Digital](https://www.granadadigital.es/hoja-ruta-granada-capital-europea-cultura-2031/)
 
 **Viernes 4 de diciembre**
-- **La Bella y la Bestia - El Musical** - Granada. Musical teatral; no se indican lugar ni hora. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/la-bella-y-la-bestia-el-musical)
-- **La Boda de Luis Alonso, Cía Teatro Lírico Andaluz** - Granada. Representación de zarzuela; no se indican lugar ni hora. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/la-boda-de-luis-alonso-c%C3%ADa-teatro-l%C3%ADrico-andaluz)
-- **Encendido de las luces de Navidad de Motril y 'Motrilandia'** - Motril. Se prevén más de 100 actividades en la programación navideña. [Motril Digital](https://www.motrildigital.news/motril-encendera-la-navidad-el-4-de-diciembre-con-mas-de-100-actividades-y-la-inauguracion-de-motrilandia)
-
-**En curso**
-- **Patrimonio Flamenco, La Chumbera - El Sacromonte** - Granada, hasta el 12 de diciembre. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/patrimonio-flamenco-la-chumbera-el-sacromonte_2026)
-- **Los palacios reales de la Alhambra** - Granada, hasta el 17 de enero. Exposición. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/los-palacios-reales-de-la-alhambra)
+- **La Bella y la Bestia - El Musical** - Granada, función única. Musical de teatro. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/la-bella-y-la-bestia-el-musical)
+- **La Boda de Luis Alonso** - Granada, Compañía Teatro Lírico Andaluz. Una producción de zarzuela. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/la-boda-de-luis-alonso-c%C3%ADa-teatro-l%C3%ADrico-andaluz)
 
 ## Noticias locales
 
-- **El PP gana en la provincia de Granada y Vox suma un segundo diputado** - El PP mantuvo sus tres escaños y el PSOE conservó su posición. Vox subió a dos escaños con más del 20 % de los votos, y Adelante Andalucía se quedó sin escaño. [Canal Sur](https://www.canalsur.es/noticias/andalucia/granada/pp-mantiene-tres-escanos-granada_1_1457411.html)
-- **El PP supera al PSOE en más de 15 puntos en la ciudad de Granada** - El resultado confirma la clara ventaja del PP en la capital. [Motril Digital](https://www.motrildigital.news/el-pp-gana-con-claridad-en-granada-capital-y-aventaja-al-psoe-en-mas-de-15-puntos)
-- **Resultados en la Costa: el PP gana en Motril y Almuñécar, y Vox se impone en Albuñol** - El PSOE conservó sus principales feudos. Vox ganó en Albuñol, localidad natal del candidato socialista por Granada y alcalde del municipio. [Granada Digital](https://www.granadadigital.es/29n-resultados-elecciones-generales-costa-granada/)
-- **Un apagón afecta a un colegio electoral del distrito Norte de Granada** - Los votantes de un colegio electoral de la Casería de Montijo usaron las linternas del móvil el día de las elecciones tras un corte de luz. [Granada Digital](https://www.granadadigital.es/apagon-distrito-norte-colegio-electoral/)
-- **Terremoto de magnitud 3,8 cerca de Moraleda de Zafayona** - El seísmo se produjo el sábado a las 12:45 h, a 11 km de profundidad. Se sintió desde Loja hasta Vélez-Málaga. [Canal Sur](https://www.canalsur.es/noticias/andalucia/granada/terremoto-3-8-moraleda-zafayona_1_1456993.html)
-- **Muere un camionero en un accidente en Albolote** - Un camión chocó contra un turismo en la GR-30. [Ahora Granada](https://www.ahoragranada.com/noticias/muere-un-camionero-tras-colisionar-contra-un-turismo-en-albolote/)
-- **Tres registros destapan casi 1.000 plantas de marihuana en Granada** - Se detuvo a dos personas y se identificó a una tercera. También se descubrió un punto de venta de droga. [Ahora Granada](https://www.ahoragranada.com/noticias/tres-registros-en-granada-destapan-casi-1-000-plantas-de-marihuana-y-un-punto-de-venta-de-droga/)
-- **El informe de Hacienda allana el camino al presupuesto de 2027 de Granada** - Las ordenanzas fiscales de la ciudad se aprobaron en el pleno del viernes. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-recibe-el-informe-favorable-de-hacienda-para-avanzar-en-el-presupuesto-de-2027/)
+- **La candidatura de Granada 2031 defiende su proyecto por última vez en Madrid** - Instituciones de distintos sectores han respaldado la candidatura a Capital Europea de la Cultura 2031 tras su defensa final ante el comité internacional de expertos. El resultado se conocerá el jueves. [Granada Digital](https://www.granadadigital.es/granada-2031-apoyos-defensa-madrid/)
+- **Los granadinos respaldan la candidatura 2031, según una encuesta universitaria** - Más de ocho de cada diez vecinos conocen el proyecto y quienes lo valoran le dan una nota media de 8,16 sobre 10. [Granada Digital](https://www.granadadigital.es/granada-2031-respaldo-ciudadano-candidatura/)
+- **Cientos de personas se manifiestan en Granada tras las elecciones del 29N** - Los manifestantes recorrieron el centro de la ciudad bajo el lema «Contra la reacción y el fascismo, lucha de clases». [Granada Digital](https://www.granadadigital.es/manifestacion-granada-elecciones-29n/)
+- **El PSOE gana en más municipios que el PP en la provincia de Granada** - En los resultados del 29N pueblo a pueblo, el PSOE se impuso en el mayor número de municipios y Vox ganó en uno. [Ahora Granada](https://www.ahoragranada.com/noticias/los-resultados-del-29n-pueblo-a-pueblo-de-granada-el-psoe-gana-en-mas-municipios-que-el-pp-y-vox-en-uno/)
+- **La Junta destina 1,8 millones de euros a reparar 15 iglesias dañadas por los terremotos** - La partida cubre obras de urgencia, estudios técnicos y rehabilitación en la capital y en varios municipios más. [Granada Digital](https://www.granadadigital.es/junta-ayudas-economicas-reparaciones-iglesias/)
+- **Continúa la búsqueda de una menor de 14 años desaparecida desde el 24 de noviembre** - El centro nacional de personas desaparecidas pide colaboración para localizar a la joven en Granada. [Granada Digital](https://www.granadadigital.es/menor-desaparecida-granada-capital/)
+- **Los padres del autor de los disparos en la Zona Norte se entregan** - Los padres del hombre que disparó a dos mujeres se han presentado en los juzgados. Ambos están investigados por encubrimiento y cooperación necesaria. [Granada Digital](https://www.granadadigital.es/padres-hombre-disparo-mujeres-granada-tribunales/)
+- **Desmantelados tres pisos con 1.000 plantas de marihuana en el distrito Norte** - La operación se saldó con dos detenidos y destapó enganches ilegales a la red eléctrica. [Granada Digital](https://www.granadadigital.es/pisos-granada-marihuana-punto-droga/)
 
 ## Noticias nacionales
 
-- **Sánchez dimite como líder del PSOE** - No recogerá su acta de diputado en el Congreso. Una gestora dirigirá el partido hasta las elecciones municipales y autonómicas de 2027. [The Local](https://www.thelocal.es/20261130/sanchez-resigns-as-spains-socialist-leader-after-election-loss)
-- **PP y Vox suman mayoría absoluta** - Feijóo afirma que intentará «gobernar para todos los españoles». El líder de Vox, Abascal, ha exigido «prioridad nacional, remigración y bajadas de impuestos» y no ha aclarado si pedirá carteras en el Gobierno. [Infobae](https://www.infobae.com/espana/2026/11/29/pp-y-vox-suman-mayoria-absoluta-tras-un-participacion-historica-y-podran-formar-gobierno-mientras-pedro-sanchez-deja-en-el-aire-su-futuro/)
-- **El calendario de Feijóo hasta la investidura** - El Rey abrirá la ronda de consultas y Feijóo podría ser presidente del Gobierno a finales de enero. Las nuevas Cortes se constituirán previsiblemente el 23 de diciembre. [Infobae](https://www.infobae.com/espana/2026/11/30/el-calendario-de-feijoo-hasta-la-investidura-con-la-navidad-de-por-medio-el-rey-abrira-consultas-y-podra-ser-presidente-del-gobierno-a-finales-de-enero/)
-- **El PNV sugiere la abstención del PSOE** - El partido vasco propone que el PSOE de Sánchez se abstenga para que Feijóo pueda gobernar sin Vox. [elDiario.es](https://www.eldiario.es/euskadi/pnv-pide-abstencion-sanchez-permita-nunez-feijoo-gobernar-vox_1_13704839.html)
-- **Adelante Andalucía logra cuatro escaños; IU pierde los suyos en Andalucía** - El resultado redibuja la izquierda en Andalucía. [elDiario.es](https://www.eldiario.es/andalucia/adelante-andalucia-rentabiliza-caida-izquierda-tradicional-e-irrumpe-congreso-cuatro-diputados_1_13703140.html)
-- **Las hijas de Zapatero declaran en el caso Plus Ultra** - Una de ellas aseguró que realizó trabajos reales de maquetación para las empresas implicadas. Declaró ante la Audiencia Nacional. [Público](https://www.publico.es/politica/tribunales/hijas-zapatero-llegan-audiencia-nacional-declarar-caso-plus-ultra.html)
+- **La derecha gana las elecciones generales en España** - Las votaciones del 29 de noviembre llevan al país hacia la derecha, y los analistas sopesan hasta dónde puede llegar el nuevo Gobierno. [The Local](https://www.thelocal.es/20261130/spain-swings-right-but-how-far-right-will-it-go)
+- **Sánchez dimite como líder socialista tras la derrota** - Pedro Sánchez ha dejado la secretaría general del PSOE tras perder las elecciones. [The Local](https://www.thelocal.es/20261130/sanchez-resigns-as-spains-socialist-leader-after-election-loss)
+- **Se espera que Feijóo sea el próximo presidente del Gobierno** - El líder conservador es el candidato más probable a presidir el Gobierno, y The Local ha publicado un perfil suyo. [The Local](https://www.thelocal.es/20261130/feijoo-the-reserved-conservative-likely-to-be-spains-new-pm)
+- **Qué ocurre ahora tras la victoria de la derecha** - Un explicativo sobre los pasos hacia la formación de Gobierno. [The Local](https://www.thelocal.es/20261130/what-happens-next-after-spains-right-wing-wins-the-general-election)
+- **Los líderes extranjeros reaccionan al resultado** - Dirigentes de todo el mundo han reaccionado a la victoria de la derecha española, y un titular cita «Great news». [The Local](https://www.thelocal.es/20261130/great-news-how-world-leaders-reacted-to-the-spanish-rights-election-win)
+- **Hoy en España** - El resumen diario recoge un robo en la abadía de Montserrat, en Barcelona, y la petición de Feijóo de «respeto» ante la dimisión de Sánchez. [The Local](https://www.thelocal.es/20261201/today-in-spain-a-roundup-of-the-latest-news-on-tuesday-107)
 
 ## Conviene saber
 
-- **Prohibidos los vapeadores con sabores** - España ha prohibido oficialmente los productos de vapeo con sabores y ha limitado las bolsas de nicotina, según Infobae. [Infobae](https://www.infobae.com/espana/2026/11/30/ya-es-oficial-espana-prohibe-los-vapeadores-de-sabores-y-limita-las-bolsas-de-nicotina/)
-- **El euríbor sube al 3,31 % en noviembre** - Se calcula que la hipoteca media costará unos 1.240 euros más al año. [Infobae](https://www.infobae.com/espana/2026/11/29/mas-madera-para-el-euribor-sube-en-noviembre-al-331-y-eleva-en-1240-euros-anuales-el-coste-medio-de-las-hipotecas-tras-dispararse-un-49-en-un-ano/)
+- **Puente festivo:** El domingo 6 de diciembre es el Día de la Constitución, así que cabe esperar cierres y servicios reducidos en torno al fin de semana. En las fuentes consultadas no consta que el lunes 7 de diciembre sea festivo.
+- **Sentencia sobre el SAS:** Una sentencia obliga al Servicio Andaluz de Salud (SAS) a computar las vacaciones no disfrutadas como tiempo trabajado, según Ahora Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/una-sentencia-obliga-al-sas-a-reconocer-las-vacaciones-no-disfrutadas-como-tiempo-trabajado-en-granada/)
