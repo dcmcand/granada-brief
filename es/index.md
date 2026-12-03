@@ -5,52 +5,49 @@ lang: es
 
 [English](/) | **Español**
 
-# Resumen de Granada - miércoles 2 de diciembre de 2026
+# Resumen de Granada - jueves 3 de diciembre de 2026
 
-**De un vistazo:** Cielos despejados y tiempo seco en Granada, con una mínima de 0 °C y una máxima de 17 °C, y sin avisos de la AEMET. No se esperan lluvias en los próximos días. Esta tarde se encienden en Puerta Real las luces de Navidad de la ciudad.
+**De un vistazo:** Jornada seca y templada en Granada, con una máxima prevista de 18 °C y una mínima de 4 °C, y sin lluvia prevista hasta el domingo, según la AEMET. El martes 8 de diciembre (Inmaculada) es festivo y el domingo 6 de diciembre se celebra el Día de la Constitución. Hoy está previsto el anuncio de la Capital Europea de la Cultura 2031.
 
 ## Próximos eventos
 
-**Miércoles 2 de diciembre**
-- **Encendido del alumbrado navideño** - Puerta Real. Granada inaugura la Navidad con un nuevo espectáculo; la fuente no confirmaba la hora exacta. [Granada Digital](https://www.granadadigital.es/granada-enciende-navidad-alumbrado/)
-- **Almería - Granada CF (Copa del Rey)** - 20:00 h, retransmitido por Canal Sur. [Canal Sur](https://www.canalsur.es/noticias/deportes/futbol/almeria-vs-granada-copa-juega_1_1458056.html)
-- **Mercados Navideños de Granada** - Ciudad de Granada, del 2 de diciembre al 6 de enero. No se indicaban ubicación, horarios ni precios. [Turgranada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
-- **Inverland Navidad 2026** - Granada, del 2 de diciembre al 7 de enero. [Turgranada](https://www.turgranada.es/es/eventos/inverland-navidad-2025)
-
 **Jueves 3 de diciembre**
-- **Fallo de Granada 2031** - Se espera la decisión sobre la Capital Europea de la Cultura 2031 tras la reunión del panel de expertos el 2 de diciembre. [Granada Digital](https://www.granadadigital.es/granada-2031-panel-expertos-decision/)
-- **Flamenco García Lorca** - Granada, temporada del 3 de diciembre al 28 de febrero. No se indicaban lugar, horarios ni precios. [Turgranada](https://www.turgranada.es/es/eventos/flamenco-garc%C3%ADa-lorca)
+- **Concentración para el anuncio de Granada 2031** - Plaza del Carmen, a partir de las 12:30 h. El Ayuntamiento ha convocado una concentración abierta para seguir el anuncio del ministro de Cultura sobre la Capital Europea de la Cultura 2031. Las candidatas son Granada, Cáceres, Oviedo y Las Palmas. [Granada Digital](https://www.granadadigital.es/granada-2031-anuncio-plaza-carmen/)
+- **Encendido del alumbrado navideño de Otura** - Otura, hora por confirmar. El municipio enciende este jueves su alumbrado de Navidad. [Granada Digital](https://www.granadadigital.es/otura-encendido-alumbrado-navidad/)
 
 **Viernes 4 de diciembre**
-- **La Bella y la Bestia - El Musical** - Granada. No se indicaban lugar ni hora. [Turgranada](https://www.turgranada.es/es/eventos/la-bella-y-la-bestia-el-musical)
-- **La Boda de Luis Alonso (Cía Teatro Lírico Andaluz)** - Granada. No se indicaban lugar ni hora. [Turgranada](https://www.turgranada.es/es/eventos/la-boda-de-luis-alonso-c%C3%ADa-teatro-l%C3%ADrico-andaluz)
+- **La Bella y la Bestia - El Musical** - Granada, lugar y hora por confirmar. Programado para el 4 de diciembre. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/la-bella-y-la-bestia-el-musical)
+- **La Boda de Luis Alonso (Cía Teatro Lírico Andaluz)** - Granada, lugar y hora por confirmar. Zarzuela programada para el 4 de diciembre. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/la-boda-de-luis-alonso-c%C3%ADa-teatro-l%C3%ADrico-andaluz)
 
-**En curso**
-- **Patrimonio Flamenco, La Chumbera - El Sacromonte** - Hasta el 12 de diciembre. [Turgranada](https://www.turgranada.es/es/eventos/patrimonio-flamenco-la-chumbera-el-sacromonte_2026)
-- **Los palacios reales de la Alhambra** - Exposición abierta hasta el 17 de enero. [Turgranada](https://www.turgranada.es/es/eventos/los-palacios-reales-de-la-alhambra)
+**Durante el puente (del 4 al 8 de diciembre)**
+- **Planes navideños en la Costa Tropical** - Mercadillos de artesanía en La Herradura y Castell de Ferro, una zambomba en Almuñécar y el inicio del Tren del Patrimonio en Motril. [Granada Digital](https://www.granadadigital.es/navidad-planes-puente-diciembre-costa-granada/)
+
+**Durante toda la semana**
+- **Mercados Navideños de Granada** - Granada, hasta el 6 de enero. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
+- **Videomapping navideño** - Granada, hasta el 6 de enero. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
+- **Patrimonio Flamenco: La Chumbera, Sacromonte** - Sacromonte, hasta el 12 de diciembre. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/patrimonio-flamenco-la-chumbera-el-sacromonte_2026)
 
 ## Noticias locales
 
-- **Granada defiende en Madrid su candidatura para 2031** - Granada presentó su defensa final ante los evaluadores del título de Capital Europea de la Cultura 2031, apoyándose en su proyección internacional y en Lorca. [Canal Sur](https://www.canalsur.es/noticias/andalucia/granada/granada-apela-duende-lorca-defensa_1_1457788.html)
-- **Desmantelada una red de marihuana en Ogíjares** - La Policía desarticuló un grupo que enviaba marihuana a Portugal, con tres detenidos y unos 70 kg incautados. [Granada Digital](https://www.granadadigital.es/grupo-marihuana-ogijares-portugal/)
-- **Reabre la avenida de Don Bosco** - Se ha reabierto el primer tramo de la avenida tras unas obras que comenzaron en abril. [Granada Digital](https://www.granadadigital.es/reabre-primer-tramo-avenida-don-bosco/)
-- **Trenes Granada-Sevilla** - Según las informaciones, se ha restablecido el servicio ferroviario entre Granada y Sevilla. Esta noticia tiene un menor grado de fiabilidad. [Granada Digital](https://www.granadadigital.es/trenes-granada-sevilla-circulacion/)
-- **Terremotos en el Poniente** - Dos nuevos temblores en el oeste de la provincia de Granada han aumentado la inquietud tras varios días de actividad sísmica. [Motril Digital](https://www.motrildigital.news/granada-dos-nuevos-seismos-en-el-poniente-de-granada-elevan-la-inquietud-tras-varios-dias-de-actividad-sismica)
-- **Se restaurarán monumentos tras los terremotos** - La Catedral, la Capilla Real, la Cartuja y la Basílica de las Angustias figuran entre los monumentos que serán rehabilitados. [Motril Digital](https://www.motrildigital.news/granada-la-catedral-la-capilla-real-la-cartuja-y-la-basilica-de-las-angustias-entre-los-monumentos-que-seran-rehabilitados-tras-los-terremotos)
-- **Sierra Nevada abre el telesilla Emile Allais** - La estación ha reactivado el esquí, con un aforo de 1.800 esquiadores. [Ahora Granada](https://www.ahoragranada.com/noticias/sierra-nevada-reactiva-el-esqui-con-la-apertura-del-telesilla-emile-allais/)
-- **Detectores de humo para mayores** - Los bomberos de la provincia instalarán 500 detectores en los domicilios de personas mayores. [Granada Digital](https://www.granadadigital.es/detectores-humo-mayores-diputacion/)
-- **Podemos toca fondo en Granada tras 12 años** - El partido obtuvo su peor resultado en doce años en las elecciones generales del 29 de noviembre. [Ahora Granada](https://www.ahoragranada.com/noticias/podemos-toca-fondo-en-granada-con-el-peor-resultado-en-doce-anos/)
+- **Granada aguarda la decisión sobre la Capital de la Cultura 2031** - Hoy el ministro de Cultura anunciará cuál de las cuatro ciudades se hace con el título, tras más de una década de trabajo en la candidatura granadina. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-a-un-paso-del-sueno-europeo/)
+- **Granada enciende las luces de Navidad** - El espectáculo tuvo lugar en Puerta Real y Ganivet, con la candidatura al título de 2031 como temática. El alumbrado cuenta con más de 2,7 millones de luces. [Motril Digital](https://www.motrildigital.news/granada-mas-de-27-millones-de-luces-iluminan-ya-la-navidad-en-la-ciudad-de-la-alhambra)
+- **Posible nueva serie sísmica en el Poniente** - Se han registrado más de 30 temblores, el mayor de ellos un terremoto de magnitud 3,8 cerca de Salar el sábado. [Granada Digital](https://www.granadadigital.es/serie-sismica-terremotos-poniente-granada/)
+- **El Granada CF venció 0-2 al Almería en la Copa del Rey** - Arnaiz marcó los dos goles en una actuación sólida del equipo suplente frente al líder de Segunda División. [Granada Digital](https://www.granadadigital.es/arnaiz-granada-sueno-copa-almeria/)
+- **El paro, en su nivel más bajo en un mes de noviembre desde 2007** - La provincia de Granada superó los 384.000 afiliados a la Seguridad Social. Los demandantes de empleo inscritos bajaron en 1.371 hasta los 61.754. [Motril Digital](https://www.motrildigital.news/granada-supera-los-384-000-afiliados-y-registra-su-cifra-de-paro-mas-baja-en-noviembre-desde-2007)
+- **La planta de Alhendín tratará 80.000 toneladas de residuos orgánicos al año** - La instalación, de 33 millones de euros y cofinanciada con fondos europeos, pretende poner fin a las quejas por malos olores de la Ecocentral. [Ahora Granada](https://www.ahoragranada.com/noticias/la-ecocentral-de-alhendin-estrena-una-planta-para-tratar-80-000-toneladas-de-residuos-organicos-al-ano/)
+- **Cuatro detenidos por una estafa con falsos pisos de alquiler** - La Policía asegura que el grupo sustrajo más de 29.000 euros a las víctimas, utilizando como señuelo a dos jóvenes en aplicaciones de mensajería. [Ahora Granada](https://www.ahoragranada.com/noticias/cuatro-detenidos-por-estafar-mas-de-29-000-euros-con-falsos-alquileres-de-pisos/)
+- **Se restaurarán monumentos tras los terremotos** - La Catedral, la Capilla Real, la Cartuja y la Basílica de las Angustias figuran entre los que serán rehabilitados. [Motril Digital](https://www.motrildigital.news/granada-la-catedral-la-capilla-real-la-cartuja-y-la-basilica-de-las-angustias-entre-los-monumentos-que-seran-rehabilitados-tras-los-terremotos)
 
 ## Noticias nacionales
 
-- **Feijóo promete un «gobierno estable»** - El líder del PP hizo esta promesa tras ganar las elecciones del 29 de noviembre; Sánchez ha dimitido como líder del PSOE. [The Local](https://www.thelocal.es/20261201/spains-conservative-leader-vows-stable-government-after-election-win)
-- **El PP quiere cerrar antes un pacto presupuestario con Vox** - El PP quiere un acuerdo sobre los presupuestos antes de hablar de ministerios, aunque considera «imposible» un pacto antes de Navidad. [Infobae](https://www.infobae.com/espana/2026/12/02/el-pp-quiere-cerrar-los-presupuestos-con-vox-antes-de-empezar-a-hablar-de-ministerios-queremos-un-compromiso-algo-mas-que-la-investidura/)
-- **Carrera por el liderazgo del PSOE** - Varias federaciones regionales han ofrecido a Francina Armengol la dirección interina. María Jesús Montero rechaza las peticiones de dimisión y descarta encabezar la gestora. [eldiario.es](https://www.eldiario.es/andalucia/montero-desoye-voces-internas-piden-dimision-descarta-primarias-pilotar-gestora-psoe_1_13709102.html)
-- **El empleo cae en noviembre** - El empleo descendió en unos 11.000 trabajadores, mientras que el paro bajó en unas 4.200 personas. [eldiario.es](https://www.eldiario.es/economia/empleo-redujo-11-000-trabajadores-noviembre-paro-disminuyo-4-200-personas_1_13709938.html)
-- **Naufraga frente a Mauritania una embarcación rumbo a Canarias** - Más de 100 personas han muerto y unas 200 están desaparecidas. [eldiario.es](https://www.eldiario.es/desalambre/50-muertos-aguas-mauritania-naufragio-barco-senegal-iba-canarias_1_13708719.html)
-- **Inditex registra beneficios récord** - El beneficio del tercer trimestre superó los 2.000 millones de euros. [Infobae](https://www.infobae.com/espana/2026/12/02/inditex-rompe-otro-record-historico-y-gana-mas-de-2000-millones-en-el-tercer-trimestre/)
+- **Un informe de la UCO apunta a Sánchez en el caso de Leire Díez** - La unidad de la Guardia Civil pide al juez Pedraz que investigue el presunto papel del presidente del Gobierno. Sánchez asegura que "nunca" se reunió con Díez. [eldiario.es](https://www.eldiario.es/politica/sanchez-recalca-reunio-leire-diez-informe-uco-apunta-tranquilo_1_13712255.html)
+- **Armengol presidirá la gestora del PSOE** - Francina Armengol ha aceptado el cargo que guiará la sucesión de Sánchez al frente del partido. [Público](https://www.publico.es/politica/partidos/francina-armengol-acepta-dirigir-gestora-psoe-torro-sera-coordinadora.html)
+- **Las vías del PP para gobernar sin Vox** - Un análisis explica cómo podría el PP formar gobierno sin Vox. [The Local Spain](https://www.thelocal.es/20261202/how-spains-pp-could-form-a-government-without-far-right-vox)
+- **Plus Ultra presentará concurso de acreedores el viernes** - La aerolínea afirma que no tiene liquidez para pagar las indemnizaciones ni los salarios pendientes. [Infobae España](https://www.infobae.com/espana/2026/12/03/plus-ultra-admite-no-tener-liquidez-para-pagar-las-indemnizaciones-del-ere-y-las-nominas-pendientes-presentara-concurso-de-acreedores-este-viernes/)
+- **Se teme que más de 100 migrantes hayan muerto en la ruta canaria** - Se dirigían a las islas Canarias. [The Local Spain](https://www.thelocal.es/20261202/more-than-100-migrants-feared-dead-en-route-to-spains-canaries)
+- **Las hipotecas fijas se encarecen con la subida del euríbor** - Los compradores pagan casi 20.000 euros más en intereses que hace un año. [Infobae España](https://www.infobae.com/espana/2026/12/03/el-euribor-aprieta-y-las-hipotecas-fijas-se-disparan-comprar-casa-cuesta-casi-20000-euros-mas-en-intereses-que-hace-un-ano/)
 
 ## Conviene saber
 
-- **Entran en vigor las bases de las ayudas para pymes** - Hoy entran en vigor las bases de las ayudas de hasta 45.000 euros para pequeñas empresas. [Infobae](https://www.infobae.com/espana/2026/12/02/es-oficial-este-miercoles-entran-en-vigor-las-bases-de-las-ayudas-de-hasta-45000-euros-para-pymes/)
-- **Cambios de diciembre** - The Local ofrece una guía de lo que cambia en España este mes. [The Local](https://www.thelocal.es/20261201/explained-everything-that-changes-about-life-in-spain-in-december-2026)
+- **Prohibición de criar aves de corral al aire libre:** Desde hoy queda prohibido tener gallinas y otras aves de corral al aire libre por el riesgo de gripe aviar. [Infobae España](https://www.infobae.com/espana/2026/12/03/es-oficial-desde-este-jueves-entra-en-vigor-la-prohibicion-de-criar-gallinas-y-aves-de-corral-al-aire-libre-por-el-riesgo-de-gripe-aviar/)
+- **Pensiones:** En enero se prevé una subida de en torno al 3,5 %. Una fecha, el 23 de diciembre, determina si llegará en la nómina o como atrasos en 2027. [Infobae España](https://www.infobae.com/espana/2026/12/03/las-pensiones-subiran-en-torno-a-un-35-en-enero-pero-una-fecha-decide-si-lo-cobras-en-la-nomina-o-con-atrasos-en-2027-el-23-de-diciembre/)
