@@ -5,50 +5,49 @@ lang: en
 
 **English** | [Español](/es/)
 
-# Granada Briefing - Thursday 3 December 2026
+# Granada Briefing - Friday 4 December 2026
 
-**Today at a glance:** Dry and mild in Granada, with a forecast high of 18°C and low of 4°C, and no rain expected through Sunday, according to AEMET. Tuesday 8 December (Inmaculada) is a public holiday, and Sunday 6 December is Constitution Day. The announcement of the 2031 European Capital of Culture is due today.
+**Today at a glance:** Sunny and dry in Granada, with a low of 1°C and a high of 18°C, per AEMET. Spain begins a four-day holiday break (Saturday 5 to Tuesday 8 December): Monday 7 December is the Constitution Day holiday in Andalusia, moved from Sunday, and Tuesday 8 December is the national Immaculate Conception holiday. The DGT has started its holiday traffic operation. Madrid-Seville high-speed rail remains closed, and a rail cut affecting Sierra Nevada has been reported.
 
 ## Upcoming happenings
+Granada's municipal agenda was unavailable, so most listings below are multi-day programmes with no times or prices published.
 
-**Thursday 3 December**
-- **Granada 2031 announcement gathering** - Plaza del Carmen, from 12:30. The city council has called an open gathering to follow the Culture Minister's announcement of the 2031 European Capital of Culture. Granada, Cáceres, Oviedo and Las Palmas are the candidates. [Granada Digital](https://www.granadadigital.es/granada-2031-anuncio-plaza-carmen/)
-- **Otura Christmas lights switch-on** - Otura, time not confirmed. The town lights its Christmas display this Thursday. [Granada Digital](https://www.granadadigital.es/otura-encendido-alumbrado-navidad/)
+**Today, Friday 4 December**
+- **Mercados Navideños de Granada** - Granada, runs 2 December to 6 January. Christmas markets; opening hours and prices not published. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
+- **Videomapping navideño** - Granada, runs 2 December to 6 January. Christmas video-projection show; venue and times not published. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
+- **La Boda de Luis Alonso, Cía Teatro Lírico Andaluz** - Granada, listed for 4 December. Zarzuela performance; venue, time and price not published. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/la-boda-de-luis-alonso-c%C3%ADa-teatro-l%C3%ADrico-andaluz)
 
-**Friday 4 December**
-- **La Bella y la Bestia - El Musical** - Granada, venue and time not confirmed. Listed for 4 December. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/la-bella-y-la-bestia-el-musical)
-- **La Boda de Luis Alonso (Cía Teatro Lírico Andaluz)** - Granada, venue and time not confirmed. Zarzuela, listed for 4 December. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/la-boda-de-luis-alonso-c%C3%ADa-teatro-l%C3%ADrico-andaluz)
+**Through the holiday weekend and next week**
+- **Patrimonio Flamenco. La Chumbera - El Sacromonte** - Granada, runs to 12 December. Flamenco heritage programme; times and price not published. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/patrimonio-flamenco-la-chumbera-el-sacromonte_2026)
+- **El eco de Los Ángeles. Retrospectiva de 1963 a 1976** - Granada, runs 3 December to 8 January. Retrospective exhibition. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/el-eco-de-los-%C3%81ngeles-retrospectiva-de-1963-a-1976)
+- **Mercado Tradicional Belenes** - Granada, runs 14 November to 6 January. Traditional nativity-scene market. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-tradicional-belenes)
+- **Circuito de Navidad 2026 Diputación de Granada** - province, 3 to 30 December. Provincial Christmas programme. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/circuito-de-navidad-2026-diputaci%C3%B3n-de-granada)
+- **Los palacios reales de la Alhambra** - Alhambra, runs to 17 January. Exhibition. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/los-palacios-reales-de-la-alhambra)
+- **Salobreña inclusion rally** - Salobreña, 10 December. Local associations plan to unite their demands for barrier-free inclusion. [Motril Digital](https://www.motrildigital.news/salobrena-alza-la-voz-por-una-inclusion-sin-barreras-las-asociaciones-locales-uniran-sus-reivindicaciones-el-10-de-diciembre)
 
-**Throughout the long weekend (4-8 December)**
-- **Costa Tropical Christmas plans** - Craft markets in La Herradura and Castell de Ferro, a zambomba in Almuñécar, and the start of the Tren del Patrimonio in Motril. [Granada Digital](https://www.granadadigital.es/navidad-planes-puente-diciembre-costa-granada/)
-
-**Running throughout the week**
-- **Mercados Navideños de Granada** - Granada, until 6 January. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
-- **Videomapping navideño** - Granada, until 6 January. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
-- **Patrimonio Flamenco: La Chumbera, Sacromonte** - Sacromonte, until 12 December. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/patrimonio-flamenco-la-chumbera-el-sacromonte_2026)
+**Weather outlook (AEMET):** dry Saturday to Monday (highs 15-16°C, lows 1-4°C). Rain is possible on Tuesday 8 December, with 60% probability in one half-day period.
 
 ## Local news
-
-- **Granada awaits the 2031 Capital of Culture decision** - The Culture Minister is due to announce today which of four cities wins the title, after more than a decade of work on Granada's bid. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-a-un-paso-del-sueno-europeo/)
-- **Granada switches on Christmas lights** - The show took place in Puerta Real and Ganivet, with the bid for the 2031 title as its theme. The display has more than 2.7 million lights. [Motril Digital](https://www.motrildigital.news/granada-mas-de-27-millones-de-luces-iluminan-ya-la-navidad-en-la-ciudad-de-la-alhambra)
-- **Possible new seismic series in the Poniente** - More than 30 tremors have been recorded, the largest a magnitude 3.8 quake near Salar on Saturday. [Granada Digital](https://www.granadadigital.es/serie-sismica-terremotos-poniente-granada/)
-- **Granada CF beat Almería 0-2 in the Copa del Rey** - Arnaiz scored both goals in a compact performance by the reserve side against the Segunda División leader. [Granada Digital](https://www.granadadigital.es/arnaiz-granada-sueno-copa-almeria/)
-- **Unemployment at lowest November level since 2007** - Granada province passed 384,000 Social Security affiliates. Registered job seekers fell by 1,371 to 61,754. [Motril Digital](https://www.motrildigital.news/granada-supera-los-384-000-afiliados-y-registra-su-cifra-de-paro-mas-baja-en-noviembre-desde-2007)
-- **Alhendín plant to treat 80,000 tonnes of organic waste a year** - The €33 million facility, co-funded by EU money, is meant to end odour complaints from the Ecocentral. [Ahora Granada](https://www.ahoragranada.com/noticias/la-ecocentral-de-alhendin-estrena-una-planta-para-tratar-80-000-toneladas-de-residuos-organicos-al-ano/)
-- **Four arrested over fake rental-flat scam** - Police say the group took more than €29,000 from victims, using two young people as lures on messaging apps. [Ahora Granada](https://www.ahoragranada.com/noticias/cuatro-detenidos-por-estafar-mas-de-29-000-euros-con-falsos-alquileres-de-pisos/)
-- **Monuments to be restored after the earthquakes** - The Cathedral, Capilla Real, Cartuja and Basílica de las Angustias are among those to be rehabilitated. [Motril Digital](https://www.motrildigital.news/granada-la-catedral-la-capilla-real-la-cartuja-y-la-basilica-de-las-angustias-entre-los-monumentos-que-seran-rehabilitados-tras-los-terremotos)
+- **Granada wins European Capital of Culture 2031** - The city beat Cáceres, Las Palmas and Oviedo in the designation announced on 3 December. The campaign began in 2015. [Canal Sur](https://www.canalsur.es/noticias/andalucia/granada/granada-elegida-capital-cultural-europea_1_1458591.html)
+- **What Granada 2031 requires** - Granada Digital's analysis examines what the city must deliver over the next four years, and the Junta called the award a "just recognition". [Granada Digital](https://www.granadadigital.es/granada-2031-cambiar-cultura-cuatro-anos/)
+- **Earthquake-damage repair aid opens** - The Junta is releasing €8 million in subsidies, up to €8,000 per home and covering up to 40% of costs. Applications are open for four months from 4 December. [Ahora Granada](https://www.ahoragranada.com/noticias/hasta-8-000-euros-por-vivienda-para-reparar-los-danos-de-los-terremotos-de-granada/)
+- **Possible new seismic series in the Poniente** - More than thirty tremors have been recorded, the largest a magnitude 3.8 near Salar. [Granada Digital](https://www.granadadigital.es/serie-sismica-terremotos-poniente-granada/)
+- **Bridge occupancy at 75%, snow scarce** - Lack of snow and a rail cut weigh on the Sierra Nevada trade this long weekend. [Granada Digital](https://www.granadadigital.es/corte-trenes-sierra-nevada-ocupacion-puente-granada/)
+- **Fruit and vegetable packers' strike called off** - The Granada sector will not strike after an agreement was reached. [Ahora Granada](https://www.ahoragranada.com/noticias/el-sector-del-manipulado-hortofruticola-de-granada-no-ira-a-la-huelga/)
+- **Police dismantle four cannabis plantations in the Norte district** - 1,105 plants were seized and three people identified, following power cuts in the area. [Motril Digital](https://www.motrildigital.news/la-policia-nacional-desmantela-cuatro-plantaciones-de-marihuana-en-granada-e-interviene-1-105-plantas-tras-los-cortes-de-luz-en-la-zona-norte)
+- **UGR resumes Egypt excavation after 16 years** - The dig has uncovered intact pieces about 2,600 years old. [Motril Digital](https://www.motrildigital.news/granada-la-ugr-retoma-una-excavacion-en-egipto-tras-16-anos-y-saca-a-la-luz-piezas-intactas-de-hace-2-600-ano)
 
 ## National news
-
-- **UCO report points at Sánchez in the Leire Díez case** - The Guardia Civil unit asks Judge Pedraz to investigate the prime minister's alleged role. Sánchez says he "never" met Díez. [eldiario.es](https://www.eldiario.es/politica/sanchez-recalca-reunio-leire-diez-informe-uco-apunta-tranquilo_1_13712255.html)
-- **Armengol to chair PSOE management body** - Francina Armengol has accepted the role steering the succession to Sánchez as party leader. [Público](https://www.publico.es/politica/partidos/francina-armengol-acepta-dirigir-gestora-psoe-torro-sera-coordinadora.html)
-- **PP's routes to government without Vox** - An explainer sets out how the PP could form a government without Vox. [The Local Spain](https://www.thelocal.es/20261202/how-spains-pp-could-form-a-government-without-far-right-vox)
-- **Plus Ultra to file for insolvency Friday** - The airline says it lacks the cash to pay severance and outstanding wages. [Infobae España](https://www.infobae.com/espana/2026/12/03/plus-ultra-admite-no-tener-liquidez-para-pagar-las-indemnizaciones-del-ere-y-las-nominas-pendientes-presentara-concurso-de-acreedores-este-viernes/)
-- **More than 100 migrants feared dead on Canaries route** - They were en route to the Canary Islands. [The Local Spain](https://www.thelocal.es/20261202/more-than-100-migrants-feared-dead-en-route-to-spains-canaries)
-- **Fixed-rate mortgages rise as Euribor climbs** - Buyers pay almost €20,000 more in interest than a year ago. [Infobae España](https://www.infobae.com/espana/2026/12/03/el-euribor-aprieta-y-las-hipotecas-fijas-se-disparan-comprar-casa-cuesta-casi-20000-euros-mas-en-intereses-que-hace-un-ano/)
+- **PP and Vox open government talks** - Feijóo and Abascal agreed to keep their negotiating teams secret. Differences remain over "national priority" and abortion. [Infobae España](https://www.infobae.com/espana/2026/12/04/del-concepto-de-prioridad-nacional-al-aborto-las-discrepancias-a-las-que-se-enfrentan-pp-y-vox-para-formar-gobierno/)
+- **Sánchez resigns as Socialist leader after election loss** - The resignation follows the 29 November general election. [The Local](https://www.thelocal.es/20261130/sanchez-resigns-as-spains-socialist-leader-after-election-loss)
+- **Prosecutors want statements before deciding on Sánchez** - They ask the judge to hear Leire Díez, Cerdán and Dolset first, and for now decline to charge Sánchez in the Leire Díez case. [Público](https://www.publico.es/politica/tribunales/fiscalia-pide-juez-pedraz-declaren-leire-diez-cerdan-dolset-decidir-sobre-investigacion-pedro-sanchez.html)
+- **EU court blocks bid to revisit ERE rulings** - The Court of Justice of the EU rejected the attempt to get around Constitutional Court rulings that annulled the ERE convictions. [Canal Sur](https://www.canalsur.es/noticias/andalucia/justicia-europea-rechaza-intervenir-revision_1_1458769.html)
+- **Housing prices up 12.2% as wages lag** - Sales are cooling, according to the report. [Infobae España](https://www.infobae.com/espana/2026/12/04/la-vivienda-sube-un-122-y-los-salarios-no-le-siguen-el-ritmo-mientras-se-enfrian-las-compraventas-y-el-riesgo-de-burbuja-se-desvanece/)
+- **Judge charges Interior Ministry number two in Ceuta case** - Judge Tardón has named the ministry's second-in-command in the case. [Público](https://www.publico.es/politica/tribunales/jueza-tardon-imputa-numero-dos-interior-causa-ceuta.html)
 
 ## Good to know
-
-- **Poultry ban:** From today, keeping chickens and other poultry outdoors is prohibited because of bird-flu risk. [Infobae España](https://www.infobae.com/espana/2026/12/03/es-oficial-desde-este-jueves-entra-en-vigor-la-prohibicion-de-criar-gallinas-y-aves-de-corral-al-aire-libre-por-el-riesgo-de-gripe-aviar/)
-- **Pensions:** An increase of around 3.5% is due in January. A 23 December date determines whether it arrives in the payroll or as arrears in 2027. [Infobae España](https://www.infobae.com/espana/2026/12/03/las-pensiones-subiran-en-torno-a-un-35-en-enero-pero-una-fecha-decide-si-lo-cobras-en-la-nomina-o-con-atrasos-en-2027-el-23-de-diciembre/)
+- **Holidays:** Monday 7 December (Constitution Day, moved) and Tuesday 8 December (Immaculate Conception) are holidays in Andalusia. Most businesses, schools and shops are closed, though some shops may open for Christmas. [The Local](https://www.thelocal.es/20261203/where-is-it-a-holiday-in-spain-on-december-7th-and-8th-2026)
+- **Traffic:** The DGT has begun its bridge operation, with 7.5 million trips expected. [Infobae España](https://www.infobae.com/espana/2026/12/04/empieza-la-operacion-salida-de-la-dgt-por-el-puente-de-la-constitucion-las-peores-horas-para-viajar-por-los-75-millones-de-desplazamientos-previstos/)
+- **High-speed rail:** Works at Urda are finished, but no reopening date has been given for the Madrid-Seville line. [Canal Sur](https://www.canalsur.es/noticias/espana/transportes-finaliza-obras-urda-no_1_1458770.html)
+- **Pensions:** An increase of about 3.5% is expected in January. [Infobae España](https://www.infobae.com/espana/2026/12/03/las-pensiones-subiran-en-torno-a-un-35-en-enero-pero-una-fecha-decide-si-lo-cobras-en-la-nomina-o-con-atrasos-en-2027-el-23-de-diciembre/)
 
