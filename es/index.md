@@ -5,48 +5,42 @@ lang: es
 
 [English](/) | **Español**
 
-# Resumen de Granada - sábado 5 de diciembre de 2026
+# Resumen de Granada - domingo 6 de diciembre de 2026
 
-**De un vistazo:** Jornada seca y templada, con una máxima de 17 °C y una mínima de 0 °C, y sin avisos de AEMET para la cuenca del Genil. Se esperan lluvias a partir de la tarde del domingo, con riesgo de tormentas. El puente se prolonga hasta el martes 8 de diciembre (Inmaculada Concepción), y muchas grandes superficies y supermercados de Granada abrirán los días 6, 7 y 8 de diciembre.
+**De un vistazo:** la AEMET prevé una mínima de 1 °C y una máxima de 16 °C, con tiempo seco hasta el mediodía y tormentas por la tarde y por la noche. La cota de nieve se sitúa en torno a los 1.800 m. Hoy es el Día de la Constitución, fiesta nacional, y el martes 8 de diciembre (Inmaculada) también es festivo. La DGT mantiene una operación especial de tráfico hasta la medianoche del martes, con la mayor densidad de circulación prevista la tarde y la noche del martes.
 
 ## Próximos eventos
 
-**Sábado 5 de diciembre**
-- **XXIX Expoalpujarra** - Ugíjar, del 5 al 8 de diciembre, precio y horarios sin especificar. Feria comarcal de la Alpujarra. [TurGranada](https://www.turgranada.es/es/eventos/xxviii-expoalpujarra-ug%C3%ADjar)
-- **XI Mercado Renacentista Agroalimentario** - Montefrío, del 5 al 8 de diciembre, precio y horarios sin especificar. Mercado agroalimentario de ambientación renacentista. [TurGranada](https://www.turgranada.es/es/eventos/xi-mercado-renacentista-agroalimentario)
+**Hoy y hasta el martes 8 de diciembre (puente)**
+- **Sierra Nevada abre para el puente** - Sierra Nevada es la única gran estación de esquí abierta al público este fin de semana, y recurre a cañones de nieve para ampliar sus pistas. Desde el 5 de diciembre, la tarjeta verde del Consorcio de Transporte rebaja el billete de autobús Granada-Sierra Nevada a 3,15 euros. [Granada Digital](https://www.granadadigital.es/sierra-nevada-apertura-puente-diciembre/)
+- **Belén monumental** - Antiguo edificio del Banco de España. La Diputación ha inaugurado un belén de 150 metros de longitud, con 600 figuras y 3.000 miniaturas. No se han facilitado ni el horario ni el precio. [Motril Digital](https://www.motrildigital.news/granada-la-diputacion-inaugura-un-belen-monumental-de-150-metros-600-figuras-y-3-000-miniaturas-en-el-antiguo-banco-de-espana)
+- **Centros comerciales abiertos en domingos y festivos** - Ahora Granada detalla qué centros de la capital y del área metropolitana abren los domingos y festivos de diciembre. [Ahora Granada](https://www.ahoragranada.com/noticias/los-domingos-y-festivos-que-abren-centros-comerciales-en-diciembre-en-granada-y-el-area-metropolitana/)
 
-**Durante toda la semana**
-- **Mercados Navideños de Granada** - Granada, del 2 de diciembre al 6 de enero. Mercados de Navidad. [TurGranada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
-- **Videomapping navideño** - Granada, del 2 de diciembre al 6 de enero. Espectáculo de proyecciones para las fiestas navideñas. [TurGranada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
-- **Belén del antiguo Banco de España** - abierto hasta el 5 de enero. Nacimiento con más de 600 figuras y 3.000 miniaturas. [Granada Digital](https://www.granadadigital.es/antiguo-banco-espana-apertura-belen/)
-- **Exposición que une a Andrés García Ibáñez con Sorolla y Antonio López** - Alhambra, entrada gratuita, hasta el 7 de febrero. Obras sobre la luz de Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/la-luz-de-granada-une-a-andres-garcia-ibanez-con-sorolla-y-antonio-lopez-en-una-exposicion-en-la-alhambra/)
-- **Los palacios reales de la Alhambra** - exposición, del 9 de octubre al 17 de enero. [TurGranada](https://www.turgranada.es/es/eventos/los-palacios-reales-de-la-alhambra)
-- **Patrimonio Flamenco. La Chumbera - El Sacromonte** - hasta el 12 de diciembre, horarios y precio sin especificar. [TurGranada](https://www.turgranada.es/es/eventos/patrimonio-flamenco-la-chumbera-el-sacromonte_2026)
-- **Inverland Navidad 2026** - Granada, hasta el 7 de enero. Atracción navideña. [TurGranada](https://www.turgranada.es/es/eventos/inverland-navidad-2025)
+**Sábado 12 de diciembre**
+- **Raphael** - Granada, 12 de diciembre. Según un listado de El Corte Inglés, las entradas parten de 44 euros. No se han confirmado ni el recinto ni la hora. [El Corte Inglés](https://www.elcorteingles.es/entradas/conciertos/granada/pop/)
 
 ## Noticias locales
 
-- **El encarecimiento de la vivienda dificulta la emancipación de los jóvenes** - Los precios de oferta en la capital rondan una media de 2.754 euros por metro cuadrado. [Granada Digital](https://www.granadadigital.es/encarecimiento-vivienda-emancipacion-granada/)
-- **Sierra Nevada, la única gran estación de esquí abierta durante el puente** - Formigal y Baqueira han aplazado su apertura. La estación confía en la nieve artificial, ya que la nieve natural en diciembre ha dejado de estar garantizada. [Granada Digital](https://www.granadadigital.es/sierra-nevada-apertura-puente-diciembre/) / [Granada Digital](https://www.granadadigital.es/falta-nieve-diciembre-sierra-nevada/)
-- **La tarjeta verde del Consorcio rebaja a 3,15 euros el viaje de ida y vuelta en autobús a Sierra Nevada** - La tarifa pretende fomentar el uso del autobús durante la temporada de esquí. [Ahora Granada](https://www.ahoragranada.com/noticias/la-tarjeta-verde-del-consorcio-permitira-viajar-a-sierra-nevada-por-315-euros/)
-- **El puente de Pinos Genil, cerca de su finalización** - Los vecinos afrontarán unas dos semanas de cortes de carretera y desvíos para llegar a la capital. [Granada Digital](https://www.granadadigital.es/corte-carretera-pinos-genil-puente/)
-- **El hospital Virgen de las Nieves suma 63 puestos de atención a su servicio de Urgencias** - La reforma incluye dos salas diferenciadas según la gravedad de cada paciente. [Ahora Granada](https://www.ahoragranada.com/noticias/el-virgen-de-las-nieves-de-granada-renueva-las-urgencias-con-63-nuevos-puestos-de-atencion/)
-- **El PTS pasa a llamarse Granada TechPark Salud** - Su responsable cifra en unos 1.400 millones de euros la facturación de 2025 y en 10.300 los empleos. [Ahora Granada](https://www.ahoragranada.com/noticias/el-pts-se-convierte-en-granada-techpark-salud-para-reforzar-su-proyeccion-como-espacio-de-referencia/)
-- **El PSOE alerta sobre el Parque de las Ciencias** - El partido sostiene que el futuro centro Principia de Málaga genera incertidumbre para el museo granadino y reclama más presupuesto. [Ahora Granada](https://www.ahoragranada.com/noticias/el-psoe-exige-no-poner-en-riesgo-al-parque-de-las-ciencias-como-cabecera-cientifica-y-pide-mas-presupuesto/)
-- **El Metro de Granada celebra un simulacro de atropello** - Más de 60 bomberos, policías y sanitarios participaron de madrugada en la estación de Recogidas. [Ahora Granada](https://www.ahoragranada.com/noticias/mas-de-60-personas-participan-en-un-simulacro-de-arrollamiento-en-el-metro-de-granada/)
+- **Granada gana la Capitalidad Europea de la Cultura 2031** - El presidente andaluz, Juanma Moreno, felicitó a la ciudad con un «¡Lo conseguimos!». [Canal Sur](https://www.canalsur.es/noticias/andalucia/granada/moreno-felicita-granada_1_1458737.html)
+- **La Alhambra, casi completa para el puente** - Se ha vendido en torno al 95 % de las entradas y se esperan unos 30.000 visitantes. Ahora Granada informa de que la interrupción ferroviaria desde Madrid no parece haber afectado a las visitas. [Granada Digital](https://www.granadadigital.es/ocupacion-alhambra-puente-diciembre/)
+- **Ocupación hotelera de en torno al 75 %** - Granada afronta el puente con Sierra Nevada como principal reclamo. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-afronta-el-puente-con-un-75-de-ocupacion-y-la-mirada-puesta-en-sierra-nevada/)
+- **La DGT prevé 189.000 desplazamientos en la provincia** - La operación especial se prolonga hasta la medianoche del martes. [Granada Digital](https://www.granadadigital.es/la-dgt-preve-189-000-desplazamientos-en-granada/)
+- **La A-92, cortada por dos accidentes** - Ocho vehículos se vieron implicados durante el arranque de la operación salida del puente. [Granada Digital](https://www.granadadigital.es/accidentes-a92-granada-operacion-salida/)
+- **Colisión frontal en la carretera de Sierra Nevada** - Cuatro personas resultaron heridas en Pinos Genil y la A-395 fue cortada en ambos sentidos. [Ahora Granada](https://www.ahoragranada.com/noticias/cuatro-heridos-tras-una-colision-frontal-entre-dos-turismos-en-la-carretera-hacia-sierra-nevada-en-pinos-genil/)
+- **La Diputación financia el alumbrado navideño** - Ha destinado 370.000 euros a iluminar 100 pequeños municipios. [Motril Digital](https://www.motrildigital.news/granada-diputacion-libra-370-000-euros-para-iluminar-la-navidad-de-100-pequenos-municipios-granadinos)
+- **Evitada la huelga del manipulado hortofrutícola en Motril** - Un acuerdo anula cinco jornadas de huelga y fija la hora ordinaria para 2027 en 10,18 euros. [Motril Digital](https://www.motrildigital.news/motril-el-manipulado-hortofruticola-evita-cinco-dias-de-huelga-con-un-acuerdo-que-fija-la-hora-ordinaria-en-1018-euros-para-2027)
 
 ## Noticias nacionales
 
-- **Ione Belarra dejará el liderazgo de Podemos** - Se ha convocado un congreso extraordinario del partido para marzo. [eldiario.es](https://www.eldiario.es/politica/convoca-congreso-extraordinario-marzo-sustituir-belarra-lider_1_13717107.html)
-- **La derecha y la extrema derecha abren conversaciones para formar el próximo Gobierno** - Según informa The Local. [The Local](https://www.thelocal.es/20261203/spanish-right-and-far-right-begin-talks-to-form-next-government)
-- **La OCDE eleva al 2,6 % su previsión de crecimiento de España para 2026** - Advierte de que la inflación podría alcanzar el 3,8 % este año. [Infobae España](https://www.infobae.com/espana/2026/12/04/la-ocde-eleva-su-prevision-del-crecimiento-espanol-al-26-pero-alerta-sobre-una-inflacion-que-escala-al-38-en-2026/)
-- **El precio de la vivienda sube un 12 % interanual** - Los salarios se quedan rezagados y las ventas se enfrían. [eldiario.es](https://www.eldiario.es/economia/vivienda-sube-12-respecto-ano-pasado-33-acumulado-2024_1_13716264.html)
-- **Se prevé una subida de las pensiones de en torno al 3,5 % en enero** - Que los pensionistas cobren el incremento en su nómina ordinaria o como atrasos en 2027 depende de una fecha fijada para el 23 de diciembre. [Infobae España](https://www.infobae.com/espana/2026/12/03/las-pensiones-subiran-en-torno-a-un-35-en-enero-pero-una-fecha-decide-si-lo-cobras-en-la-nomina-o-con-atrasos-en-2027-el-23-de-diciembre/)
-- **Las listas de espera rozan los 900.000 pacientes** - Las huelgas médicas han disparado la cifra mientras el Gobierno saliente abandona el cargo. [Infobae España](https://www.infobae.com/espana/2026/12/02/el-gobierno-se-marcha-con-unas-listas-de-espera-que-rozan-los-900000-pacientes-aupadas-por-las-huelgas-medicas/)
+- **El Congreso celebra la Constitución en un clima enrarecido** - Sánchez y Feijóo se saludaron por primera vez desde las elecciones del 29N, y Vox volvió a los actos institucionales. [Infobae](https://www.infobae.com/espana/2026/12/06/el-congreso-celebra-la-constitucion-en-un-clima-enrarecido-primer-saludo-entre-sanchez-y-feijoo-tras-las-elecciones-y-vox-regresa-a-los-actos-institucionales/)
+- **El PSOE nombra su dirección interina** - Francina Armengol encabeza la gestora de 22 miembros, junto a Torró, hasta que se elija al sucesor de Sánchez. Armengol prometió una oposición firme al PP y a Vox. [Infobae](https://www.infobae.com/espana/2026/12/05/el-psoe-cierra-el-nombramiento-de-su-gestora-con-armengol-y-torro-al-frente-22-nombres-para-dirigir-el-partido-hasta-la-designacion-del-sucesor-de-sanchez/)
+- **Detenido y luego puesto en libertad el líder de Revuelta** - Pablo González Gasca, al frente de la antigua rama juvenil de Vox, fue detenido en el aeropuerto de Madrid y posteriormente liberado. [Infobae](https://www.infobae.com/espana/2026/12/05/detenido-en-el-aeropuerto-de-madrid-pablo-gonzalez-gasca-lider-de-revuelta-la-antigua-rama-juvenil-de-vox/)
+- **Ingreso mínimo vital tras la victoria del PP** - Infobae explica qué puede cambiar y quiénes seguirán cobrando la prestación. [Infobae](https://www.infobae.com/espana/2026/12/05/ingreso-minimo-vital-tras-la-victoria-del-pp-que-cambia-quien-lo-seguira-cobrando-y-que-es-la-renta-de-activacion/)
+- **El Banco de España estudia un posible desplome de la IA** - La entidad analiza un escenario similar al de la burbuja puntocom. [elDiario.es](https://www.eldiario.es/economia/banco-espana-analiza-posible-crash-ia-similar-puntocom_1_13717650.html)
+- **Vox propone gravar las remesas** - El partido quiere aplicar un impuesto al dinero que los trabajadores extranjeros en España envían al exterior. [The Local](https://www.thelocal.es/20261204/far-right-vox-aims-to-tax-money-sent-overseas-by-spains-foreign-workers)
 
 ## Conviene saber
 
-- **Aperturas comerciales en el puente:** Muchas grandes superficies, supermercados y centros comerciales abrirán los días 6, 7 y 8 de diciembre. [Granada Digital](https://www.granadadigital.es/horarios-comerciales-granada-puente-diciembre/)
-- **Festivos:** The Local ofrece una guía de dónde son festivos el 7 y el 8 de diciembre. [The Local](https://www.thelocal.es/20261203/where-is-it-a-holiday-in-spain-on-december-7th-and-8th-2026)
-- **Cortes de carretera en Pinos Genil:** Se esperan desvíos durante unas dos semanas. [Granada Digital](https://www.granadadigital.es/corte-carretera-pinos-genil-puente/)
-- **Cambios en diciembre:** The Local publica un explicativo sobre lo que cambia en España este mes. [The Local](https://www.thelocal.es/20261201/explained-everything-that-changes-about-life-in-spain-in-december-2026)
+- Canal Sur informa de que los desplazamientos por el puente en Andalucía incluyen unos 1,6 millones de viajes por carretera y ninguno en tren. [Canal Sur](https://www.canalsur.es/noticias/andalucia/puente-andalucia-1-6-millones_1_1458985.html)
+- El centro de Granada afronta varias semanas de restricciones de tráfico por la Navidad. [Granada Digital](https://www.granadadigital.es/cortes-trafico-centro-granada-navidad/)
+- The Local explica la nueva norma sobre el IVA de los alquileres turísticos. [The Local](https://www.thelocal.es/20261204/explained-spains-new-rule-for-vat-on-tourist-rentals)

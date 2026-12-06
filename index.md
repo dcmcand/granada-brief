@@ -5,49 +5,43 @@ lang: en
 
 **English** | [Español](/es/)
 
-# Granada Briefing - Saturday 5 December 2026
+# Granada Briefing - Sunday 6 December 2026
 
-**Today at a glance:** Dry and mild, with a high of 17°C and a low of 0°C, and no AEMET warnings for the Genil basin. Rain is forecast from Sunday afternoon, with storm risk. The puente runs through Tuesday 8 December (Immaculate Conception), and many large shops and supermarkets in Granada will open on 6, 7 and 8 December.
+**Today at a glance:** AEMET forecasts a low of 1°C and a high of 16°C, with dry weather until midday and thunderstorms in the afternoon and evening. The snow level is around 1,800 m. Today is the Día de la Constitución, a national holiday, and Tuesday 8 December (Inmaculada) is also a holiday. The DGT has a special traffic operation running to midnight Tuesday, with the heaviest traffic expected Tuesday afternoon and evening.
 
 ## Upcoming happenings
 
-**Saturday 5 December**
-- **XXIX Expoalpujarra** - Ugíjar, 5-8 December, price and times not listed. Alpujarra regional fair. [TurGranada](https://www.turgranada.es/es/eventos/xxviii-expoalpujarra-ug%C3%ADjar)
-- **XI Mercado Renacentista Agroalimentario** - Montefrío, 5-8 December, price and times not listed. Renaissance-themed food market. [TurGranada](https://www.turgranada.es/es/eventos/xi-mercado-renacentista-agroalimentario)
+**Today to Tuesday 8 December (puente)**
+- **Sierra Nevada open for the bridge** - Sierra Nevada is the only major ski resort open to the public this weekend, using snow cannons to extend its runs. From 5 December, the Consorcio de Transporte green card cuts the Granada-Sierra Nevada bus fare to 3.15 euros. [Granada Digital](https://www.granadadigital.es/sierra-nevada-apertura-puente-diciembre/)
+- **Belén monumental** - Former Banco de España building. The Diputación has opened a nativity scene 150 metres long, with 600 figures and 3,000 miniatures. Opening hours and price were not stated. [Motril Digital](https://www.motrildigital.news/granada-la-diputacion-inaugura-un-belen-monumental-de-150-metros-600-figuras-y-3-000-miniaturas-en-el-antiguo-banco-de-espana)
+- **Shopping centres open on Sundays and holidays** - Ahora Granada lists which centres in the city and metropolitan area open on December Sundays and holidays. [Ahora Granada](https://www.ahoragranada.com/noticias/los-domingos-y-festivos-que-abren-centros-comerciales-en-diciembre-en-granada-y-el-area-metropolitana/)
 
-**Ongoing through the week**
-- **Mercados Navideños de Granada** - Granada, 2 December to 6 January. Christmas markets. [TurGranada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
-- **Videomapping navideño** - Granada, 2 December to 6 January. Projection show for the Christmas season. [TurGranada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
-- **Belén at the former Banco de España** - open until 5 January. Nativity scene with more than 600 figures and 3,000 miniatures. [Granada Digital](https://www.granadadigital.es/antiguo-banco-espana-apertura-belen/)
-- **Exhibition pairing Andrés García Ibáñez with Sorolla and Antonio López** - Alhambra, free, until 7 February. Works on the light of Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/la-luz-de-granada-une-a-andres-garcia-ibanez-con-sorolla-y-antonio-lopez-en-una-exposicion-en-la-alhambra/)
-- **Los palacios reales de la Alhambra** - exhibition, 9 October to 17 January. [TurGranada](https://www.turgranada.es/es/eventos/los-palacios-reales-de-la-alhambra)
-- **Patrimonio Flamenco. La Chumbera - El Sacromonte** - runs to 12 December, times and price not listed. [TurGranada](https://www.turgranada.es/es/eventos/patrimonio-flamenco-la-chumbera-el-sacromonte_2026)
-- **Inverland Navidad 2026** - Granada, to 7 January. Christmas attraction. [TurGranada](https://www.turgranada.es/es/eventos/inverland-navidad-2025)
+**Saturday 12 December**
+- **Raphael** - Granada, 12 December. According to an El Corte Inglés listing, tickets start at 44 euros. Venue and time were not confirmed. [El Corte Inglés](https://www.elcorteingles.es/entradas/conciertos/granada/pop/)
 
 ## Local news
 
-- **Rising home prices make it harder for young people to leave home** - Asking prices in the capital average 2,754 euros per square metre. [Granada Digital](https://www.granadadigital.es/encarecimiento-vivienda-emancipacion-granada/)
-- **Sierra Nevada is the only major ski resort open over the puente** - Formigal and Baqueira have postponed their openings. The resort is relying on snowmaking, as natural December snow is no longer guaranteed. [Granada Digital](https://www.granadadigital.es/sierra-nevada-apertura-puente-diciembre/) / [Granada Digital](https://www.granadadigital.es/falta-nieve-diciembre-sierra-nevada/)
-- **Consortium green card cuts the Sierra Nevada bus round trip to 3.15 euros** - The fare is meant to encourage bus use during the ski season. [Ahora Granada](https://www.ahoragranada.com/noticias/la-tarjeta-verde-del-consorcio-permitira-viajar-a-sierra-nevada-por-315-euros/)
-- **Pinos Genil bridge nears completion** - Residents face about two weeks of road closures and detours to reach the capital. [Granada Digital](https://www.granadadigital.es/corte-carretera-pinos-genil-puente/)
-- **Virgen de las Nieves hospital adds 63 care posts to its emergency department** - The renovation includes two separate rooms sorted by how serious each patient's condition is. [Ahora Granada](https://www.ahoragranada.com/noticias/el-virgen-de-las-nieves-de-granada-renueva-las-urgencias-con-63-nuevos-puestos-de-atencion/)
-- **PTS renamed Granada TechPark Salud** - Its head cites about 1,400 million euros in 2025 revenue and 10,300 jobs. [Ahora Granada](https://www.ahoragranada.com/noticias/el-pts-se-convierte-en-granada-techpark-salud-para-reforzar-su-proyeccion-como-espacio-de-referencia/)
-- **PSOE warns over Parque de las Ciencias** - The party says the planned Principia centre in Málaga creates uncertainty for the Granada museum and asks for more funding. [Ahora Granada](https://www.ahoragranada.com/noticias/el-psoe-exige-no-poner-en-riesgo-al-parque-de-las-ciencias-como-cabecera-cientifica-y-pide-mas-presupuesto/)
-- **Metro de Granada holds a collision drill** - More than 60 firefighters, police and health workers took part overnight at Recogidas station. [Ahora Granada](https://www.ahoragranada.com/noticias/mas-de-60-personas-participan-en-un-simulacro-de-arrollamiento-en-el-metro-de-granada/)
+- **Granada wins European Capital of Culture 2031** - Andalusian president Juanma Moreno congratulated the city with "¡Lo conseguimos!" [Canal Sur](https://www.canalsur.es/noticias/andalucia/granada/moreno-felicita-granada_1_1458737.html)
+- **Alhambra near capacity for the bridge** - About 95% of tickets are sold, with around 30,000 visitors expected. Ahora Granada reports that the rail disruption from Madrid did not appear to affect visits. [Granada Digital](https://www.granadadigital.es/ocupacion-alhambra-puente-diciembre/)
+- **Hotel occupancy at about 75%** - Granada is entering the bridge with Sierra Nevada as the main draw. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-afronta-el-puente-con-un-75-de-ocupacion-y-la-mirada-puesta-en-sierra-nevada/)
+- **DGT expects 189,000 trips in the province** - The special operation runs to midnight Tuesday. [Granada Digital](https://www.granadadigital.es/la-dgt-preve-189-000-desplazamientos-en-granada/)
+- **A-92 blocked by two crashes** - Eight vehicles were involved during the start of the bridge exodus. [Granada Digital](https://www.granadadigital.es/accidentes-a92-granada-operacion-salida/)
+- **Head-on crash on the Sierra Nevada road** - Four people were injured at Pinos Genil, and the A-395 was closed in both directions. [Ahora Granada](https://www.ahoragranada.com/noticias/cuatro-heridos-tras-una-colision-frontal-entre-dos-turismos-en-la-carretera-hacia-sierra-nevada-en-pinos-genil/)
+- **Diputación funds Christmas lights** - It allocated 370,000 euros to light up 100 small municipalities. [Motril Digital](https://www.motrildigital.news/granada-diputacion-libra-370-000-euros-para-iluminar-la-navidad-de-100-pequenos-municipios-granadinos)
+- **Motril fruit-packing strike averted** - An agreement cancels five strike days and sets the 2027 base hourly rate at 10.18 euros. [Motril Digital](https://www.motrildigital.news/motril-el-manipulado-hortofruticola-evita-cinco-dias-de-huelga-con-un-acuerdo-que-fija-la-hora-ordinaria-en-1018-euros-para-2027)
 
 ## National news
 
-- **Ione Belarra to step down as Podemos leader** - An extraordinary party congress is called for March. [eldiario.es](https://www.eldiario.es/politica/convoca-congreso-extraordinario-marzo-sustituir-belarra-lider_1_13717107.html)
-- **Right and far right open talks on forming the next government** - Reported by The Local. [The Local](https://www.thelocal.es/20261203/spanish-right-and-far-right-begin-talks-to-form-next-government)
-- **OECD raises Spain's 2026 growth forecast to 2.6%** - It warns inflation could reach 3.8% this year. [Infobae España](https://www.infobae.com/espana/2026/12/04/la-ocde-eleva-su-prevision-del-crecimiento-espanol-al-26-pero-alerta-sobre-una-inflacion-que-escala-al-38-en-2026/)
-- **Housing prices up 12% year on year** - Wages are lagging and sales are cooling. [eldiario.es](https://www.eldiario.es/economia/vivienda-sube-12-respecto-ano-pasado-33-acumulado-2024_1_13716264.html)
-- **Pensions expected to rise about 3.5% in January** - Whether retirees receive the increase in their regular payment or as back pay in 2027 depends on a date set for 23 December. [Infobae España](https://www.infobae.com/espana/2026/12/03/las-pensiones-subiran-en-torno-a-un-35-en-enero-pero-una-fecha-decide-si-lo-cobras-en-la-nomina-o-con-atrasos-en-2027-el-23-de-diciembre/)
-- **Waiting lists near 900,000 patients** - Doctors' strikes have pushed the figure up as the outgoing government leaves office. [Infobae España](https://www.infobae.com/espana/2026/12/02/el-gobierno-se-marcha-con-unas-listas-de-espera-que-rozan-los-900000-pacientes-aupadas-por-las-huelgas-medicas/)
+- **Congress marks Constitution Day amid tension** - Sánchez and Feijóo exchanged their first greeting since the 29N election, and Vox returned to institutional events. [Infobae](https://www.infobae.com/espana/2026/12/06/el-congreso-celebra-la-constitucion-en-un-clima-enrarecido-primer-saludo-entre-sanchez-y-feijoo-tras-las-elecciones-y-vox-regresa-a-los-actos-institucionales/)
+- **PSOE names interim leadership** - Francina Armengol heads the 22-member gestora, with Torró alongside, until a successor to Sánchez is chosen. She pledged a firm opposition to PP and Vox. [Infobae](https://www.infobae.com/espana/2026/12/05/el-psoe-cierra-el-nombramiento-de-su-gestora-con-armengol-y-torro-al-frente-22-nombres-para-dirigir-el-partido-hasta-la-designacion-del-sucesor-de-sanchez/)
+- **Revuelta leader arrested, then freed** - Pablo González Gasca, head of Vox's former youth wing, was detained at Madrid airport and later released. [Infobae](https://www.infobae.com/espana/2026/12/05/detenido-en-el-aeropuerto-de-madrid-pablo-gonzalez-gasca-lider-de-revuelta-la-antigua-rama-juvenil-de-vox/)
+- **Minimum Living Income after the PP win** - Infobae explains what may change and who will keep receiving the payment. [Infobae](https://www.infobae.com/espana/2026/12/05/ingreso-minimo-vital-tras-la-victoria-del-pp-que-cambia-quien-lo-seguira-cobrando-y-que-es-la-renta-de-activacion/)
+- **Bank of Spain studies a possible AI crash** - The central bank is analysing a scenario similar to the dot-com bust. [elDiario.es](https://www.eldiario.es/economia/banco-espana-analiza-posible-crash-ia-similar-puntocom_1_13717650.html)
+- **Vox proposes taxing remittances** - The party wants to tax money sent abroad by foreign workers in Spain. [The Local](https://www.thelocal.es/20261204/far-right-vox-aims-to-tax-money-sent-overseas-by-spains-foreign-workers)
 
 ## Good to know
 
-- **Puente shop openings:** Many large stores, supermarkets and shopping centres will open on 6, 7 and 8 December. [Granada Digital](https://www.granadadigital.es/horarios-comerciales-granada-puente-diciembre/)
-- **Holidays:** The Local has a guide to where 7 and 8 December are public holidays. [The Local](https://www.thelocal.es/20261203/where-is-it-a-holiday-in-spain-on-december-7th-and-8th-2026)
-- **Pinos Genil road closures:** Expect detours for about two weeks. [Granada Digital](https://www.granadadigital.es/corte-carretera-pinos-genil-puente/)
-- **December changes:** The Local has an explainer on what changes in Spain this month. [The Local](https://www.thelocal.es/20261201/explained-everything-that-changes-about-life-in-spain-in-december-2026)
+- Canal Sur reports that Andalusia's bridge travel includes about 1.6 million road trips and no trains. [Canal Sur](https://www.canalsur.es/noticias/andalucia/puente-andalucia-1-6-millones_1_1458985.html)
+- Central Granada faces several weeks of Christmas traffic restrictions. [Granada Digital](https://www.granadadigital.es/cortes-trafico-centro-granada-navidad/)
+- A new rule on VAT for tourist rentals is explained by The Local. [The Local](https://www.thelocal.es/20261204/explained-spains-new-rule-for-vat-on-tourist-rentals)
 
