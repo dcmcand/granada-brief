@@ -5,35 +5,41 @@ lang: en
 
 **English** | [Español](/es/)
 
-# Granada Briefing - Tuesday 8 December 2026
+# Granada Briefing - Wednesday 9 December 2026
 
-**Today at a glance:** Dry and mostly clear, with a high of 15°C and a low of 0°C, so expect a cold morning. AEMET lists no rain and no warnings for the Genil basin through Thursday. Today is the Inmaculada Concepción public holiday, so most shops and public offices are likely to be closed.
+**Today at a glance:** Clear skies in Granada, with a low of 0 °C and a high of 15 °C and no rain forecast, per AEMET. Frost is expected in several parts of Spain this week. Granada CF host CD Tenerife tonight at 21:00.
 
 ## Upcoming happenings
 
-**Saturday 12 December**
-- **Raphael, "Raphaelísimo" tour** - Palacio de Deportes, 21:30, tickets from €44. The singer's tour stops in Granada. [La Ganzúa](https://www.laganzua.net/conciertos/raphael-granada-1015380)
+**Wednesday 9 December**
+- **Granada CF vs CD Tenerife** - Estadio Los Cármenes, 21:00. Granada, third in the table, aim to hold their position after Sunday's draw at Sporting de Gijón. [Canal Sur](https://www.canalsur.es/noticias/deportes/futbol/granada-on-fire-no-quiere_1_1459685.html)
+- **Biblioteca Francisco Ayala reopens fully** - Zaidín. All services resume after repairs to earthquake damage. [Granada Digital](https://www.granadadigital.es/biblioteca-francisco-ayala-servicios/)
 
-**Sunday 13 December**
-- **Granada CF Femenino v Athletic Club** - Ciudad Deportiva del Granada CF, kick-off time not confirmed. Matchday 14 of Liga F, per the LaLiga fixture page. [LaLiga](https://www.laliga.com/es-CO/partido/temporada-2026-2027-liga-femenina-granada-cf-athletic-club-14)
+**Saturday 12 December**
+- **Raphael in concert** - Granada, tickets from €44. The venue is not stated in the listing. [El Corte Inglés](https://www.elcorteingles.es/entradas/conciertos/granada/pop/)
 
 ## Local news
 
-- **Granada joins the Golden Globes race through "La Bola Negra"** - The Los Javis film, shot partly in Granada, has seven nominations, including best drama, foreign-language film and direction. [Ahora Granada](https://www.ahoragranada.com/noticias/la-bola-negra-rodada-en-varios-puntos-de-granada-suma-siete-nominaciones-a-los-globos-de-oro/)
-- **Coastal fishermen warn over Brussels cuts** - The European Commission proposes cutting Mediterranean fishing days to 97, a 32% reduction. The sector says this would hit profitability. [Granada Digital](https://www.granadadigital.es/pescadores-recortes-bruselas-final-sector/)
-- **Rain lets Sierra Nevada open another piste** - The first significant precipitation in weeks brings skiable length to about 4 km. [Ahora Granada](https://www.ahoragranada.com/noticias/las-ultimas-precipitaciones-permiten-abrir-una-pista-mas-a-sierra-nevada/)
-- **Metro de Granada adds NaviLens guidance for visually impaired passengers** - The Junta is installing the codes at 26 stops and stations. [Granada Digital](https://www.granadadigital.es/app-orientacion-personas-discapacidad-metro-granada/)
-- **UGR marks 500 years since the Real Cédula of Carlos V** - The University of Granada commemorates the royal decree that led to its founding. [Granada Digital](https://www.granadadigital.es/ugr-500-anos-cedula-calos-v/)
-- **Covirán Granada in crisis as new coach arrives** - Analysis of the open fronts facing the incoming coach: league position, returning injured players such as Van Vliet, and reconnecting with fans. [Granada Digital](https://www.granadadigital.es/frentes-abiertos-coviran-crisis-nuevo-entrenador/)
-- **Spain's U-17s reach the semi-finals after a comeback against Argentina** - The side won on penalties, and a Granada CF player played 57 minutes. [Granada Digital](https://www.granadadigital.es/espana-sub17-remonta-argentina-semifinales/)
-- **Christmas programmes begin across the province** - Otura's lighting-up will feature an ice-skating rink, and Alhendín has announced a Christmas programme for all ages. [Ahora Granada](https://www.ahoragranada.com/noticias/otura-enciende-navidad-en-la-que-una-pista-de-patinaje-sobre-hielo-sera-el-principal-aliciente/)
+- **Sierra Nevada closes the holiday weekend with 14,729 users** - The resort logged about 6,920 skiers on the slopes, with the rest taking part in activities at Pradollano and Borreguiles. Canal Sur reports six slopes open. [Granada Digital](https://www.granadadigital.es/sierra-nevada-usuarios-puente-diciembre/)
+- **Audiencia de Granada convicts woman over 122-hectare fire** - She was found guilty of negligently starting the blaze. She was fined €1,260 and ordered to pay €235,649 in compensation. [Infobae](https://www.infobae.com/espana/2026/12/09/la-audiencia-de-granada-condena-a-una-mujer-por-provocar-por-imprudencia-un-incendio-que-arraso-122-hectareas-pagara-1260-euros-de-multa-y-235649-euros-en-indemnizaciones/)
+- **"La bola negra" earns seven Golden Globe nominations** - The Los Javis film was partly shot at locations around Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/la-bola-negra-rodada-en-varios-puntos-de-granada-suma-siete-nominaciones-a-los-globos-de-oro/)
+- **University of Granada marks 500 years since Carlos V's royal decree** - The decree of 1526 led to the university's founding. [Motril Digital](https://www.motrildigital.news/la-universidad-de-granada-conmemora-los-500-anos-de-la-real-cedula-de-carlos-v-que-dio-origen-a-su-fundacion)
+- **Body of a man found at El Pozuelo beach, Albuñol** - The body was found floating on 7 December and an investigation is under way. Ahora Granada describes the man as a diver. [Motril Digital](https://www.motrildigital.news/albunol-investigan-la-muerte-de-un-hombre-cuyo-cuerpo-aparecio-flotando-en-la-playa-de-el-pozuelo)
+- **Prosecutors seek 10 years for punch that blinded a man in Motril** - They also request €35,000 in compensation. [Motril Digital](https://www.motrildigital.news/motril-la-fiscalia-pide-10-anos-de-carcel-y-35-000-euros-de-indemnizacion-por-dejar-ciego-de-un-ojo-a-un-hombre-de-un-punetazo)
+- **Guardia Civil investigates man over mastiff puppy's death in Güéjar Sierra** - He is under investigation for animal cruelty. [Motril Digital](https://www.motrildigital.news/granada-la-guardia-civil-esclarece-la-muerte-de-un-cachorro-de-mastin-en-guejar-sierra-e-investiga-a-un-hombre-por-maltrato-animal)
+- **Granada football round-up** - CF Motril beat Arenas de Armilla 1-0 with a late goal. Granada CF's Diallo reported racist abuse at Sporting's El Molinón stadium. [Motril Digital](https://www.motrildigital.news/el-cf-motril-doblega-al-arenas-de-armilla-con-un-final-de-infarto-1-0)
 
 ## National news
 
-- **Right-wing parties begin talks on forming a government** - The PP and Vox opened negotiations after the right's general election win. [The Local](https://www.thelocal.es/20261203/spanish-right-and-far-right-begin-talks-to-form-next-government)
-- **How the PP could govern without Vox** - The Local sets out the alternative routes to forming a government. [The Local](https://www.thelocal.es/20261202/how-spains-pp-could-form-a-government-without-far-right-vox)
-- **Caretaker government rejects PP handover demands** - The outgoing government says it will not accept requests it calls "illegal or insidious" in the transfer of power, according to elDiario.es. [elDiario.es](https://www.eldiario.es/politica/gobierno-funciones-responde-pp-no-aceptara-exigencias-ilegales-insidiosas-traspaso-poderes_1_13720973.html)
-- **Marlaska to join the Supreme Court** - Fernando Grande-Marlaska will not collect his deputy's seat and will take up a post at the Supreme Court, per elDiario.es. [elDiario.es](https://www.eldiario.es/politica/marlaska-no-recogera-acta-diputado-incorporara-tribunal-supremo_1_13721139.html)
-- **Migrants in Spain fear the future as the right prepares to govern** - The Local reports on anxiety among migrant communities. [The Local](https://www.thelocal.es/20261207/migrants-in-spain-fear-future-as-right-prepares-to-take-power)
-- **Adif plans inspection of crashed Iryo train at Adamuz** - The on-site inspection of the damaged carriages is scheduled for 14 December, according to Cordópolis. [Cordópolis](https://cordopolis.eldiario.es/cordoba-hoy/tribunales/adif-preve-realizar-14-diciembre-inspeccion-ocular-coches-siniestrados-tren-iryo-adamuz_1_13720086.html)
+- **Vox sets conditions for a deal with the PP** - The party says any agreement hinges on "national priority", "remigration" and tax cuts. It calls entering government secondary. [Infobae](https://www.infobae.com/espana/2026/12/08/vox-repite-que-el-acuerdo-con-el-pp-pasa-por-la-prioridad-nacional-la-remigracion-y-la-bajada-de-impuestos-y-afirma-que-entrar-en-el-gobierno-es-secundario/)
+- **PP and Vox appeal the 29 November result in Melilla** - They have filed challenges with the electoral board. [Infobae](https://www.infobae.com/espana/2026/12/08/pp-y-vox-presentan-sus-recursos-a-la-junta-electoral-para-impugnar-el-29n-en-melilla/)
+- **High turnout on 29 November brings parties about €45.8M** - The PP's share is up to about €21.5M. [Infobae](https://www.infobae.com/espana/2026/12/09/el-premio-economico-de-la-alta-participacion-el-29-n-los-partidos-con-representacion-se-llevaran-mas-de-458-millones-de-euros/)
+- **Sito Miñanco remanded in custody without bail** - The judge cited flight risk and risk of reoffending after his latest arrest. [Infobae](https://www.infobae.com/espana/2026/12/08/la-jueza-envia-a-prision-sin-fianza-a-sito-minanco-tras-su-ultima-detencion-al-apreciar-riesgo-de-fuga-y-reiteracion-delictiva/)
+- **Banco de España sees signs of an AI bubble at some firms** - It flags risks at Nvidia and other chipmakers. [Infobae](https://www.infobae.com/espana/2026/12/09/el-banco-de-espana-ve-senales-de-burbuja-en-algunas-empresas-de-inteligencia-artificial-los-riesgos-de-nvidia-y-otros-fabricantes-de-chips/)
+- **Comics creator Frank Miller dies at 69** - He created "300" and "Sin City" and wrote Batman: "The Dark Knight Returns". [elDiario.es](https://www.eldiario.es/cultura/muere-69-anos-frank-miller-dibujante-300-city-batman-retorno-caballero-oscuro_1_13722841.html)
+
+## Good to know
+
+- **Frost warning:** AEMET forecasts sub-zero temperatures and frost in several parts of Spain this week. Granada's overnight low is 0 °C on Wednesday and Thursday, with highs of 15-16 °C. [Infobae](https://www.infobae.com/espana/2026/12/09/termometros-por-debajo-de-los-0-grados-y-heladas-en-varias-zonas-de-espana-la-aemet-preve-ambiente-frio-estos-dias/)
+- **Power cuts:** Residents of north Granada and La Chana complain of repeated outages. The article cites nearly 50 cable thefts in 2026. [Granada Digital](https://www.granadadigital.es/cortes-luz-granada-vecinos/)
 

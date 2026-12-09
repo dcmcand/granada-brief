@@ -5,34 +5,40 @@ lang: es
 
 [English](/) | **Español**
 
-# Resumen de Granada - martes 8 de diciembre de 2026
+# Resumen de Granada - miércoles 9 de diciembre de 2026
 
-**De un vistazo:** Seco y con cielos mayormente despejados, con una máxima de 15 °C y una mínima de 0 °C, así que la mañana será fría. La AEMET no prevé lluvias ni avisos en la cuenca del Genil hasta el jueves. Hoy es festivo por la Inmaculada Concepción, por lo que es probable que la mayoría de los comercios y oficinas públicas permanezcan cerrados.
+**De un vistazo:** Cielos despejados en Granada, con una mínima de 0 °C y una máxima de 15 °C y sin lluvia prevista, según la AEMET. Se esperan heladas en varias zonas de España esta semana. El Granada CF recibe esta noche al CD Tenerife a las 21:00 h.
 
 ## Próximos eventos
 
-**Sábado 12 de diciembre**
-- **Raphael, gira "Raphaelísimo"** - Palacio de Deportes, 21:30 h, entradas desde 44 euros. La gira del cantante hace parada en Granada. [La Ganzúa](https://www.laganzua.net/conciertos/raphael-granada-1015380)
+**Miércoles 9 de diciembre**
+- **Granada CF - CD Tenerife** - Estadio Los Cármenes, 21:00 h. El Granada, tercero en la clasificación, aspira a mantener su posición tras el empate del domingo en el campo del Sporting de Gijón. [Canal Sur](https://www.canalsur.es/noticias/deportes/futbol/granada-on-fire-no-quiere_1_1459685.html)
+- **La Biblioteca Francisco Ayala reabre por completo** - Zaidín. Todos los servicios se reanudan tras las reparaciones de los daños causados por el terremoto. [Granada Digital](https://www.granadadigital.es/biblioteca-francisco-ayala-servicios/)
 
-**Domingo 13 de diciembre**
-- **Granada CF Femenino - Athletic Club** - Ciudad Deportiva del Granada CF, hora del partido por confirmar. Jornada 14 de la Liga F, según la página de partidos de LaLiga. [LaLiga](https://www.laliga.com/es-CO/partido/temporada-2026-2027-liga-femenina-granada-cf-athletic-club-14)
+**Sábado 12 de diciembre**
+- **Concierto de Raphael** - Granada, entradas desde 44 euros. El anuncio no indica el recinto. [El Corte Inglés](https://www.elcorteingles.es/entradas/conciertos/granada/pop/)
 
 ## Noticias locales
 
-- **Granada entra en la carrera de los Globos de Oro con "La Bola Negra"** - La película de Los Javis, rodada en parte en Granada, cuenta con siete nominaciones, entre ellas mejor drama, mejor película de habla no inglesa y mejor dirección. [Ahora Granada](https://www.ahoragranada.com/noticias/la-bola-negra-rodada-en-varios-puntos-de-granada-suma-siete-nominaciones-a-los-globos-de-oro/)
-- **Los pescadores del litoral alertan de los recortes de Bruselas** - La Comisión Europea propone reducir los días de pesca en el Mediterráneo a 97, un recorte del 32 %. El sector asegura que esto afectaría a su rentabilidad. [Granada Digital](https://www.granadadigital.es/pescadores-recortes-bruselas-final-sector/)
-- **La lluvia permite a Sierra Nevada abrir una pista más** - Las primeras precipitaciones importantes en semanas elevan la longitud esquiable a unos 4 km. [Ahora Granada](https://www.ahoragranada.com/noticias/las-ultimas-precipitaciones-permiten-abrir-una-pista-mas-a-sierra-nevada/)
-- **El Metro de Granada incorpora guiado NaviLens para viajeros con discapacidad visual** - La Junta está instalando los códigos en 26 paradas y estaciones. [Granada Digital](https://www.granadadigital.es/app-orientacion-personas-discapacidad-metro-granada/)
-- **La UGR conmemora los 500 años de la Real Cédula de Carlos V** - La Universidad de Granada recuerda el decreto real que dio lugar a su fundación. [Granada Digital](https://www.granadadigital.es/ugr-500-anos-cedula-calos-v/)
-- **El Covirán Granada, en crisis con la llegada de un nuevo entrenador** - Análisis de los frentes abiertos que encontrará el técnico entrante: la posición en la liga, el regreso de lesionados como Van Vliet y la reconexión con la afición. [Granada Digital](https://www.granadadigital.es/frentes-abiertos-coviran-crisis-nuevo-entrenador/)
-- **La selección española sub-17 alcanza las semifinales tras remontar a Argentina** - El equipo se impuso en la tanda de penaltis, y un jugador del Granada CF disputó 57 minutos. [Granada Digital](https://www.granadadigital.es/espana-sub17-remonta-argentina-semifinales/)
-- **Arranca la programación navideña por toda la provincia** - El encendido de luces de Otura contará con una pista de patinaje sobre hielo, y Alhendín ha anunciado una programación navideña para todas las edades. [Ahora Granada](https://www.ahoragranada.com/noticias/otura-enciende-navidad-en-la-que-una-pista-de-patinaje-sobre-hielo-sera-el-principal-aliciente/)
+- **Sierra Nevada cierra el puente con 14.729 usuarios** - La estación registró unos 6.920 esquiadores en las pistas, y el resto participó en actividades en Pradollano y Borreguiles. Canal Sur informa de que hay seis pistas abiertas. [Granada Digital](https://www.granadadigital.es/sierra-nevada-usuarios-puente-diciembre/)
+- **La Audiencia de Granada condena a una mujer por un incendio que arrasó 122 hectáreas** - Fue declarada culpable de provocar el fuego por imprudencia. Se le impone una multa de 1.260 euros y el pago de 235.649 euros en concepto de indemnización. [Infobae](https://www.infobae.com/espana/2026/12/09/la-audiencia-de-granada-condena-a-una-mujer-por-provocar-por-imprudencia-un-incendio-que-arraso-122-hectareas-pagara-1260-euros-de-multa-y-235649-euros-en-indemnizaciones/)
+- **"La bola negra" obtiene siete nominaciones a los Globos de Oro** - La película de Los Javis se rodó en parte en diversos puntos de Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/la-bola-negra-rodada-en-varios-puntos-de-granada-suma-siete-nominaciones-a-los-globos-de-oro/)
+- **La Universidad de Granada conmemora los 500 años de la real cédula de Carlos V** - La cédula de 1526 dio origen a la fundación de la universidad. [Motril Digital](https://www.motrildigital.news/la-universidad-de-granada-conmemora-los-500-anos-de-la-real-cedula-de-carlos-v-que-dio-origen-a-su-fundacion)
+- **Hallan el cadáver de un hombre en la playa de El Pozuelo, en Albuñol** - El cuerpo apareció flotando el 7 de diciembre y se ha abierto una investigación. Ahora Granada describe al hombre como buceador. [Motril Digital](https://www.motrildigital.news/albunol-investigan-la-muerte-de-un-hombre-cuyo-cuerpo-aparecio-flotando-en-la-playa-de-el-pozuelo)
+- **La Fiscalía pide 10 años de cárcel por un puñetazo que dejó ciego a un hombre en Motril** - Solicita además 35.000 euros de indemnización. [Motril Digital](https://www.motrildigital.news/motril-la-fiscalia-pide-10-anos-de-carcel-y-35-000-euros-de-indemnizacion-por-dejar-ciego-de-un-ojo-a-un-hombre-de-un-punetazo)
+- **La Guardia Civil investiga a un hombre por la muerte de un cachorro de mastín en Güéjar Sierra** - Está investigado por un presunto delito de maltrato animal. [Motril Digital](https://www.motrildigital.news/granada-la-guardia-civil-esclarece-la-muerte-de-un-cachorro-de-mastin-en-guejar-sierra-e-investiga-a-un-hombre-por-maltrato-animal)
+- **Resumen del fútbol granadino** - El CF Motril se impuso al Arenas de Armilla por 1-0 con un gol en el tramo final. Diallo, del Granada CF, denunció insultos racistas en El Molinón, el estadio del Sporting. [Motril Digital](https://www.motrildigital.news/el-cf-motril-doblega-al-arenas-de-armilla-con-un-final-de-infarto-1-0)
 
 ## Noticias nacionales
 
-- **Los partidos de derecha inician las conversaciones para formar gobierno** - El PP y Vox abrieron las negociaciones tras la victoria de la derecha en las elecciones generales. [The Local](https://www.thelocal.es/20261203/spanish-right-and-far-right-begin-talks-to-form-next-government)
-- **Cómo podría gobernar el PP sin Vox** - The Local expone las vías alternativas para formar gobierno. [The Local](https://www.thelocal.es/20261202/how-spains-pp-could-form-a-government-without-far-right-vox)
-- **El Gobierno en funciones rechaza las exigencias del PP sobre el traspaso de poderes** - El Ejecutivo saliente afirma que no aceptará peticiones que considera "ilegales o insidiosas" en la transición, según elDiario.es. [elDiario.es](https://www.eldiario.es/politica/gobierno-funciones-responde-pp-no-aceptara-exigencias-ilegales-insidiosas-traspaso-poderes_1_13720973.html)
-- **Marlaska se incorporará al Tribunal Supremo** - Fernando Grande-Marlaska no recogerá su acta de diputado y ocupará un puesto en el Tribunal Supremo, según elDiario.es. [elDiario.es](https://www.eldiario.es/politica/marlaska-no-recogera-acta-diputado-incorporara-tribunal-supremo_1_13721139.html)
-- **Los inmigrantes en España temen por el futuro ante la llegada al poder de la derecha** - The Local informa de la inquietud entre las comunidades migrantes. [The Local](https://www.thelocal.es/20261207/migrants-in-spain-fear-future-as-right-prepares-to-take-power)
-- **Adif prevé realizar una inspección ocular del tren Iryo siniestrado en Adamuz** - La inspección in situ de los coches dañados está prevista para el 14 de diciembre, según Cordópolis. [Cordópolis](https://cordopolis.eldiario.es/cordoba-hoy/tribunales/adif-preve-realizar-14-diciembre-inspeccion-ocular-coches-siniestrados-tren-iryo-adamuz_1_13720086.html)
+- **Vox fija sus condiciones para un acuerdo con el PP** - El partido sostiene que cualquier pacto depende de la «prioridad nacional», la «remigración» y la bajada de impuestos. Considera secundario entrar en el Gobierno. [Infobae](https://www.infobae.com/espana/2026/12/08/vox-repite-que-el-acuerdo-con-el-pp-pasa-por-la-prioridad-nacional-la-remigracion-y-la-bajada-de-impuestos-y-afirma-que-entrar-en-el-gobierno-es-secundario/)
+- **PP y Vox recurren el resultado del 29 de noviembre en Melilla** - Han presentado recursos ante la junta electoral. [Infobae](https://www.infobae.com/espana/2026/12/08/pp-y-vox-presentan-sus-recursos-a-la-junta-electoral-para-impugnar-el-29n-en-melilla/)
+- **La alta participación del 29 de noviembre reportará a los partidos unos 45,8 millones de euros** - La parte del PP asciende a unos 21,5 millones. [Infobae](https://www.infobae.com/espana/2026/12/09/el-premio-economico-de-la-alta-participacion-el-29-n-los-partidos-con-representacion-se-llevaran-mas-de-458-millones-de-euros/)
+- **Sito Miñanco, en prisión sin fianza** - La jueza apreció riesgo de fuga y de reiteración delictiva tras su última detención. [Infobae](https://www.infobae.com/espana/2026/12/08/la-jueza-envia-a-prision-sin-fianza-a-sito-minanco-tras-su-ultima-detencion-al-apreciar-riesgo-de-fuga-y-reiteracion-delictiva/)
+- **El Banco de España ve señales de burbuja en algunas empresas de inteligencia artificial** - Advierte de los riesgos de Nvidia y otros fabricantes de chips. [Infobae](https://www.infobae.com/espana/2026/12/09/el-banco-de-espana-ve-senales-de-burbuja-en-algunas-empresas-de-inteligencia-artificial-los-riesgos-de-nvidia-y-otros-fabricantes-de-chips/)
+- **Muere a los 69 años el autor de cómics Frank Miller** - Creó «300» y «Sin City» y escribió Batman: «El regreso del Caballero Oscuro». [elDiario.es](https://www.eldiario.es/cultura/muere-69-anos-frank-miller-dibujante-300-city-batman-retorno-caballero-oscuro_1_13722841.html)
+
+## Conviene saber
+
+- **Aviso por heladas:** la AEMET prevé temperaturas bajo cero y heladas en varias zonas de España esta semana. La mínima nocturna en Granada es de 0 °C el miércoles y el jueves, con máximas de 15-16 °C. [Infobae](https://www.infobae.com/espana/2026/12/09/termometros-por-debajo-de-los-0-grados-y-heladas-en-varias-zonas-de-espana-la-aemet-preve-ambiente-frio-estos-dias/)
+- **Cortes de luz:** los vecinos del norte de Granada y de La Chana se quejan de apagones repetidos. El artículo menciona casi 50 robos de cable en 2026. [Granada Digital](https://www.granadadigital.es/cortes-luz-granada-vecinos/)
