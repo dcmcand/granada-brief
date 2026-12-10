@@ -5,41 +5,54 @@ lang: en
 
 **English** | [Español](/es/)
 
-# Granada Briefing - Wednesday 9 December 2026
+# Granada Briefing - Thursday 10 December 2026
 
-**Today at a glance:** Clear skies in Granada, with a low of 0 °C and a high of 15 °C and no rain forecast, per AEMET. Frost is expected in several parts of Spain this week. Granada CF host CD Tenerife tonight at 21:00.
+**Today at a glance:** Dry and clear in Granada, with a low of 1°C and a high of 16°C, according to AEMET. Nationally, AEMET has issued fog, dust-haze and cold warnings, with minimums down to -6°C in some regions. No national holiday falls in the next seven days.
 
 ## Upcoming happenings
 
-**Wednesday 9 December**
-- **Granada CF vs CD Tenerife** - Estadio Los Cármenes, 21:00. Granada, third in the table, aim to hold their position after Sunday's draw at Sporting de Gijón. [Canal Sur](https://www.canalsur.es/noticias/deportes/futbol/granada-on-fire-no-quiere_1_1459685.html)
-- **Biblioteca Francisco Ayala reopens fully** - Zaidín. All services resume after repairs to earthquake damage. [Granada Digital](https://www.granadadigital.es/biblioteca-francisco-ayala-servicios/)
+**Thursday 10 December**
+- **Mercados Navideños de Granada** - Granada city, through 6 January. Daily Christmas market programme; hours and prices not confirmed. [Turismo de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
+- **Videomapping navideño** - Granada city, through 6 January. Seasonal projection show; times not confirmed. [Turismo de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
+- **Semana del Mayor** - Lanjarón, 9-13 December. Activities and Christmas events for older residents. [Motril Digital](https://www.motrildigital.news/lanjaron-celebra-del-9-al-13-de-diciembre-la-semana-del-mayor-con-actividades-convivencia-y-ambiente-navideno)
+- **Ruta de Belenes** - Granada city, through 5 January. Nativity-scene trail, including a 30 m² monumental belén in the Ayuntamiento courtyard. [Turismo de Granada](https://www.turgranada.es/es/eventos/ruta-de-belenes-2026)
+
+**Friday 11 December**
+- **Navidad de ida y vuelta** - Granada. Listed on the tourism agenda for this date; venue, time and price not confirmed. [Turismo de Granada](https://www.turgranada.es/es/eventos/navidad-de-ida-y-vuelta)
 
 **Saturday 12 December**
-- **Raphael in concert** - Granada, tickets from €44. The venue is not stated in the listing. [El Corte Inglés](https://www.elcorteingles.es/entradas/conciertos/granada/pop/)
+- **Flu vaccination point, no appointment** - Mercado Municipal, Almuñécar. Open vaccination point for the flu jab. [Motril Digital](https://www.motrildigital.news/almunecar-habilita-este-sabado-un-punto-de-vacunacion-contra-la-gripe-en-el-mercado-municipal-sin-cita-previa)
+- **Patrimonio Flamenco: La Chumbera, El Sacromonte** - Granada, final day of the series (6 Nov to 12 Dec). Times not confirmed. [Turismo de Granada](https://www.turgranada.es/es/eventos/patrimonio-flamenco-la-chumbera-el-sacromonte_2026)
+
+**Wednesday 16 December**
+- **Así canta Jerez, 15th anniversary concert** - Motril. Free concert. [Motril Digital](https://www.motrildigital.news/motril-asi-canta-jerez-celebra-su-15o-aniversario-con-un-concierto-gratuito-el-proximo-16-de-diciembre)
+
+**Ongoing exhibitions**
+- **El eco de Los Ángeles: retrospectiva 1963-1976** - Granada, through 8 January. [Turismo de Granada](https://www.turgranada.es/es/eventos/el-eco-de-los-%C3%A1ngeles-retrospectiva-de-1963-a-1976)
+- **V Centenario de Carlos V en la Alhambra** - Alhambra, through 28 February. [Turismo de Granada](https://www.turgranada.es/es/eventos/v-centenario-de-carlos-v-en-la-alhambra)
 
 ## Local news
 
-- **Sierra Nevada closes the holiday weekend with 14,729 users** - The resort logged about 6,920 skiers on the slopes, with the rest taking part in activities at Pradollano and Borreguiles. Canal Sur reports six slopes open. [Granada Digital](https://www.granadadigital.es/sierra-nevada-usuarios-puente-diciembre/)
-- **Audiencia de Granada convicts woman over 122-hectare fire** - She was found guilty of negligently starting the blaze. She was fined €1,260 and ordered to pay €235,649 in compensation. [Infobae](https://www.infobae.com/espana/2026/12/09/la-audiencia-de-granada-condena-a-una-mujer-por-provocar-por-imprudencia-un-incendio-que-arraso-122-hectareas-pagara-1260-euros-de-multa-y-235649-euros-en-indemnizaciones/)
-- **"La bola negra" earns seven Golden Globe nominations** - The Los Javis film was partly shot at locations around Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/la-bola-negra-rodada-en-varios-puntos-de-granada-suma-siete-nominaciones-a-los-globos-de-oro/)
-- **University of Granada marks 500 years since Carlos V's royal decree** - The decree of 1526 led to the university's founding. [Motril Digital](https://www.motrildigital.news/la-universidad-de-granada-conmemora-los-500-anos-de-la-real-cedula-de-carlos-v-que-dio-origen-a-su-fundacion)
-- **Body of a man found at El Pozuelo beach, Albuñol** - The body was found floating on 7 December and an investigation is under way. Ahora Granada describes the man as a diver. [Motril Digital](https://www.motrildigital.news/albunol-investigan-la-muerte-de-un-hombre-cuyo-cuerpo-aparecio-flotando-en-la-playa-de-el-pozuelo)
-- **Prosecutors seek 10 years for punch that blinded a man in Motril** - They also request €35,000 in compensation. [Motril Digital](https://www.motrildigital.news/motril-la-fiscalia-pide-10-anos-de-carcel-y-35-000-euros-de-indemnizacion-por-dejar-ciego-de-un-ojo-a-un-hombre-de-un-punetazo)
-- **Guardia Civil investigates man over mastiff puppy's death in Güéjar Sierra** - He is under investigation for animal cruelty. [Motril Digital](https://www.motrildigital.news/granada-la-guardia-civil-esclarece-la-muerte-de-un-cachorro-de-mastin-en-guejar-sierra-e-investiga-a-un-hombre-por-maltrato-animal)
-- **Granada football round-up** - CF Motril beat Arenas de Armilla 1-0 with a late goal. Granada CF's Diallo reported racist abuse at Sporting's El Molinón stadium. [Motril Digital](https://www.motrildigital.news/el-cf-motril-doblega-al-arenas-de-armilla-con-un-final-de-infarto-1-0)
+- **Granada takes 2027 budget to the 30 December plenary** - The city budget rises by 29.5 million euros to 387.9 million. It includes 1.7 million for protected housing, 18.67 million for investment and a 36.72% increase for culture. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-llevara-al-pleno-del-dia-30-su-presupuesto-de-2027-que-crecera-en-295-millones-de-euros/)
+- **Motorcyclist killed on Gran Vía** - A 31-year-old man died after his motorcycle hit a lamppost shortly after midnight on the night of 8-9 December. His female passenger was seriously injured. [Ahora Granada](https://www.ahoragranada.com/noticias/un-fallecido-y-una-herida-al-chocar-una-moto-contra-una-farola-en-la-gran-via-de-granada/)
+- **Woman dies in Maracena duplex fire** - A 41-year-old woman died in a fire on calle Ribera, reported around 12:55. [Ahora Granada](https://www.ahoragranada.com/noticias/muere-una-mujer-en-el-incendio-de-una-vivienda-en-maracena/)
+- **Granada CF lose 0-2 at home to Tenerife** - The defeat at Nuevo Los Cármenes is the club's first in almost two months. Coach Pacheta has asked for calm after criticism. [Granada Digital](https://www.granadadigital.es/granada-tenerife-derrota-los-carmenes/)
+- **Diputación honours Calatayud, Pérez Martínez and Patricia Guerrero** - Nine figures and groups from the province received the 2026 Honores y Distinciones. [Motril Digital](https://www.motrildigital.news/granada-emilio-calatayud-antonio-perez-martinez-patricia-guerrero-y-otras-seis-figuras-reciben-los-honores-y-distinciones-2026)
+- **Nativity scene for Adamuz and Urda rail victims sparks controversy** - A Granada belén commemorating the 115 victims has drawn criticism. [Motril Digital](https://www.motrildigital.news/iban-de-camino-un-belen-de-granada-recuerda-a-las-115-victimas-de-adamuz-y-urda-y-desata-la-polemica)
+- **PSOE warns of "collapse" in central Granada** - The party cites traffic and blocked access points in the centre, Realejo and Albaicín. It is calling for a safety plan for residents. [Ahora Granada](https://www.ahoragranada.com/noticias/el-psoe-denuncia-el-colapso-del-centro-de-granada-y-reclama-un-plan-de-seguridad-para-los-residentes/)
+- **Winter road plan for the province** - The 2026/27 plan deploys 428 staff and 56 snowplows, backed by 36 salt depots. [Ahora Granada](https://www.ahoragranada.com/noticias/dispositivo-de-vialidad-invernal-en-granada-428-efectivos-y-56-quitanieves-para-actuar-ante-temporales/)
 
 ## National news
 
-- **Vox sets conditions for a deal with the PP** - The party says any agreement hinges on "national priority", "remigration" and tax cuts. It calls entering government secondary. [Infobae](https://www.infobae.com/espana/2026/12/08/vox-repite-que-el-acuerdo-con-el-pp-pasa-por-la-prioridad-nacional-la-remigracion-y-la-bajada-de-impuestos-y-afirma-que-entrar-en-el-gobierno-es-secundario/)
-- **PP and Vox appeal the 29 November result in Melilla** - They have filed challenges with the electoral board. [Infobae](https://www.infobae.com/espana/2026/12/08/pp-y-vox-presentan-sus-recursos-a-la-junta-electoral-para-impugnar-el-29n-en-melilla/)
-- **High turnout on 29 November brings parties about €45.8M** - The PP's share is up to about €21.5M. [Infobae](https://www.infobae.com/espana/2026/12/09/el-premio-economico-de-la-alta-participacion-el-29-n-los-partidos-con-representacion-se-llevaran-mas-de-458-millones-de-euros/)
-- **Sito Miñanco remanded in custody without bail** - The judge cited flight risk and risk of reoffending after his latest arrest. [Infobae](https://www.infobae.com/espana/2026/12/08/la-jueza-envia-a-prision-sin-fianza-a-sito-minanco-tras-su-ultima-detencion-al-apreciar-riesgo-de-fuga-y-reiteracion-delictiva/)
-- **Banco de España sees signs of an AI bubble at some firms** - It flags risks at Nvidia and other chipmakers. [Infobae](https://www.infobae.com/espana/2026/12/09/el-banco-de-espana-ve-senales-de-burbuja-en-algunas-empresas-de-inteligencia-artificial-los-riesgos-de-nvidia-y-otros-fabricantes-de-chips/)
-- **Comics creator Frank Miller dies at 69** - He created "300" and "Sin City" and wrote Batman: "The Dark Knight Returns". [elDiario.es](https://www.eldiario.es/cultura/muere-69-anos-frank-miller-dibujante-300-city-batman-retorno-caballero-oscuro_1_13722841.html)
+- **Sánchez to discuss power handover with the right-wing bloc** - The talks are set for next Monday, 14 December, according to The Local. Infobae reports that Sánchez and Feijóo will meet at La Moncloa that day. [The Local](https://www.thelocal.es/20261209/spains-sanchez-to-discuss-power-handover-to-right-wing-bloc-next-monday)
+- **PSOE's new leadership postpones succession debate** - The party's new "dirección política" is focusing on opposing PP and Vox rather than on who succeeds Sánchez. [Público](https://www.publico.es/politica/partidos/nueva-direccion-politica-psoe-aplaza-debate-sobre-sucesion-sanchez-centra-oposicion-pp-vox.html)
+- **Adamuz train black box: stopping was not possible** - Data from the Alvia recorder reportedly show the driver could not have avoided the collision. [Infobae](https://www.infobae.com/espana/2026/12/09/la-caja-negra-del-tren-de-renfe-accidentado-en-adamuz-verifica-que-el-maquinista-no-pudo-evitar-el-choque-la-circulacion-fue-normal-hasta-430-segundos-antes-del-impacto/)
+- **Supreme Court upholds Dani Alves's acquittal** - The court confirmed the footballer's acquittal in the 2022 rape case. [Público](https://www.publico.es/mujer/violencia-machista/supremo-confirma-absolucion-dani-alves-violacion-joven-2022.html)
+- **Vox's offensive against the overseas vote** - Público says CERA data show Vox's overseas vote has grown more than 112% since 2023. [Público](https://www.publico.es/politica/partidos/cuatro-datos-desmontan-bulo-vox-sobre-voto-exterior.html)
+- **Housing market cools** - One in ten sellers has cut the asking price, by an average of 28,000 euros, according to Infobae. [Infobae](https://www.infobae.com/espana/2026/12/10/el-precio-de-la-vivienda-empieza-a-enfriarse-uno-de-cada-diez-propietarios-rebaja-su-casa-en-venta-28000-euros-de-media/)
 
 ## Good to know
 
-- **Frost warning:** AEMET forecasts sub-zero temperatures and frost in several parts of Spain this week. Granada's overnight low is 0 °C on Wednesday and Thursday, with highs of 15-16 °C. [Infobae](https://www.infobae.com/espana/2026/12/09/termometros-por-debajo-de-los-0-grados-y-heladas-en-varias-zonas-de-espana-la-aemet-preve-ambiente-frio-estos-dias/)
-- **Power cuts:** Residents of north Granada and La Chana complain of repeated outages. The article cites nearly 50 cable thefts in 2026. [Granada Digital](https://www.granadadigital.es/cortes-luz-granada-vecinos/)
+- **Cold and fog:** AEMET warns of fog, dust haze and minimums down to -6°C in parts of Spain. Eight regions are on cold alert. [Infobae](https://www.infobae.com/espana/2026/12/10/la-aemet-alerta-de-la-llegada-de-vientos-humedos-que-traeran-lluvias-a-espana-avisos-este-jueves-por-nieblas-calima-y-minimas-de-6-grados/)
+- **Flavoured vapes:** Spain is banning flavoured vapes. [The Local](https://www.thelocal.es/20261209/why-spain-has-banned-flavoured-vapes)
 
