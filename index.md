@@ -5,54 +5,52 @@ lang: en
 
 **English** | [Español](/es/)
 
-# Granada Briefing - Thursday 10 December 2026
+# Granada Briefing - Friday 11 December 2026
 
-**Today at a glance:** Dry and clear in Granada, with a low of 1°C and a high of 16°C, according to AEMET. Nationally, AEMET has issued fog, dust-haze and cold warnings, with minimums down to -6°C in some regions. No national holiday falls in the next seven days.
+**Today at a glance:** Dry and mild in Granada, with a high of 16C and a low of 4C and no rain forecast through Wednesday, according to AEMET. Rain chances rise on Thursday 17 December, when the high drops to 14C.
 
 ## Upcoming happenings
 
-**Thursday 10 December**
-- **Mercados Navideños de Granada** - Granada city, through 6 January. Daily Christmas market programme; hours and prices not confirmed. [Turismo de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
-- **Videomapping navideño** - Granada city, through 6 January. Seasonal projection show; times not confirmed. [Turismo de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
-- **Semana del Mayor** - Lanjarón, 9-13 December. Activities and Christmas events for older residents. [Motril Digital](https://www.motrildigital.news/lanjaron-celebra-del-9-al-13-de-diciembre-la-semana-del-mayor-con-actividades-convivencia-y-ambiente-navideno)
-- **Ruta de Belenes** - Granada city, through 5 January. Nativity-scene trail, including a 30 m² monumental belén in the Ayuntamiento courtyard. [Turismo de Granada](https://www.turgranada.es/es/eventos/ruta-de-belenes-2026)
-
 **Friday 11 December**
-- **Navidad de ida y vuelta** - Granada. Listed on the tourism agenda for this date; venue, time and price not confirmed. [Turismo de Granada](https://www.turgranada.es/es/eventos/navidad-de-ida-y-vuelta)
+- **Navidad de ida y vuelta** - Granada, time and price not stated on the listing. Christmas event listed by the provincial tourism board. [Turgranada](https://www.turgranada.es/es/eventos/navidad-de-ida-y-vuelta)
+- **Somos 174** - Palacio de Congresos, through Saturday, free. The Diputación's provincial showcase of the culture and produce of Granada's 174 municipalities. [Granada Digital](https://www.granadadigital.es/somos-174-provincia-granada/)
+- **Navy ships open to visitors** - Motril port, 11-13 December. The Armada vessels Álvaro de Bazán and Cantabria open for public visits. Hours not confirmed. [Granada Digital](https://www.granadadigital.es/visitas-abiertas-buques-armada-motril/)
 
 **Saturday 12 December**
-- **Flu vaccination point, no appointment** - Mercado Municipal, Almuñécar. Open vaccination point for the flu jab. [Motril Digital](https://www.motrildigital.news/almunecar-habilita-este-sabado-un-punto-de-vacunacion-contra-la-gripe-en-el-mercado-municipal-sin-cita-previa)
-- **Patrimonio Flamenco: La Chumbera, El Sacromonte** - Granada, final day of the series (6 Nov to 12 Dec). Times not confirmed. [Turismo de Granada](https://www.turgranada.es/es/eventos/patrimonio-flamenco-la-chumbera-el-sacromonte_2026)
+- **Zambomba del Despojado, Favores, Cañilla, Trabajo y Luz** - Granada, time not stated. Neighbourhood Christmas zambomba. [Turgranada](https://www.turgranada.es/es/eventos/zambomba-del-despojado-favores-ca%C3%B1illa-trabajo-y-luz)
 
-**Wednesday 16 December**
-- **Así canta Jerez, 15th anniversary concert** - Motril. Free concert. [Motril Digital](https://www.motrildigital.news/motril-asi-canta-jerez-celebra-su-15o-aniversario-con-un-concierto-gratuito-el-proximo-16-de-diciembre)
+**Friday 18 December**
+- **Carrera Nocturna y de Disfraces de Navidad** - Granada. All 2,500 bibs, a record, have sold out. [Ahora Granada](https://www.ahoragranada.com/noticias/la-carrera-nocturna-y-de-disfraces-de-granada-agota-sus-2-500-dorsales/)
 
-**Ongoing exhibitions**
-- **El eco de Los Ángeles: retrospectiva 1963-1976** - Granada, through 8 January. [Turismo de Granada](https://www.turgranada.es/es/eventos/el-eco-de-los-%C3%A1ngeles-retrospectiva-de-1963-a-1976)
-- **V Centenario de Carlos V en la Alhambra** - Alhambra, through 28 February. [Turismo de Granada](https://www.turgranada.es/es/eventos/v-centenario-de-carlos-v-en-la-alhambra)
+**Running throughout the week**
+- **Mercados Navideños de Granada** - Granada, to 6 January. [Turgranada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
+- **Videomapping navideño** - Granada, to 6 January. [Turgranada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
+- **Ruta de Belenes 2026-2027** - Granada, to 5 January. [Turgranada](https://www.turgranada.es/es/eventos/ruta-de-belenes-2026)
+- **Navidad en Lanjarón** - Lanjarón, to 5 January. [Turgranada](https://www.turgranada.es/es/eventos/navidad-en-lanjar%C3%B3n)
+- **Belén Monumental de Huétor Tájar** - Huétor Tájar, to 6 January. [Turgranada](https://www.turgranada.es/es/eventos/bel%C3%A9n-monumental-sostenible-de-hu%C3%A9tor-t%C3%A1jar)
 
 ## Local news
 
-- **Granada takes 2027 budget to the 30 December plenary** - The city budget rises by 29.5 million euros to 387.9 million. It includes 1.7 million for protected housing, 18.67 million for investment and a 36.72% increase for culture. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-llevara-al-pleno-del-dia-30-su-presupuesto-de-2027-que-crecera-en-295-millones-de-euros/)
-- **Motorcyclist killed on Gran Vía** - A 31-year-old man died after his motorcycle hit a lamppost shortly after midnight on the night of 8-9 December. His female passenger was seriously injured. [Ahora Granada](https://www.ahoragranada.com/noticias/un-fallecido-y-una-herida-al-chocar-una-moto-contra-una-farola-en-la-gran-via-de-granada/)
-- **Woman dies in Maracena duplex fire** - A 41-year-old woman died in a fire on calle Ribera, reported around 12:55. [Ahora Granada](https://www.ahoragranada.com/noticias/muere-una-mujer-en-el-incendio-de-una-vivienda-en-maracena/)
-- **Granada CF lose 0-2 at home to Tenerife** - The defeat at Nuevo Los Cármenes is the club's first in almost two months. Coach Pacheta has asked for calm after criticism. [Granada Digital](https://www.granadadigital.es/granada-tenerife-derrota-los-carmenes/)
-- **Diputación honours Calatayud, Pérez Martínez and Patricia Guerrero** - Nine figures and groups from the province received the 2026 Honores y Distinciones. [Motril Digital](https://www.motrildigital.news/granada-emilio-calatayud-antonio-perez-martinez-patricia-guerrero-y-otras-seis-figuras-reciben-los-honores-y-distinciones-2026)
-- **Nativity scene for Adamuz and Urda rail victims sparks controversy** - A Granada belén commemorating the 115 victims has drawn criticism. [Motril Digital](https://www.motrildigital.news/iban-de-camino-un-belen-de-granada-recuerda-a-las-115-victimas-de-adamuz-y-urda-y-desata-la-polemica)
-- **PSOE warns of "collapse" in central Granada** - The party cites traffic and blocked access points in the centre, Realejo and Albaicín. It is calling for a safety plan for residents. [Ahora Granada](https://www.ahoragranada.com/noticias/el-psoe-denuncia-el-colapso-del-centro-de-granada-y-reclama-un-plan-de-seguridad-para-los-residentes/)
-- **Winter road plan for the province** - The 2026/27 plan deploys 428 staff and 56 snowplows, backed by 36 salt depots. [Ahora Granada](https://www.ahoragranada.com/noticias/dispositivo-de-vialidad-invernal-en-granada-428-efectivos-y-56-quitanieves-para-actuar-ante-temporales/)
+- **Granada 2027 budget goes to plenary on 30 December** - The city budget rises by €29.5M to €387.9M, with more for housing, culture and public services. The PSOE opposition says it "borders on negligence" and lacks funds for overtime, transport and the urban plan. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-llevara-al-pleno-del-dia-30-su-presupuesto-de-2027-que-crecera-en-295-millones-de-euros/)
+- **Motorcyclist killed on Gran Vía** - A 31-year-old rider died and his passenger was injured when the bike hit a lamppost in the city centre. [Motril Digital](https://www.motrildigital.news/tragedia-en-la-gran-via-de-granada-muere-un-motorista-de-31-anos-y-su-acompanante-resulta-herida)
+- **Woman dies in Maracena house fire** - Firefighters recovered the body of a 41-year-old woman after neighbours raised the alarm. The Guardia Civil has opened a judicial inquiry. [Ahora Granada](https://www.ahoragranada.com/noticias/muere-una-mujer-en-el-incendio-de-una-vivienda-en-maracena/)
+- **Nativity scene on Adamuz rail crash withdrawn** - A Granada belén recreating the Adamuz train accident was taken down after a victims' association objected, following public controversy. [Canal Sur](https://www.canalsur.es/noticias/andalucia/granada/retiran-belen-granada-recreaba-accidente_1_1460145.html)
+- **UGR Christmas greeting tied to Granada 2031** - The University of Granada, nearly 500 years old, released a Christmas message linked to the city's European Capital of Culture 2031 bid. [Motril Digital](https://www.motrildigital.news/granada-la-ugr-celebra-sus-casi-500-anos-de-historia-con-una-felicitacion-navidena-que-abre-las-puertas-al-futuro-de-granada-2031)
+- **Police step up Christmas presence** - Granada is part of a 5,500-officer Andalusia-wide deployment aimed at preventing thefts and scams. [Motril Digital](https://www.motrildigital.news/granada-reforzara-la-presencia-policial-en-navidad-dentro-del-despliegue-de-5-500-agentes-en-andalucia-para-prevenir-robos-y-estafas)
+- **Sierra Nevada logs 14,729 visitors over the long weekend** - The resort reports the Veleta chairlift is open. [Ahora Granada](https://www.ahoragranada.com/noticias/sierra-nevada-cierra-puente-con-14-729-usuarios/)
+- **175 kg of hashish traced to Granada** - Police in Murcia intercepted a vehicle from Granada carrying the drugs and arrested three people. [Motril Digital](https://www.motrildigital.news/granada-origen-de-los-mas-de-175-kilos-de-hachis-interceptados-por-la-policia-nacional-en-murcia-con-tres-detenidos)
 
 ## National news
 
-- **Sánchez to discuss power handover with the right-wing bloc** - The talks are set for next Monday, 14 December, according to The Local. Infobae reports that Sánchez and Feijóo will meet at La Moncloa that day. [The Local](https://www.thelocal.es/20261209/spains-sanchez-to-discuss-power-handover-to-right-wing-bloc-next-monday)
-- **PSOE's new leadership postpones succession debate** - The party's new "dirección política" is focusing on opposing PP and Vox rather than on who succeeds Sánchez. [Público](https://www.publico.es/politica/partidos/nueva-direccion-politica-psoe-aplaza-debate-sobre-sucesion-sanchez-centra-oposicion-pp-vox.html)
-- **Adamuz train black box: stopping was not possible** - Data from the Alvia recorder reportedly show the driver could not have avoided the collision. [Infobae](https://www.infobae.com/espana/2026/12/09/la-caja-negra-del-tren-de-renfe-accidentado-en-adamuz-verifica-que-el-maquinista-no-pudo-evitar-el-choque-la-circulacion-fue-normal-hasta-430-segundos-antes-del-impacto/)
-- **Supreme Court upholds Dani Alves's acquittal** - The court confirmed the footballer's acquittal in the 2022 rape case. [Público](https://www.publico.es/mujer/violencia-machista/supremo-confirma-absolucion-dani-alves-violacion-joven-2022.html)
-- **Vox's offensive against the overseas vote** - Público says CERA data show Vox's overseas vote has grown more than 112% since 2023. [Público](https://www.publico.es/politica/partidos/cuatro-datos-desmontan-bulo-vox-sobre-voto-exterior.html)
-- **Housing market cools** - One in ten sellers has cut the asking price, by an average of 28,000 euros, according to Infobae. [Infobae](https://www.infobae.com/espana/2026/12/10/el-precio-de-la-vivienda-empieza-a-enfriarse-uno-de-cada-diez-propietarios-rebaja-su-casa-en-venta-28000-euros-de-media/)
+- **Sánchez asks to delay EU summit to January** - He wants the summit postponed so Feijóo can attend and the transfer of power is orderly, according to Infobae. [Infobae España](https://www.infobae.com/espana/2026/12/10/pedro-sanchez-pide-aplazar-la-cumbre-europea-a-enero-para-que-pueda-ir-feijoo-y-garantizar-un-traspaso-de-poder-ejemplar/)
+- **Electoral board says Vox challenge will not delay the Cortes** - The Junta Electoral Central is considering Vox's appeals over the overseas vote, but rules out postponing the constitution of the new parliament, per Infobae. [Infobae España](https://www.infobae.com/espana/2026/12/11/vox-no-logra-alterar-el-calendario-con-su-ofensiva-contra-el-voto-exterior-la-junta-electoral-central-descarta-que-se-tenga-que-aplazar-la-constitucion-de-las-cortes/)
+- **Judge Pedraz summons Cerdán, Leire Díez and Pérez Dolset** - He will hear all three before deciding whether to send the case against Sánchez to the Supreme Court. [Infobae España](https://www.infobae.com/espana/2026/12/10/el-juez-pedraz-llama-a-declarar-a-santos-cerdan-leire-diez-y-javier-perez-dolset-antes-de-decidir-si-lleva-a-pedro-sanchez-al-supremo/)
+- **Gibraltar deal vote delayed** - The EU Parliament vote on the post-Brexit Gibraltar agreement was postponed. The Local reports the right wing blocked the final vote. [The Local](https://www.thelocal.es/20261210/spains-right-wing-blocks-final-eu-vote-on-gibraltar-brexit-deal)
+- **Tax burden hits record 37.6% of GDP** - Spain had the OECD's fourth-largest rise in 2025, reaching its highest level in history. [Infobae España](https://www.infobae.com/espana/2026/12/10/espana-el-cuarto-pais-de-la-ocde-donde-mas-subio-la-presion-fiscal-en-2025-llega-al-376-del-pib-el-nivel-mas-alto-de-su-historia/)
+- **Inés Fernández-Ordóñez to lead the RAE** - She beat Juan Luis Cebrián and becomes the first woman to head the Real Academia Española in three centuries. [eldiario.es](https://www.eldiario.es/cultura/ines-fernandez-ordonez-gana-cebrian-convierte-primera-mujer-dirigir-rae_1_13727871.html)
 
 ## Good to know
 
-- **Cold and fog:** AEMET warns of fog, dust haze and minimums down to -6°C in parts of Spain. Eight regions are on cold alert. [Infobae](https://www.infobae.com/espana/2026/12/10/la-aemet-alerta-de-la-llegada-de-vientos-humedos-que-traeran-lluvias-a-espana-avisos-este-jueves-por-nieblas-calima-y-minimas-de-6-grados/)
-- **Flavoured vapes:** Spain is banning flavoured vapes. [The Local](https://www.thelocal.es/20261209/why-spain-has-banned-flavoured-vapes)
+- **Housing market cooling** - About one in ten sellers has cut the asking price, by roughly €28,000 on average, per Infobae. [Infobae España](https://www.infobae.com/espana/2026/12/10/el-precio-de-la-vivienda-empieza-a-enfriarse-uno-de-cada-diez-propietarios-rebaja-su-casa-en-venta-28000-euros-de-media/)
+- **Madrid-Andalusia high-speed line** - The government says there is no reopening date yet, according to Córdoba outlet Cordópolis. [Cordópolis](https://cordopolis.eldiario.es/cordoba-hoy/sociedad/gobierno-asegura-no-hay-fecha-reapertura-linea-alta-velocidad-madrid-andalucia_1_13728277.html)
 
