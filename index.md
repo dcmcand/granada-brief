@@ -5,52 +5,49 @@ lang: en
 
 **English** | [Español](/es/)
 
-# Granada Briefing - Friday 11 December 2026
+# Granada Briefing - Saturday 12 December 2026
 
-**Today at a glance:** Dry and mild in Granada, with a high of 16C and a low of 4C and no rain forecast through Wednesday, according to AEMET. Rain chances rise on Thursday 17 December, when the high drops to 14C.
+**Today at a glance:** Clear skies in Granada, with a high of 16°C, a low of 4°C and no rain. The A-92 is cut at Loja for the removal of an overturned lorry. Metro de Granada stoppages are ongoing.
 
 ## Upcoming happenings
 
-**Friday 11 December**
-- **Navidad de ida y vuelta** - Granada, time and price not stated on the listing. Christmas event listed by the provincial tourism board. [Turgranada](https://www.turgranada.es/es/eventos/navidad-de-ida-y-vuelta)
-- **Somos 174** - Palacio de Congresos, through Saturday, free. The Diputación's provincial showcase of the culture and produce of Granada's 174 municipalities. [Granada Digital](https://www.granadadigital.es/somos-174-provincia-granada/)
-- **Navy ships open to visitors** - Motril port, 11-13 December. The Armada vessels Álvaro de Bazán and Cantabria open for public visits. Hours not confirmed. [Granada Digital](https://www.granadadigital.es/visitas-abiertas-buques-armada-motril/)
-
 **Saturday 12 December**
-- **Zambomba del Despojado, Favores, Cañilla, Trabajo y Luz** - Granada, time not stated. Neighbourhood Christmas zambomba. [Turgranada](https://www.turgranada.es/es/eventos/zambomba-del-despojado-favores-ca%C3%B1illa-trabajo-y-luz)
+- **Raphael, "Raphaelísimo"** - Palacio de los Deportes, doors at 20:00. The singer performs a tour of his biggest hits. Price not confirmed. [Ahora Granada](https://www.ahoragranada.com/noticias/raphael-vuelve-a-granada-con-un-recorrido-por-sus-grandes-exitos/)
+- **Zambomba del Despojado, Favores, Cañilla, Trabajo y Luz** - Granada, 12 December. Traditional Christmas zambomba. Venue and time not published. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/zambomba-del-despojado-favores-ca%C3%B1illa-trabajo-y-luz)
+- **Pandereta de la Aurora** - Granada, 12 December. Traditional Christmas music event. Venue and time not published. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/pandereta-de-la-aurora)
+- **I Foro Hontanar** - Colegio Mayor Isabel la Católica. Five figures from culture and thought take part in the forum, which Ahora Granada reports as taking place "this Saturday". [Ahora Granada](https://www.ahoragranada.com/noticias/cinco-referentes-de-la-cultura-y-el-pensamiento-se-dan-cita-en-granada-en-el-i-foro-hontanar/)
+- **Fragata Álvaro de Bazán and buque Cantabria open to the public** - Motril port, 11 to 13 December. The Navy ships can be visited, with a flag ceremony. [Granada Digital](https://www.granadadigital.es/visitas-abiertas-buques-armada-motril/)
+
+**Throughout the week**
+- **Mercados Navideños de Granada** - Granada, until 6 January 2027. Christmas markets. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
+- **Videomapping navideño** - Granada, until 6 January 2027. Festive projection show. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
 
 **Friday 18 December**
-- **Carrera Nocturna y de Disfraces de Navidad** - Granada. All 2,500 bibs, a record, have sold out. [Ahora Granada](https://www.ahoragranada.com/noticias/la-carrera-nocturna-y-de-disfraces-de-granada-agota-sus-2-500-dorsales/)
-
-**Running throughout the week**
-- **Mercados Navideños de Granada** - Granada, to 6 January. [Turgranada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
-- **Videomapping navideño** - Granada, to 6 January. [Turgranada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
-- **Ruta de Belenes 2026-2027** - Granada, to 5 January. [Turgranada](https://www.turgranada.es/es/eventos/ruta-de-belenes-2026)
-- **Navidad en Lanjarón** - Lanjarón, to 5 January. [Turgranada](https://www.turgranada.es/es/eventos/navidad-en-lanjar%C3%B3n)
-- **Belén Monumental de Huétor Tájar** - Huétor Tájar, to 6 January. [Turgranada](https://www.turgranada.es/es/eventos/bel%C3%A9n-monumental-sostenible-de-hu%C3%A9tor-t%C3%A1jar)
+- **Carrera Nocturna y de Disfraces** - Granada. All 2,500 bibs are already sold out, according to Ahora Granada. [Ahora Granada](https://www.ahoragranada.com/)
 
 ## Local news
 
-- **Granada 2027 budget goes to plenary on 30 December** - The city budget rises by €29.5M to €387.9M, with more for housing, culture and public services. The PSOE opposition says it "borders on negligence" and lacks funds for overtime, transport and the urban plan. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-llevara-al-pleno-del-dia-30-su-presupuesto-de-2027-que-crecera-en-295-millones-de-euros/)
-- **Motorcyclist killed on Gran Vía** - A 31-year-old rider died and his passenger was injured when the bike hit a lamppost in the city centre. [Motril Digital](https://www.motrildigital.news/tragedia-en-la-gran-via-de-granada-muere-un-motorista-de-31-anos-y-su-acompanante-resulta-herida)
-- **Woman dies in Maracena house fire** - Firefighters recovered the body of a 41-year-old woman after neighbours raised the alarm. The Guardia Civil has opened a judicial inquiry. [Ahora Granada](https://www.ahoragranada.com/noticias/muere-una-mujer-en-el-incendio-de-una-vivienda-en-maracena/)
-- **Nativity scene on Adamuz rail crash withdrawn** - A Granada belén recreating the Adamuz train accident was taken down after a victims' association objected, following public controversy. [Canal Sur](https://www.canalsur.es/noticias/andalucia/granada/retiran-belen-granada-recreaba-accidente_1_1460145.html)
-- **UGR Christmas greeting tied to Granada 2031** - The University of Granada, nearly 500 years old, released a Christmas message linked to the city's European Capital of Culture 2031 bid. [Motril Digital](https://www.motrildigital.news/granada-la-ugr-celebra-sus-casi-500-anos-de-historia-con-una-felicitacion-navidena-que-abre-las-puertas-al-futuro-de-granada-2031)
-- **Police step up Christmas presence** - Granada is part of a 5,500-officer Andalusia-wide deployment aimed at preventing thefts and scams. [Motril Digital](https://www.motrildigital.news/granada-reforzara-la-presencia-policial-en-navidad-dentro-del-despliegue-de-5-500-agentes-en-andalucia-para-prevenir-robos-y-estafas)
-- **Sierra Nevada logs 14,729 visitors over the long weekend** - The resort reports the Veleta chairlift is open. [Ahora Granada](https://www.ahoragranada.com/noticias/sierra-nevada-cierra-puente-con-14-729-usuarios/)
-- **175 kg of hashish traced to Granada** - Police in Murcia intercepted a vehicle from Granada carrying the drugs and arrested three people. [Motril Digital](https://www.motrildigital.news/granada-origen-de-los-mas-de-175-kilos-de-hachis-interceptados-por-la-policia-nacional-en-murcia-con-tres-detenidos)
+- **Metro de Granada strikes: Junta calls latest offer "reasonable"** - The Junta's Fomento department urged workers and the operator to close a deal and end the stoppages. The offer includes a cumulative pay rise of 41% to 2030, against 14% initially, plus work-life balance measures. [Ahora Granada](https://www.ahoragranada.com/noticias/la-junta-considera-razonable-la-ultima-oferta-para-poner-fin-a-los-paros-del-metro-de-granada/)
+- **A-92 cut at Loja** - The motorway is closed while an lorry overturned on Wednesday is removed. Traffic is diverted via the service road and the A-341. [Ahora Granada](https://www.ahoragranada.com/noticias/cortada-la-a92-en-loja-por-la-retirada-de-un-camion-volcado-el-miercoles/)
+- **Granada gets Vueling flights to Valencia for Christmas** - The Diputación agreed six special flights on 23 and 30 December and 7 January. The regular route starts in March 2027. [Granada Digital](https://www.granadadigital.es/vuelos-granada-valencia-navidad-vueling/)
+- **Granada CF opens Copa del Rey ticket sales against Athletic** - Tickets start at 35 euros. Season-ticket holders can reserve from Saturday, with general sale starting the same day. [Granada Digital](https://www.granadadigital.es/entradas-copa-rey-granada-athletic/)
+- **Biometrópoli opens at the Palacio de San Matías** - The new space combines science, culture and water. It is run by Hidralia and Emasagra and includes exhibitions, the municipal Sustainability Office and the UGR Water Chair. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-estrena-biometropoli-un-nuevo-espacio-que-une-ciencia-cultura-y-agua-en-el-palacio-de-san-matias/)
+- **Man, 78, before a judge over alleged sexual assault in Granada** - He is accused of assaulting a 40-year-old acquaintance he had taken in at his flat. She says she took drugs offered by the suspect. [Ahora Granada](https://www.ahoragranada.com/noticias/ante-el-juez-un-hombre-de-78-anos-por-agresion-sexual-a-una-conocida-que-acogio-en-su-piso-de-granada/)
+- **Arrest over shotgun threats to motorcyclists in Fonelas** - The Guardia Civil cleared an incident from 14 November on the GR-5103 road. The investigation began with a video shared on social media. [Granada Digital](https://www.granadadigital.es/detenido-amenazas-escopeta-fonelas/)
+- **Río Monachil water users' board created** - Irrigation communities, Cetursa Sierra Nevada and Monachil council form a public-law body for water use in the valley. [Ahora Granada](https://www.ahoragranada.com/noticias/nace-la-junta-central-de-usuarios-del-rio-monachil-para-defender-y-cuidar-el-uso-del-agua/)
 
 ## National news
 
-- **Sánchez asks to delay EU summit to January** - He wants the summit postponed so Feijóo can attend and the transfer of power is orderly, according to Infobae. [Infobae España](https://www.infobae.com/espana/2026/12/10/pedro-sanchez-pide-aplazar-la-cumbre-europea-a-enero-para-que-pueda-ir-feijoo-y-garantizar-un-traspaso-de-poder-ejemplar/)
-- **Electoral board says Vox challenge will not delay the Cortes** - The Junta Electoral Central is considering Vox's appeals over the overseas vote, but rules out postponing the constitution of the new parliament, per Infobae. [Infobae España](https://www.infobae.com/espana/2026/12/11/vox-no-logra-alterar-el-calendario-con-su-ofensiva-contra-el-voto-exterior-la-junta-electoral-central-descarta-que-se-tenga-que-aplazar-la-constitucion-de-las-cortes/)
-- **Judge Pedraz summons Cerdán, Leire Díez and Pérez Dolset** - He will hear all three before deciding whether to send the case against Sánchez to the Supreme Court. [Infobae España](https://www.infobae.com/espana/2026/12/10/el-juez-pedraz-llama-a-declarar-a-santos-cerdan-leire-diez-y-javier-perez-dolset-antes-de-decidir-si-lleva-a-pedro-sanchez-al-supremo/)
-- **Gibraltar deal vote delayed** - The EU Parliament vote on the post-Brexit Gibraltar agreement was postponed. The Local reports the right wing blocked the final vote. [The Local](https://www.thelocal.es/20261210/spains-right-wing-blocks-final-eu-vote-on-gibraltar-brexit-deal)
-- **Tax burden hits record 37.6% of GDP** - Spain had the OECD's fourth-largest rise in 2025, reaching its highest level in history. [Infobae España](https://www.infobae.com/espana/2026/12/10/espana-el-cuarto-pais-de-la-ocde-donde-mas-subio-la-presion-fiscal-en-2025-llega-al-376-del-pib-el-nivel-mas-alto-de-su-historia/)
-- **Inés Fernández-Ordóñez to lead the RAE** - She beat Juan Luis Cebrián and becomes the first woman to head the Real Academia Española in three centuries. [eldiario.es](https://www.eldiario.es/cultura/ines-fernandez-ordonez-gana-cebrian-convierte-primera-mujer-dirigir-rae_1_13727871.html)
+- **Cyberattack hits Spain's transplant service** - Communications between the national transplant service and hospitals were suspended and a contingency plan activated, Infobae reported on 11 December. [Infobae España](https://www.infobae.com/espana/2026/12/11/hackeo-al-servicio-de-trasplantes-de-espana-suspenden-las-comunicaciones-con-los-hospitales-y-se-activa-un-plan-de-contigencia/)
+- **PSOE interim leadership after Sánchez's exit** - Francina Armengol will lead a 22-member caretaker committee approved unanimously by the Comité Federal. [Granada Digital](https://www.granadadigital.es/armengol-lider-gestora-psoe/)
+- **Electoral board rejects PP and Vox appeals on overseas vote** - The Junta Electoral Central dismissed the challenges, which can now only go to the courts. [Infobae España](https://www.infobae.com/espana/2026/12/11/la-jec-rechaza-los-recursos-de-vox-impugnando-el-voto-exterior-de-las-elecciones-y-ya-solo-puede-acudir-a-los-tribunales/)
+- **PP and Vox reach first agreement** - The two parties agreed to push a parliamentary inquiry into the electoral system, including challenging the Melilla result. [Granada Digital](https://www.granadadigital.es/pp-vox-comision-investigacion-sistema-electoral/)
+- **EU postpones budget talks to January** - Spain's election is the reason given. [The Local Spain](https://www.thelocal.es/20261211/eu-postpones-budget-talks-to-january-due-to-spain-election)
+- **Police suspect Moroccan government role in Ceuta migrant rush** - Spanish police believe Rabat had a hand in the mass crossing, The Local reported. [The Local Spain](https://www.thelocal.es/20261211/spanish-police-suspect-morocco-government-role-in-ceuta-migrant-rush)
 
 ## Good to know
 
-- **Housing market cooling** - About one in ten sellers has cut the asking price, by roughly €28,000 on average, per Infobae. [Infobae España](https://www.infobae.com/espana/2026/12/10/el-precio-de-la-vivienda-empieza-a-enfriarse-uno-de-cada-diez-propietarios-rebaja-su-casa-en-venta-28000-euros-de-media/)
-- **Madrid-Andalusia high-speed line** - The government says there is no reopening date yet, according to Córdoba outlet Cordópolis. [Cordópolis](https://cordopolis.eldiario.es/cordoba-hoy/sociedad/gobierno-asegura-no-hay-fecha-reapertura-linea-alta-velocidad-madrid-andalucia_1_13728277.html)
+- **Rain returns Friday 18 December**, with a 75% probability in AEMET's forecast, after a dry week. Highs fall to 13°C that day. [AEMET](https://www.aemet.es/es/eltiempo/prediccion/municipios/granada-id18087)
+- **First nationwide riders' strike** - CCOO has called delivery riders out over Christmas and New Year, from 25 December to 1 January. [elDiario.es](https://www.eldiario.es/economia/primera-huelga-riders-espana-ccoo-llama-parar-25-diciembre-1-enero_1_13729239.html)
+- **Sierra Nevada** - The Veleta chairlift opens this weekend, with about 5 km of skiable terrain, according to Ahora Granada. [Ahora Granada](https://www.ahoragranada.com/)
 
