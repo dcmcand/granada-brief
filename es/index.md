@@ -5,48 +5,44 @@ lang: es
 
 [English](/) | **Español**
 
-# Resumen de Granada - sábado 12 de diciembre de 2026
+# Resumen de Granada - domingo 13 de diciembre de 2026
 
-**De un vistazo:** Cielos despejados en Granada, con una máxima de 16 °C, una mínima de 4 °C y sin lluvia. La A-92 permanece cortada en Loja por la retirada de un camión volcado. Continúan los paros del Metro de Granada.
+**De un vistazo:** Cielo despejado y tiempo seco en Granada, con una mínima de 3 °C y una máxima de 16 °C, según la AEMET. Se prevén lluvias para el viernes 18 y el sábado 19 de diciembre, con una probabilidad del 85-90 % el sábado. No hay avisos de la AEMET en vigor para la zona de la cuenca del Genil durante los próximos tres días.
 
 ## Próximos eventos
 
-**Sábado 12 de diciembre**
-- **Raphael, "Raphaelísimo"** - Palacio de los Deportes, apertura de puertas a las 20:00 h. El cantante ofrece una gira con sus mayores éxitos. Precio sin confirmar. [Ahora Granada](https://www.ahoragranada.com/noticias/raphael-vuelve-a-granada-con-un-recorrido-por-sus-grandes-exitos/)
-- **Zambomba del Despojado, Favores, Cañilla, Trabajo y Luz** - Granada, 12 de diciembre. Zambomba navideña tradicional. Lugar y hora sin publicar. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/zambomba-del-despojado-favores-ca%C3%B1illa-trabajo-y-luz)
-- **Pandereta de la Aurora** - Granada, 12 de diciembre. Acto musical navideño tradicional. Lugar y hora sin publicar. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/pandereta-de-la-aurora)
-- **I Foro Hontanar** - Colegio Mayor Isabel la Católica. Cinco referentes de la cultura y el pensamiento participan en el foro, que según Ahora Granada se celebra "este sábado". [Ahora Granada](https://www.ahoragranada.com/noticias/cinco-referentes-de-la-cultura-y-el-pensamiento-se-dan-cita-en-granada-en-el-i-foro-hontanar/)
-- **Fragata Álvaro de Bazán y buque Cantabria, abiertos al público** - Puerto de Motril, del 11 al 13 de diciembre. Los buques de la Armada pueden visitarse, con ceremonia de arriado de bandera. [Granada Digital](https://www.granadadigital.es/visitas-abiertas-buques-armada-motril/)
+**Domingo 13 de diciembre**
+- **Candlelight: Coldplay & Imagine Dragons** - Granada; no constan el lugar, la hora ni el precio. Concierto a la luz de las velas con versiones de temas pop. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/candlelight-coldplay-imagine-dragons_3)
+- **Candlelight: Tributo a Michael Jackson** - Granada; no constan el lugar, la hora ni el precio. Concierto homenaje a la luz de las velas. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/vo-fever-candlelight-tributo-a-michael-jackson)
 
-**Durante toda la semana**
-- **Mercados Navideños de Granada** - Granada, hasta el 6 de enero de 2027. Mercadillos navideños. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
-- **Videomapping navideño** - Granada, hasta el 6 de enero de 2027. Espectáculo de proyecciones festivo. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
-
-**Viernes 18 de diciembre**
-- **Carrera Nocturna y de Disfraces** - Granada. Los 2.500 dorsales ya están agotados, según Ahora Granada. [Ahora Granada](https://www.ahoragranada.com/)
+**Durante toda la semana (a diario)**
+- **Mercados Navideños de Granada** - del 2 de diciembre al 6 de enero. Mercadillos navideños en la ciudad. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
+- **Videomapping navideño** - del 2 de diciembre al 6 de enero. Espectáculo de proyecciones navideñas. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
+- **Mercado Tradicional Belenes** - del 14 de noviembre al 6 de enero. Mercado tradicional de belenes. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-tradicional-belenes)
+- **Circuito de Navidad 2026 Diputación de Granada** - del 3 al 30 de diciembre. Programación navideña provincial. No se indican los municipios. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/circuito-de-navidad-2026-diputaci%C3%B3n-de-granada)
+- **Temporada Lírica de Granada** - la temporada se extiende del 15 de noviembre de 2026 al 5 de junio de 2027. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/temporada-l%C3%ADrica-de-granada)
+- **Los palacios reales de la Alhambra** - exposición, hasta el 17 de enero de 2027. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/los-palacios-reales-de-la-alhambra)
 
 ## Noticias locales
 
-- **Huelgas del Metro de Granada: la Junta considera "razonable" la última oferta** - La Consejería de Fomento de la Junta instó a los trabajadores y a la empresa operadora a cerrar un acuerdo y poner fin a los paros. La oferta incluye una subida salarial acumulada del 41 % hasta 2030, frente al 14 % inicial, además de medidas de conciliación. [Ahora Granada](https://www.ahoragranada.com/noticias/la-junta-considera-razonable-la-ultima-oferta-para-poner-fin-a-los-paros-del-metro-de-granada/)
-- **Cortada la A-92 en Loja** - La autovía permanece cerrada mientras se retira un camión que volcó el miércoles. El tráfico se desvía por la vía de servicio y la A-341. [Ahora Granada](https://www.ahoragranada.com/noticias/cortada-la-a92-en-loja-por-la-retirada-de-un-camion-volcado-el-miercoles/)
-- **Granada tendrá vuelos de Vueling a Valencia por Navidad** - La Diputación ha acordado seis vuelos especiales los días 23 y 30 de diciembre y 7 de enero. La ruta regular arrancará en marzo de 2027. [Granada Digital](https://www.granadadigital.es/vuelos-granada-valencia-navidad-vueling/)
-- **El Granada CF pone a la venta las entradas de Copa del Rey contra el Athletic** - Las entradas parten de 35 euros. Los abonados pueden reservar desde el sábado, y la venta general comienza ese mismo día. [Granada Digital](https://www.granadadigital.es/entradas-copa-rey-granada-athletic/)
-- **Biometrópoli abre sus puertas en el Palacio de San Matías** - El nuevo espacio combina ciencia, cultura y agua. Lo gestionan Hidralia y Emasagra e incluye exposiciones, la Oficina de Sostenibilidad municipal y la Cátedra del Agua de la UGR. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-estrena-biometropoli-un-nuevo-espacio-que-une-ciencia-cultura-y-agua-en-el-palacio-de-san-matias/)
-- **Un hombre de 78 años, ante el juez por una presunta agresión sexual en Granada** - Se le acusa de agredir a una conocida de 40 años a la que había acogido en su piso. Ella afirma que consumió drogas que le ofreció el sospechoso. [Ahora Granada](https://www.ahoragranada.com/noticias/ante-el-juez-un-hombre-de-78-anos-por-agresion-sexual-a-una-conocida-que-acogio-en-su-piso-de-granada/)
-- **Detenido por amenazar con una escopeta a unos motoristas en Fonelas** - La Guardia Civil ha esclarecido un incidente del 14 de noviembre en la carretera GR-5103. La investigación comenzó con un vídeo difundido en redes sociales. [Granada Digital](https://www.granadadigital.es/detenido-amenazas-escopeta-fonelas/)
-- **Creada la Junta de Usuarios del río Monachil** - Las comunidades de regantes, Cetursa Sierra Nevada y el Ayuntamiento de Monachil constituyen una corporación de derecho público para el uso del agua en el valle. [Ahora Granada](https://www.ahoragranada.com/noticias/nace-la-junta-central-de-usuarios-del-rio-monachil-para-defender-y-cuidar-el-uso-del-agua/)
+- **Biometrópoli abre sus puertas en el Palacio de San Matías** - Granada estrena un nuevo espacio que une ciencia, cultura y agua, impulsado junto con Hidralia y Emasagra. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-estrena-biometropoli-un-nuevo-espacio-que-une-ciencia-cultura-y-agua-en-el-palacio-de-san-matias/)
+- **Ya hay nombres para los emisarios de los Reyes Magos** - Un empresario y antiguo hermano mayor del Rocío, un bailaor y un astrofísico encarnarán a Melchor, Gaspar y Baltasar. [Motril Digital](https://www.motrildigital.news/granada-un-empresario-y-exhermano-mayor-del-rocio-un-bailaor-y-un-astrofisico-encarnaran-a-melchor-gaspar-y-baltasar)
+- **Más policía en Navidad** - Granada contará con mayor presencia policial dentro de un despliegue de 5.500 agentes en toda Andalucía para prevenir robos y estafas. [Motril Digital](https://www.motrildigital.news/granada-reforzara-la-presencia-policial-en-navidad-dentro-del-despliegue-de-5-500-agentes-en-andalucia-para-prevenir-robos-y-estafas)
+- **Muere un motorista en la Gran Vía** - Un motorista de 31 años falleció y su acompañante resultó herida en un accidente el 9 de diciembre. [Motril Digital](https://www.motrildigital.news/tragedia-en-la-gran-via-de-granada-muere-un-motorista-de-31-anos-y-su-acompanante-resulta-herida)
+- **El Coviran Granada gana en Albacete** - El equipo de baloncesto se impuso por 80-92 en el primer partido con Luis Guil como nuevo entrenador. [Ahora Granada](https://www.ahoragranada.com/noticias/la-era-de-luis-guil-arranca-con-victoria-del-coviran-granada/)
+- **Sierra Nevada amplía las pistas esquiables** - La estación ha ampliado su oferta esquiable. [Canal Sur](https://www.canalsur.es/noticias/andalucia/granada/sierra-nevada-aumenta-oferta-esquiable_1_1460785.html)
+- **Nace la Junta Central de Usuarios del río Monachil** - Se ha constituido una junta central de usuarios para defender y gestionar el uso del agua del río Monachil. [Ahora Granada](https://www.ahoragranada.com/noticias/nace-la-junta-central-de-usuarios-del-rio-monachil-para-defender-y-cuidar-el-uso-del-agua/)
 
 ## Noticias nacionales
 
-- **Un ciberataque afecta al servicio de trasplantes de España** - Se suspendieron las comunicaciones entre el servicio nacional de trasplantes y los hospitales y se activó un plan de contingencia, informó Infobae el 11 de diciembre. [Infobae España](https://www.infobae.com/espana/2026/12/11/hackeo-al-servicio-de-trasplantes-de-espana-suspenden-las-comunicaciones-con-los-hospitales-y-se-activa-un-plan-de-contigencia/)
-- **Dirección interina del PSOE tras la salida de Sánchez** - Francina Armengol presidirá una gestora de 22 miembros aprobada por unanimidad por el Comité Federal. [Granada Digital](https://www.granadadigital.es/armengol-lider-gestora-psoe/)
-- **La Junta Electoral rechaza los recursos del PP y Vox sobre el voto exterior** - La Junta Electoral Central desestimó las impugnaciones, que ahora solo pueden acudir a los tribunales. [Infobae España](https://www.infobae.com/espana/2026/12/11/la-jec-rechaza-los-recursos-de-vox-impugnando-el-voto-exterior-de-las-elecciones-y-ya-solo-puede-acudir-a-los-tribunales/)
-- **PP y Vox alcanzan su primer acuerdo** - Los dos partidos pactaron impulsar una comisión de investigación parlamentaria sobre el sistema electoral, que incluye impugnar el resultado de Melilla. [Granada Digital](https://www.granadadigital.es/pp-vox-comision-investigacion-sistema-electoral/)
-- **La UE aplaza las negociaciones presupuestarias a enero** - El motivo alegado es la convocatoria electoral en España. [The Local Spain](https://www.thelocal.es/20261211/eu-postpones-budget-talks-to-january-due-to-spain-election)
-- **La policía sospecha que el Gobierno marroquí tuvo un papel en la entrada masiva de migrantes en Ceuta** - La policía española cree que Rabat intervino en el cruce masivo, según informó The Local. [The Local Spain](https://www.thelocal.es/20261211/spanish-police-suspect-morocco-government-role-in-ceuta-migrant-rush)
+- **Puigdemont regresa a Cataluña** - Carles Puigdemont volvió nueve años después del referéndum independentista de 2017 y pidió reconstruir la mayoría independentista. [Público](https://www.publico.es/politica/partidos/puigdemont-recupera-tono-combativo-retorno-catalunya-tenemos-volver-poner-marcha.html)
+- **La Junta Electoral rechaza los recursos de PP y Vox sobre el voto exterior** - La Junta Electoral Central desestimó las impugnaciones del voto exterior en las elecciones. A los partidos solo les queda la vía judicial. [Infobae España](https://www.infobae.com/espana/2026/12/11/la-jec-rechaza-los-recursos-de-vox-impugnando-el-voto-exterior-de-las-elecciones-y-ya-solo-puede-acudir-a-los-tribunales/)
+- **Filtración de datos de Ryanair** - Según se informa, una brecha de seguridad afecta a 500.000 pasajeros. [The Local](https://www.thelocal.es/20261212/ryanair-hit-by-data-leak-affecting-500000-passengers)
+- **Los riders convocan la primera huelga de todo el sector** - Los repartidores reclaman un convenio colectivo. [Público](https://www.publico.es/economia/riders-dejan-pedalear-primera-huelga-historia-sector-busca-convenio-digno.html)
+- **La UE aprueba el euro digital** - Europa ha dado luz verde a un euro digital gratuito, previsto para 2029, según Infobae. [Infobae España](https://www.infobae.com/espana/2026/12/13/europa-da-luz-verde-al-euro-digital-que-sera-gratuito-y-llegara-en-2029-con-el-los-europeos-tendran-mas-libertad-para-elegir-como-pagar/)
+- **Uno de cada tres propietarios tiene problemas con la hipoteca** - Una encuesta revela que el 66 % de los afectados recorta gastos para poder pagarla. [Infobae España](https://www.infobae.com/espana/2026/12/13/la-hipoteca-vuelve-a-quitar-el-sueno-a-los-propietarios-uno-de-cada-tres-tiene-problemas-para-pagarla-y-el-66-recorta-gastos-para-hacerlo/)
 
 ## Conviene saber
 
-- **La lluvia vuelve el viernes 18 de diciembre**, con una probabilidad del 75 % según la predicción de la AEMET, tras una semana seca. Las máximas bajarán ese día a 13 °C. [AEMET](https://www.aemet.es/es/eltiempo/prediccion/municipios/granada-id18087)
-- **Primera huelga nacional de riders** - CCOO ha convocado a los repartidores a parar en Navidad y Año Nuevo, del 25 de diciembre al 1 de enero. [elDiario.es](https://www.eldiario.es/economia/primera-huelga-riders-espana-ccoo-llama-parar-25-diciembre-1-enero_1_13729239.html)
-- **Sierra Nevada** - El telesilla del Veleta abre este fin de semana, con unos 5 km de terreno esquiable, según Ahora Granada. [Ahora Granada](https://www.ahoragranada.com/)
+- **Huelga del Metro de Granada:** La Junta ha calificado de razonable la última oferta para poner fin a los paros e insiste en alcanzar un acuerdo. Conviene consultar el estado del servicio antes de desplazarse. [Granada Digital](https://www.granadadigital.es/junta-empuja-propiciar-fin-paros-metro-granada/)
+- **A-92 en Loja:** La carretera permaneció cortada para retirar un camión volcado, según Ahora Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/cortada-la-a92-en-loja-por-la-retirada-de-un-camion-volcado-el-miercoles/)
