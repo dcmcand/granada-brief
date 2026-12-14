@@ -5,44 +5,45 @@ lang: es
 
 [English](/) | **Español**
 
-# Resumen de Granada - domingo 13 de diciembre de 2026
+# Resumen de Granada - lunes 14 de diciembre de 2026
 
-**De un vistazo:** Cielo despejado y tiempo seco en Granada, con una mínima de 3 °C y una máxima de 16 °C, según la AEMET. Se prevén lluvias para el viernes 18 y el sábado 19 de diciembre, con una probabilidad del 85-90 % el sábado. No hay avisos de la AEMET en vigor para la zona de la cuenca del Genil durante los próximos tres días.
+**De un vistazo:** Granada tendrá un día seco y suave, con máxima de 18 °C y mínima de 4 °C, y la AEMET no prevé avisos. Se esperan lluvias a partir del jueves 17 de diciembre, cuando las máximas bajarán a 14 °C. El Metro de Granada tiene paros parciales en seis jornadas esta semana.
 
 ## Próximos eventos
+Los listados consultados no publicaban horarios, lugares ni precios, por lo que solo se indican las fechas de celebración.
 
-**Domingo 13 de diciembre**
-- **Candlelight: Coldplay & Imagine Dragons** - Granada; no constan el lugar, la hora ni el precio. Concierto a la luz de las velas con versiones de temas pop. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/candlelight-coldplay-imagine-dragons_3)
-- **Candlelight: Tributo a Michael Jackson** - Granada; no constan el lugar, la hora ni el precio. Concierto homenaje a la luz de las velas. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/vo-fever-candlelight-tributo-a-michael-jackson)
+**En curso durante la semana**
+- **Mercados Navideños de Granada** - Granada capital, del 2 de diciembre al 6 de enero. Mercados de Navidad. [TurGranada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
+- **Videomapping navideño** - Granada capital, del 2 de diciembre al 6 de enero. Proyecciones de videomapping navideño. [TurGranada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
+- **Inverland Navidad 2026** - Granada, del 2 de diciembre al 7 de enero. Atracción navideña de temporada. [TurGranada](https://www.turgranada.es/es/eventos/inverland-navidad-2025)
+- **Ruta de Belenes 2026-2027** - Granada, del 5 de diciembre al 5 de enero. Recorrido por belenes. [TurGranada](https://www.turgranada.es/es/eventos/ruta-de-belenes-2026)
+- **Navidad en Lanjarón** - Lanjarón, del 5 de diciembre al 5 de enero. Programación navideña de la localidad. [TurGranada](https://www.turgranada.es/es/eventos/navidad-en-lanjar%C3%B3n)
+- **Belén Monumental Sostenible de Huétor Tájar** - Huétor Tájar, del 1 de diciembre al 6 de enero. Gran belén monumental. [TurGranada](https://www.turgranada.es/es/eventos/bel%C3%A9n-monumental-sostenible-de-hu%C3%A9tor-t%C3%A1jar)
 
-**Durante toda la semana (a diario)**
-- **Mercados Navideños de Granada** - del 2 de diciembre al 6 de enero. Mercadillos navideños en la ciudad. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
-- **Videomapping navideño** - del 2 de diciembre al 6 de enero. Espectáculo de proyecciones navideñas. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
-- **Mercado Tradicional Belenes** - del 14 de noviembre al 6 de enero. Mercado tradicional de belenes. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-tradicional-belenes)
-- **Circuito de Navidad 2026 Diputación de Granada** - del 3 al 30 de diciembre. Programación navideña provincial. No se indican los municipios. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/circuito-de-navidad-2026-diputaci%C3%B3n-de-granada)
-- **Temporada Lírica de Granada** - la temporada se extiende del 15 de noviembre de 2026 al 5 de junio de 2027. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/temporada-l%C3%ADrica-de-granada)
-- **Los palacios reales de la Alhambra** - exposición, hasta el 17 de enero de 2027. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/los-palacios-reales-de-la-alhambra)
+**Miércoles 16 de diciembre**
+- **Cartero Real Navidad 2026** - Granada, del 16 de diciembre al 4 de enero. Arranca la actividad del Cartero Real. [TurGranada](https://www.turgranada.es/es/eventos/cartero-real-navidad-2025)
+
+**Jueves 17 de diciembre**
+- **Navidad con Habichuela en casa** - Granada, fecha única. Evento navideño; no se indican hora ni lugar. [TurGranada](https://www.turgranada.es/es/eventos/navidad-con-habichuela-en-casa)
 
 ## Noticias locales
-
-- **Biometrópoli abre sus puertas en el Palacio de San Matías** - Granada estrena un nuevo espacio que une ciencia, cultura y agua, impulsado junto con Hidralia y Emasagra. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-estrena-biometropoli-un-nuevo-espacio-que-une-ciencia-cultura-y-agua-en-el-palacio-de-san-matias/)
-- **Ya hay nombres para los emisarios de los Reyes Magos** - Un empresario y antiguo hermano mayor del Rocío, un bailaor y un astrofísico encarnarán a Melchor, Gaspar y Baltasar. [Motril Digital](https://www.motrildigital.news/granada-un-empresario-y-exhermano-mayor-del-rocio-un-bailaor-y-un-astrofisico-encarnaran-a-melchor-gaspar-y-baltasar)
-- **Más policía en Navidad** - Granada contará con mayor presencia policial dentro de un despliegue de 5.500 agentes en toda Andalucía para prevenir robos y estafas. [Motril Digital](https://www.motrildigital.news/granada-reforzara-la-presencia-policial-en-navidad-dentro-del-despliegue-de-5-500-agentes-en-andalucia-para-prevenir-robos-y-estafas)
-- **Muere un motorista en la Gran Vía** - Un motorista de 31 años falleció y su acompañante resultó herida en un accidente el 9 de diciembre. [Motril Digital](https://www.motrildigital.news/tragedia-en-la-gran-via-de-granada-muere-un-motorista-de-31-anos-y-su-acompanante-resulta-herida)
-- **El Coviran Granada gana en Albacete** - El equipo de baloncesto se impuso por 80-92 en el primer partido con Luis Guil como nuevo entrenador. [Ahora Granada](https://www.ahoragranada.com/noticias/la-era-de-luis-guil-arranca-con-victoria-del-coviran-granada/)
-- **Sierra Nevada amplía las pistas esquiables** - La estación ha ampliado su oferta esquiable. [Canal Sur](https://www.canalsur.es/noticias/andalucia/granada/sierra-nevada-aumenta-oferta-esquiable_1_1460785.html)
-- **Nace la Junta Central de Usuarios del río Monachil** - Se ha constituido una junta central de usuarios para defender y gestionar el uso del agua del río Monachil. [Ahora Granada](https://www.ahoragranada.com/noticias/nace-la-junta-central-de-usuarios-del-rio-monachil-para-defender-y-cuidar-el-uso-del-agua/)
+- **Continúa la huelga del Metro de Granada** - Otra semana de paros parciales, seis jornadas en total, dentro del conflicto iniciado el 30 de octubre. Los servicios mínimos se han fijado en el 60 % y la dirección y el comité de empresa siguen sin acercar posturas sobre el nuevo convenio colectivo. [Ahora Granada](https://www.ahoragranada.com/noticias/nueva-semana-de-huelga-en-el-metro-de-granada-con-seis-jornadas-de-paros/)
+- **Agreden al presidente de los guías turísticos en el Albaicín** - El Ayuntamiento ha condenado la agresión al presidente de los guías turísticos de Granada mientras trabajaba. La alcaldesa, Marifrán Carazo, ha afirmado que no hay excusas para el ataque. [Ahora Granada](https://www.ahoragranada.com/noticias/agreden-al-presidente-de-guias-turisticos-de-granada-mientras-trabajaba-en-el-albaicin/) / [Granada Digital](https://www.granadadigital.es/carazo-condena-agresion-guia-turistico-albaicin/)
+- **Un aficionado del Granada, acusado de agredir a un periodista de RAC1** - Un comentarista radiofónico asegura que un aficionado le agarró del cuello y le intimidó durante el partido contra el Girona. Políticos catalanes y el Col·legi de Periodistes de Catalunya han condenado lo ocurrido. [Motril Digital](https://www.motrildigital.news/granada-illa-puigdemont-y-el-colegio-de-periodistas-de-cataluna-condenan-la-agresion-al-periodista-de-rac1-y-exigen-garantias-para-la-libertad-de-informacion)
+- **Cuatro acusados por el hachís hallado en una nave de Alhendín** - La Fiscalía pide 12 años de prisión y una multa de 12 millones de euros para el presunto cabecilla. Al grupo se le acusa de ocultar casi dos toneladas de hachís. [Ahora Granada](https://www.ahoragranada.com/noticias/a-juicio-cuatro-narcos-acusados-de-ocultar-18-toneladas-de-hachis-en-una-nave-de-alhendin/)
+- **Plan especial de limpieza para Navidad** - El Ayuntamiento sumará 620 jornadas extraordinarias de trabajo a las 138 ordinarias durante las fiestas. [Ahora Granada](https://www.ahoragranada.com/noticias/un-dispositivo-especial-reforzara-la-limpieza-de-granada-durante-la-navidad/)
+- **El Coviran Granada gana con su nuevo entrenador** - El estreno de Luis Guil en el banquillo terminó con una victoria por 80-92 en la pista del Albacete Basket. [Ahora Granada](https://www.ahoragranada.com/noticias/la-era-de-luis-guil-arranca-con-victoria-del-coviran-granada/)
+- **Biometrópoli abre sus puertas en el Palacio de San Matías** - El nuevo centro está dedicado al agua, el patrimonio y la innovación. [Motril Digital](https://www.motrildigital.news/granada-inaugura-biometropoli-un-nuevo-centro-dedicado-al-agua-el-patrimonio-y-la-innovacion-en-el-palacio-de-san-matias)
+- **Más de 30.900 hogares granadinos reciben el Ingreso Mínimo Vital** - La cifra es un 12,1 % superior a la de hace un año. [Ahora Granada](https://www.ahoragranada.com/noticias/mas-de-30-900-hogares-de-granada-reciben-el-ingreso-minimo-vital-un-121-mas-que-hace-un-ano/)
 
 ## Noticias nacionales
-
-- **Puigdemont regresa a Cataluña** - Carles Puigdemont volvió nueve años después del referéndum independentista de 2017 y pidió reconstruir la mayoría independentista. [Público](https://www.publico.es/politica/partidos/puigdemont-recupera-tono-combativo-retorno-catalunya-tenemos-volver-poner-marcha.html)
-- **La Junta Electoral rechaza los recursos de PP y Vox sobre el voto exterior** - La Junta Electoral Central desestimó las impugnaciones del voto exterior en las elecciones. A los partidos solo les queda la vía judicial. [Infobae España](https://www.infobae.com/espana/2026/12/11/la-jec-rechaza-los-recursos-de-vox-impugnando-el-voto-exterior-de-las-elecciones-y-ya-solo-puede-acudir-a-los-tribunales/)
-- **Filtración de datos de Ryanair** - Según se informa, una brecha de seguridad afecta a 500.000 pasajeros. [The Local](https://www.thelocal.es/20261212/ryanair-hit-by-data-leak-affecting-500000-passengers)
-- **Los riders convocan la primera huelga de todo el sector** - Los repartidores reclaman un convenio colectivo. [Público](https://www.publico.es/economia/riders-dejan-pedalear-primera-huelga-historia-sector-busca-convenio-digno.html)
-- **La UE aprueba el euro digital** - Europa ha dado luz verde a un euro digital gratuito, previsto para 2029, según Infobae. [Infobae España](https://www.infobae.com/espana/2026/12/13/europa-da-luz-verde-al-euro-digital-que-sera-gratuito-y-llegara-en-2029-con-el-los-europeos-tendran-mas-libertad-para-elegir-como-pagar/)
-- **Uno de cada tres propietarios tiene problemas con la hipoteca** - Una encuesta revela que el 66 % de los afectados recorta gastos para poder pagarla. [Infobae España](https://www.infobae.com/espana/2026/12/13/la-hipoteca-vuelve-a-quitar-el-sueno-a-los-propietarios-uno-de-cada-tres-tiene-problemas-para-pagarla-y-el-66-recorta-gastos-para-hacerlo/)
+- **Sánchez y Feijóo se reúnen en La Moncloa para negociar el traspaso de poderes** - Las conversaciones llegan tras las elecciones generales del 29 de noviembre y están marcadas por los ataques del PP. [Canal Sur](https://www.canalsur.es/noticias/espana/sanchez-feijoo-negocian-lunes-moncloa_1_1460993.html)
+- **Puigdemont regresa a España tras nueve años en Bruselas** - Vuelve después de que el Tribunal Supremo aplicara la Ley de Amnistía. [Granada Digital](https://www.granadadigital.es/puigdemont-aterriza-espana-nueve-anos-bruselas/)
+- **Muere Pasqual Maragall** - El expresidente de la Generalitat y exalcalde de Barcelona ha fallecido, y el Govern habría decretado cuatro días de luto oficial. [elDiario.es](https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html)
+- **La UE aplaza las negociaciones presupuestarias a enero** - El retraso se debe a las elecciones en España. [The Local](https://www.thelocal.es/20261211/eu-postpones-budget-talks-to-january-due-to-spain-election)
+- **Una caída de Meta afecta a WhatsApp, Facebook e Instagram** - Un fallo técnico provocó interrupciones del servicio. [elDiario.es](https://www.eldiario.es/tecnologia/fallo-tecnico-meta-provoca-caidas-servicio-whatsapp-facebook-e-instagram_1_13733851.html)
+- **La filtración de datos de Ryanair afecta a 500.000 pasajeros** - [The Local](https://www.thelocal.es/20261212/ryanair-hit-by-data-leak-affecting-500000-passengers)
 
 ## Conviene saber
-
-- **Huelga del Metro de Granada:** La Junta ha calificado de razonable la última oferta para poner fin a los paros e insiste en alcanzar un acuerdo. Conviene consultar el estado del servicio antes de desplazarse. [Granada Digital](https://www.granadadigital.es/junta-empuja-propiciar-fin-paros-metro-granada/)
-- **A-92 en Loja:** La carretera permaneció cortada para retirar un camión volcado, según Ahora Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/cortada-la-a92-en-loja-por-la-retirada-de-un-camion-volcado-el-miercoles/)
+- **Campaña de la DGT contra la conducción bajo los efectos del alcohol y las drogas** - Controles especiales en Andalucía del 14 al 20 de diciembre. [Canal Sur](https://www.canalsur.es/noticias/andalucia/dgt-activa-andalucia-campana-especial_1_1460916.html)
+- **Renovación del firme de la A-385** - Se ha repavimentado un tramo de cinco kilómetros entre Alhendín y La Malahá. [Ahora Granada](https://www.ahoragranada.com/noticias/renovado-el-firme-de-un-tramo-de-cinco-kilometros-de-la-a385-entre-alhendin-y-la-malaha/)

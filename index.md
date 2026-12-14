@@ -5,45 +5,46 @@ lang: en
 
 **English** | [Español](/es/)
 
-# Granada Briefing - Sunday 13 December 2026
+# Granada Briefing - Monday 14 December 2026
 
-**Today at a glance:** Clear and dry in Granada, with a low of 3°C and a high of 16°C, according to AEMET. Rain is forecast for Friday 18 and Saturday 19 December, with a probability of 85-90% on Saturday. No AEMET warnings are in force for the Genil basin zone for the next three days.
+**Today at a glance:** Granada should be dry and mild, with a high of 18°C and a low of 4°C, and AEMET shows no warnings. Rain is forecast from about Thursday 17 December, when highs drop to 14°C. Metro de Granada has partial stoppages on six days this week.
 
 ## Upcoming happenings
+Times, venues and prices were not published in the listings read, so only running dates are given.
 
-**Sunday 13 December**
-- **Candlelight: Coldplay & Imagine Dragons** - Granada, venue, time and price not listed. Candlelit concert of pop covers. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/candlelight-coldplay-imagine-dragons_3)
-- **Candlelight: Tributo a Michael Jackson** - Granada, venue, time and price not listed. Candlelit tribute concert. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/vo-fever-candlelight-tributo-a-michael-jackson)
+**Ongoing through the week**
+- **Mercados Navideños de Granada** - Granada city, 2 Dec to 6 Jan. Christmas markets. [TurGranada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
+- **Videomapping navideño** - Granada city, 2 Dec to 6 Jan. Christmas video-mapping projections. [TurGranada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
+- **Inverland Navidad 2026** - Granada, 2 Dec to 7 Jan. Seasonal Christmas attraction. [TurGranada](https://www.turgranada.es/es/eventos/inverland-navidad-2025)
+- **Ruta de Belenes 2026-2027** - Granada, 5 Dec to 5 Jan. Route of nativity scenes. [TurGranada](https://www.turgranada.es/es/eventos/ruta-de-belenes-2026)
+- **Navidad en Lanjarón** - Lanjarón, 5 Dec to 5 Jan. Town Christmas programme. [TurGranada](https://www.turgranada.es/es/eventos/navidad-en-lanjar%C3%B3n)
+- **Belén Monumental Sostenible de Huétor Tájar** - Huétor Tájar, 1 Dec to 6 Jan. Large nativity display. [TurGranada](https://www.turgranada.es/es/eventos/bel%C3%A9n-monumental-sostenible-de-hu%C3%A9tor-t%C3%A1jar)
 
-**Running through the week (daily)**
-- **Mercados Navideños de Granada** - runs 2 December to 6 January. Christmas markets in the city. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
-- **Videomapping navideño** - runs 2 December to 6 January. Festive projection show. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
-- **Mercado Tradicional Belenes** - runs 14 November to 6 January. Traditional nativity-scene market. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-tradicional-belenes)
-- **Circuito de Navidad 2026 Diputación de Granada** - runs 3 to 30 December. Provincial Christmas programme. Towns are not listed. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/circuito-de-navidad-2026-diputaci%C3%B3n-de-granada)
-- **Temporada Lírica de Granada** - season runs 15 November 2026 to 5 June 2027. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/temporada-l%C3%ADrica-de-granada)
-- **Los palacios reales de la Alhambra** - exhibition, runs to 17 January 2027. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/los-palacios-reales-de-la-alhambra)
+**Wednesday 16 December**
+- **Cartero Real Navidad 2026** - Granada, runs 16 Dec to 4 Jan. The Royal Postman Christmas activity begins. [TurGranada](https://www.turgranada.es/es/eventos/cartero-real-navidad-2025)
+
+**Thursday 17 December**
+- **Navidad con Habichuela en casa** - Granada, single date. Christmas event; time and venue not listed. [TurGranada](https://www.turgranada.es/es/eventos/navidad-con-habichuela-en-casa)
 
 ## Local news
-
-- **Biometrópoli opens in the Palacio de San Matías** - A new centre combining science, culture and water has opened in Granada, promoted with Hidralia and Emasagra. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-estrena-biometropoli-un-nuevo-espacio-que-une-ciencia-cultura-y-agua-en-el-palacio-de-san-matias/)
-- **Three Kings' emissaries named** - A businessman and former Rocío brotherhood head, a flamenco dancer and an astrophysicist will play Melchor, Gaspar and Baltasar. [Motril Digital](https://www.motrildigital.news/granada-un-empresario-y-exhermano-mayor-del-rocio-un-bailaor-y-un-astrofisico-encarnaran-a-melchor-gaspar-y-baltasar)
-- **Extra police for Christmas** - Granada will get reinforced police presence as part of a 5,500-officer Andalucía-wide deployment against theft and fraud. [Motril Digital](https://www.motrildigital.news/granada-reforzara-la-presencia-policial-en-navidad-dentro-del-despliegue-de-5-500-agentes-en-andalucia-para-prevenir-robos-y-estafas)
-- **Motorcyclist killed on Gran Vía** - A 31-year-old rider died and his passenger was injured in a crash on 9 December. [Motril Digital](https://www.motrildigital.news/tragedia-en-la-gran-via-de-granada-muere-un-motorista-de-31-anos-y-su-acompanante-resulta-herida)
-- **Coviran Granada wins at Albacete** - The basketball side won 80-92 in the first game under new coach Luis Guil. [Ahora Granada](https://www.ahoragranada.com/noticias/la-era-de-luis-guil-arranca-con-victoria-del-coviran-granada/)
-- **Sierra Nevada adds ski runs** - The resort has expanded its skiable offer. [Canal Sur](https://www.canalsur.es/noticias/andalucia/granada/sierra-nevada-aumenta-oferta-esquiable_1_1460785.html)
-- **Monachil river water-users board created** - A central board of users has been formed to defend and manage water use on the Monachil river. [Ahora Granada](https://www.ahoragranada.com/noticias/nace-la-junta-central-de-usuarios-del-rio-monachil-para-defender-y-cuidar-el-uso-del-agua/)
+- **Metro de Granada strike continues** - Another week of partial stoppages, six days in all, under the dispute that began 30 October. Minimum services are set at 60%, and management and the works committee remain apart on the new collective agreement. [Ahora Granada](https://www.ahoragranada.com/noticias/nueva-semana-de-huelga-en-el-metro-de-granada-con-seis-jornadas-de-paros/)
+- **Tour guides' association president attacked in the Albaicín** - The city council condemned the assault on the president of Granada's tourist guides while he was working. Mayor Marifrán Carazo said there are no excuses for the attack. [Ahora Granada](https://www.ahoragranada.com/noticias/agreden-al-presidente-de-guias-turisticos-de-granada-mientras-trabajaba-en-el-albaicin/) / [Granada Digital](https://www.granadadigital.es/carazo-condena-agresion-guia-turistico-albaicin/)
+- **Granada fan accused of attacking RAC1 reporter** - A radio commentator says a fan grabbed his neck and intimidated him during the Girona match. Catalan politicians and the Catalan journalists' college have condemned the incident. [Motril Digital](https://www.motrildigital.news/granada-illa-puigdemont-y-el-colegio-de-periodistas-de-cataluna-condenan-la-agresion-al-periodista-de-rac1-y-exigen-garantias-para-la-libertad-de-informacion)
+- **Four accused over hashish in Alhendín warehouse** - Prosecutors seek 12 years in prison and a 12 million euro fine for the alleged ringleader. The group is accused of hiding nearly two tonnes of hashish. [Ahora Granada](https://www.ahoragranada.com/noticias/a-juicio-cuatro-narcos-acusados-de-ocultar-18-toneladas-de-hachis-en-una-nave-de-alhendin/)
+- **Special Christmas cleaning plan** - The city will add 620 extraordinary working days to 138 ordinary ones over the holidays. [Ahora Granada](https://www.ahoragranada.com/noticias/un-dispositivo-especial-reforzara-la-limpieza-de-granada-durante-la-navidad/)
+- **Coviran Granada wins under new coach** - Luis Guil's first game ended in an 80-92 win away at Albacete Basket. [Ahora Granada](https://www.ahoragranada.com/noticias/la-era-de-luis-guil-arranca-con-victoria-del-coviran-granada/)
+- **Biometrópoli opens in Palacio de San Matías** - The new centre is dedicated to water, heritage and innovation. [Motril Digital](https://www.motrildigital.news/granada-inaugura-biometropoli-un-nuevo-centro-dedicado-al-agua-el-patrimonio-y-la-innovacion-en-el-palacio-de-san-matias)
+- **Over 30,900 Granada households receive Ingreso Mínimo Vital** - The figure is 12.1% higher than a year ago. [Ahora Granada](https://www.ahoragranada.com/noticias/mas-de-30-900-hogares-de-granada-reciben-el-ingreso-minimo-vital-un-121-mas-que-hace-un-ano/)
 
 ## National news
-
-- **Puigdemont returns to Catalonia** - Carles Puigdemont came back nine years after the 2017 independence referendum and called for rebuilding the pro-independence majority. [Público](https://www.publico.es/politica/partidos/puigdemont-recupera-tono-combativo-retorno-catalunya-tenemos-volver-poner-marcha.html)
-- **Electoral Board rejects PP and Vox appeals on overseas vote** - The Junta Electoral Central dismissed the challenges to the overseas vote in the elections. Only the courts remain open to the parties. [Infobae España](https://www.infobae.com/espana/2026/12/11/la-jec-rechaza-los-recursos-de-vox-impugnando-el-voto-exterior-de-las-elecciones-y-ya-solo-puede-acudir-a-los-tribunales/)
-- **Ryanair data leak** - A breach reportedly affects 500,000 passengers. [The Local](https://www.thelocal.es/20261212/ryanair-hit-by-data-leak-affecting-500000-passengers)
-- **Delivery riders hold first sector-wide strike** - Riders are seeking a collective agreement. [Público](https://www.publico.es/economia/riders-dejan-pedalear-primera-huelga-historia-sector-busca-convenio-digno.html)
-- **EU approves digital euro** - Europe has given the green light to a free digital euro, due in 2029, according to Infobae. [Infobae España](https://www.infobae.com/espana/2026/12/13/europa-da-luz-verde-al-euro-digital-que-sera-gratuito-y-llegara-en-2029-con-el-los-europeos-tendran-mas-libertad-para-elegir-como-pagar/)
-- **One in three homeowners struggles with mortgage** - A survey finds 66% of those affected are cutting spending to pay. [Infobae España](https://www.infobae.com/espana/2026/12/13/la-hipoteca-vuelve-a-quitar-el-sueno-a-los-propietarios-uno-de-cada-tres-tiene-problemas-para-pagarla-y-el-66-recorta-gastos-para-hacerlo/)
+- **Sánchez and Feijóo meet at Moncloa over transfer of power** - The talks follow the 29 November general election and are overshadowed by PP attacks. [Canal Sur](https://www.canalsur.es/noticias/espana/sanchez-feijoo-negocian-lunes-moncloa_1_1460993.html)
+- **Puigdemont returns to Spain after nine years in Brussels** - He returns after the Supreme Court applied the Amnesty Law. [Granada Digital](https://www.granadadigital.es/puigdemont-aterriza-espana-nueve-anos-bruselas/)
+- **Pasqual Maragall dies** - The former Catalan president and Barcelona mayor has died, and the Govern has reportedly declared four days of official mourning. [elDiario.es](https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html)
+- **EU postpones budget talks to January** - The delay is due to the Spanish election. [The Local](https://www.thelocal.es/20261211/eu-postpones-budget-talks-to-january-due-to-spain-election)
+- **Meta outage hits WhatsApp, Facebook and Instagram** - A technical fault caused service drops. [elDiario.es](https://www.eldiario.es/tecnologia/fallo-tecnico-meta-provoca-caidas-servicio-whatsapp-facebook-e-instagram_1_13733851.html)
+- **Ryanair data leak affects 500,000 passengers** - [The Local](https://www.thelocal.es/20261212/ryanair-hit-by-data-leak-affecting-500000-passengers)
 
 ## Good to know
-
-- **Metro de Granada strike:** The Junta has called the latest offer to end the stoppages reasonable and is pushing for a deal. Check service status before travelling. [Granada Digital](https://www.granadadigital.es/junta-empuja-propiciar-fin-paros-metro-granada/)
-- **A-92 at Loja:** The road was closed to remove an overturned lorry, according to Ahora Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/cortada-la-a92-en-loja-por-la-retirada-de-un-camion-volcado-el-miercoles/)
+- **DGT drink and drug driving campaign** - Special checks run in Andalusia from 14 to 20 December. [Canal Sur](https://www.canalsur.es/noticias/andalucia/dgt-activa-andalucia-campana-especial_1_1460916.html)
+- **A-385 resurfacing** - A five-kilometre stretch between Alhendín and La Malahá has been resurfaced. [Ahora Granada](https://www.ahoragranada.com/noticias/renovado-el-firme-de-un-tramo-de-cinco-kilometros-de-la-a385-entre-alhendin-y-la-malaha/)
 
