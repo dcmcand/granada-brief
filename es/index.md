@@ -5,45 +5,52 @@ lang: es
 
 [English](/) | **Español**
 
-# Resumen de Granada - lunes 14 de diciembre de 2026
+# Resumen de Granada - martes 15 de diciembre de 2026
 
-**De un vistazo:** Granada tendrá un día seco y suave, con máxima de 18 °C y mínima de 4 °C, y la AEMET no prevé avisos. Se esperan lluvias a partir del jueves 17 de diciembre, cuando las máximas bajarán a 14 °C. El Metro de Granada tiene paros parciales en seis jornadas esta semana.
+**De un vistazo:** la AEMET prevé para Granada una máxima de 18 °C y una mínima de 4 °C, con jornada seca. Se esperan lluvias desde la tarde del miércoles hasta el sábado, y el domingo las temperaturas bajarán hasta los 2/11 °C. La huelga del Metro de Granada continúa después de que la plantilla rechazara un preacuerdo.
 
 ## Próximos eventos
-Los listados consultados no publicaban horarios, lugares ni precios, por lo que solo se indican las fechas de celebración.
 
-**En curso durante la semana**
-- **Mercados Navideños de Granada** - Granada capital, del 2 de diciembre al 6 de enero. Mercados de Navidad. [TurGranada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
-- **Videomapping navideño** - Granada capital, del 2 de diciembre al 6 de enero. Proyecciones de videomapping navideño. [TurGranada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
-- **Inverland Navidad 2026** - Granada, del 2 de diciembre al 7 de enero. Atracción navideña de temporada. [TurGranada](https://www.turgranada.es/es/eventos/inverland-navidad-2025)
-- **Ruta de Belenes 2026-2027** - Granada, del 5 de diciembre al 5 de enero. Recorrido por belenes. [TurGranada](https://www.turgranada.es/es/eventos/ruta-de-belenes-2026)
-- **Navidad en Lanjarón** - Lanjarón, del 5 de diciembre al 5 de enero. Programación navideña de la localidad. [TurGranada](https://www.turgranada.es/es/eventos/navidad-en-lanjar%C3%B3n)
-- **Belén Monumental Sostenible de Huétor Tájar** - Huétor Tájar, del 1 de diciembre al 6 de enero. Gran belén monumental. [TurGranada](https://www.turgranada.es/es/eventos/bel%C3%A9n-monumental-sostenible-de-hu%C3%A9tor-t%C3%A1jar)
+**Hoy, martes 15 de diciembre**
+- **Pista de patinaje de Navidad, Otura** - Almacén de los Ajos, Otura, de 16:00 a 22:00 h (también abierta el 16 de diciembre). Pista de hielo temporal, la principal novedad de la programación navideña del municipio. [Granada Digital](https://www.granadadigital.es/pista-patinaje-otura-navidad/)
 
 **Miércoles 16 de diciembre**
-- **Cartero Real Navidad 2026** - Granada, del 16 de diciembre al 4 de enero. Arranca la actividad del Cartero Real. [TurGranada](https://www.turgranada.es/es/eventos/cartero-real-navidad-2025)
+- **Tormenta de Otoño** - Granada, fecha única. En la ficha no constan el lugar, la hora ni el precio. [Turismo de Granada](https://www.turgranada.es/es/eventos/tormenta-de-oto%C3%B1o)
+- **Cartero Real Navidad 2026** - Granada, del 16 de diciembre al 4 de enero. Actividad navideña para niños. [Turismo de Granada](https://www.turgranada.es/es/eventos/cartero-real-navidad-2025)
 
-**Jueves 17 de diciembre**
-- **Navidad con Habichuela en casa** - Granada, fecha única. Evento navideño; no se indican hora ni lugar. [TurGranada](https://www.turgranada.es/es/eventos/navidad-con-habichuela-en-casa)
+**Durante toda la semana (en curso)**
+- **Mercados Navideños de Granada** - Granada, hasta el 6 de enero. [Turismo de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
+- **Videomapping navideño** - Granada, hasta el 6 de enero. [Turismo de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
+- **Ruta de Belenes 2026-2027** - Granada, hasta el 5 de enero. Itinerario de belenes. [Turismo de Granada](https://www.turgranada.es/es/eventos/ruta-de-belenes-2026)
+- **Inverland Navidad 2026** - Granada, hasta el 7 de enero. [Turismo de Granada](https://www.turgranada.es/es/eventos/inverland-navidad-2025)
+- **Programación navideña de Granada** - fechas, horarios y lugares de las actividades festivas de la ciudad. [Ahora Granada](https://www.ahoragranada.com/noticias/toda-la-programacion-esta-navidad-en-granada/)
+
+**Este fin de semana (19 y 20 de diciembre, según Granada Digital)**
+- **LibroFest** - Jardines del Triunfo, entrada gratuita. Festival literario con 60 autores y una programación multidisciplinar. [Granada Digital](https://www.granadadigital.es/librofest-granada-60-autores-programacion/)
 
 ## Noticias locales
-- **Continúa la huelga del Metro de Granada** - Otra semana de paros parciales, seis jornadas en total, dentro del conflicto iniciado el 30 de octubre. Los servicios mínimos se han fijado en el 60 % y la dirección y el comité de empresa siguen sin acercar posturas sobre el nuevo convenio colectivo. [Ahora Granada](https://www.ahoragranada.com/noticias/nueva-semana-de-huelga-en-el-metro-de-granada-con-seis-jornadas-de-paros/)
-- **Agreden al presidente de los guías turísticos en el Albaicín** - El Ayuntamiento ha condenado la agresión al presidente de los guías turísticos de Granada mientras trabajaba. La alcaldesa, Marifrán Carazo, ha afirmado que no hay excusas para el ataque. [Ahora Granada](https://www.ahoragranada.com/noticias/agreden-al-presidente-de-guias-turisticos-de-granada-mientras-trabajaba-en-el-albaicin/) / [Granada Digital](https://www.granadadigital.es/carazo-condena-agresion-guia-turistico-albaicin/)
-- **Un aficionado del Granada, acusado de agredir a un periodista de RAC1** - Un comentarista radiofónico asegura que un aficionado le agarró del cuello y le intimidó durante el partido contra el Girona. Políticos catalanes y el Col·legi de Periodistes de Catalunya han condenado lo ocurrido. [Motril Digital](https://www.motrildigital.news/granada-illa-puigdemont-y-el-colegio-de-periodistas-de-cataluna-condenan-la-agresion-al-periodista-de-rac1-y-exigen-garantias-para-la-libertad-de-informacion)
-- **Cuatro acusados por el hachís hallado en una nave de Alhendín** - La Fiscalía pide 12 años de prisión y una multa de 12 millones de euros para el presunto cabecilla. Al grupo se le acusa de ocultar casi dos toneladas de hachís. [Ahora Granada](https://www.ahoragranada.com/noticias/a-juicio-cuatro-narcos-acusados-de-ocultar-18-toneladas-de-hachis-en-una-nave-de-alhendin/)
-- **Plan especial de limpieza para Navidad** - El Ayuntamiento sumará 620 jornadas extraordinarias de trabajo a las 138 ordinarias durante las fiestas. [Ahora Granada](https://www.ahoragranada.com/noticias/un-dispositivo-especial-reforzara-la-limpieza-de-granada-durante-la-navidad/)
-- **El Coviran Granada gana con su nuevo entrenador** - El estreno de Luis Guil en el banquillo terminó con una victoria por 80-92 en la pista del Albacete Basket. [Ahora Granada](https://www.ahoragranada.com/noticias/la-era-de-luis-guil-arranca-con-victoria-del-coviran-granada/)
-- **Biometrópoli abre sus puertas en el Palacio de San Matías** - El nuevo centro está dedicado al agua, el patrimonio y la innovación. [Motril Digital](https://www.motrildigital.news/granada-inaugura-biometropoli-un-nuevo-centro-dedicado-al-agua-el-patrimonio-y-la-innovacion-en-el-palacio-de-san-matias)
-- **Más de 30.900 hogares granadinos reciben el Ingreso Mínimo Vital** - La cifra es un 12,1 % superior a la de hace un año. [Ahora Granada](https://www.ahoragranada.com/noticias/mas-de-30-900-hogares-de-granada-reciben-el-ingreso-minimo-vital-un-121-mas-que-hace-un-ano/)
+
+- **Continúa la huelga del Metro de Granada** - Los trabajadores rechazaron el lunes, en asamblea, un preacuerdo con la operadora Avanza. La empresa considera agotada la fase actual de negociación. [Granada Digital](https://www.granadadigital.es/metro-granada-mantiene-huelga-avanza/) / [Ahora Granada](https://www.ahoragranada.com/noticias/trabajadores-del-metro-de-granada-seguiran-con-los-paros-al-rechazar-un-preacuerdo-entre-el-comite-y-la-empresa/)
+- **Los guías denuncian insultos y amenazas en el Albaicín** - Los guías turísticos aseguran que los abusos se han normalizado, tras la agresión a una guía. [Granada Digital](https://www.granadadigital.es/guias-granada-insultos-amenazas-albaicin/)
+- **El Ayuntamiento negocia la compra de los Multicines Centro** - El Consistorio mantiene conversaciones para adquirir el complejo de cines y convertirlo en un espacio cultural polivalente con capacidad para hasta 1.800 personas, como proyecto de legado de Granada 2031. [Granada Digital](https://www.granadadigital.es/ayuntamiento-granada-negocia-compra-multicines-centro/)
+- **Se abren los nuevos viales de Los Mondragones** - Los 90.000 m² de nuevos viales conectan los barrios de Doctores y La Cruz. La zona contempla 595 viviendas, 402 de ellas protegidas. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-abre-los-nuevos-viales-de-los-mondragones-para-conectar-los-barrios-doctores-y-la-cruz/)
+- **Hallan una granada de mortero en una vivienda del centro de Granada** - Los artificieros retiraron el proyectil de un inmueble recién comprado para su análisis y neutralización. [Ahora Granada](https://www.ahoragranada.com/noticias/retiran-una-granada-de-mortero-hallada-en-una-vivienda-recien-adquirida-en-el-centro-de-la-capital/)
+- **Debate sobre la presión turística** - Granada Digital compara las medidas que aplican otras ciudades para frenar la presión turística, mientras continúa el debate en la propia Granada. [Granada Digital](https://www.granadadigital.es/medidas-ciudades-presion-turistica/)
+- **Premios Galatino** - La federación provincial de hostelería y turismo distinguió al Hotel Santos Saray, al Grupo Carmela y a Conde de Benalúa. [Granada Digital](https://www.granadadigital.es/premios-galatino-reconocen-trayectorias-quilates-futuro-sector/)
+- **Churriana de la Vega, designada Ciudad Amiga de la Infancia por Unicef** - El municipio se compromete a desarrollar durante cuatro años una serie de acciones en el marco de su plan municipal. [Ahora Granada](https://www.ahoragranada.com/noticias/churriana-de-la-vega-designada-como-ciudad-amiga-de-la-infancia-de-unicef/)
 
 ## Noticias nacionales
-- **Sánchez y Feijóo se reúnen en La Moncloa para negociar el traspaso de poderes** - Las conversaciones llegan tras las elecciones generales del 29 de noviembre y están marcadas por los ataques del PP. [Canal Sur](https://www.canalsur.es/noticias/espana/sanchez-feijoo-negocian-lunes-moncloa_1_1460993.html)
-- **Puigdemont regresa a España tras nueve años en Bruselas** - Vuelve después de que el Tribunal Supremo aplicara la Ley de Amnistía. [Granada Digital](https://www.granadadigital.es/puigdemont-aterriza-espana-nueve-anos-bruselas/)
-- **Muere Pasqual Maragall** - El expresidente de la Generalitat y exalcalde de Barcelona ha fallecido, y el Govern habría decretado cuatro días de luto oficial. [elDiario.es](https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html)
-- **La UE aplaza las negociaciones presupuestarias a enero** - El retraso se debe a las elecciones en España. [The Local](https://www.thelocal.es/20261211/eu-postpones-budget-talks-to-january-due-to-spain-election)
-- **Una caída de Meta afecta a WhatsApp, Facebook e Instagram** - Un fallo técnico provocó interrupciones del servicio. [elDiario.es](https://www.eldiario.es/tecnologia/fallo-tecnico-meta-provoca-caidas-servicio-whatsapp-facebook-e-instagram_1_13733851.html)
-- **La filtración de datos de Ryanair afecta a 500.000 pasajeros** - [The Local](https://www.thelocal.es/20261212/ryanair-hit-by-data-leak-affecting-500000-passengers)
+
+- **Conversaciones sobre el traspaso de poderes** - El presidente del Gobierno, Sánchez, y el líder de la oposición, Feijóo, se reunieron para tratar el traspaso de poderes. Según se informa, el probable próximo presidente estaría integrando a la extrema derecha en el proceso de transición. [The Local](https://www.thelocal.es/20261214/sanchez-and-feijoo-meet-to-discuss-power-handover-in-spain)
+- **La inmigración, escollo para el nuevo Gobierno** - Se señala la inmigración como fuente de fricciones en la formación del Gobierno. [The Local](https://www.thelocal.es/20261214/immigration-emerges-as-stumbling-block-for-spains-new-government)
+- **Feijóo afronta semanas de negociación con Vox** - Según Infobae, dispone de poco margen de maniobra de cara a una votación del presupuesto de la UE en enero. [Infobae](https://www.infobae.com/espana/2026/12/15/pesadilla-antes-de-navidad-para-feijoo-el-lider-del-pp-tiene-semanas-para-negociar-con-vox-y-26-lideres-europeos-tres-presupuestos/)
+- **Subida de las pensiones en 2027** - El Gobierno en funciones aprobará el incremento, según elDiario.es. El titular y la URL indican días distintos. [elDiario.es](https://www.eldiario.es/economia/gobierno-funciones-aprobara-martes-subida-pensiones-2027_1_13734049.html) / [Infobae breakdown](https://www.infobae.com/espana/2026/12/15/asi-quedan-las-pensiones-de-2027-tras-la-subida-del-gobierno-de-las-no-contributivas-a-las-de-jubilacion-y-el-ingreso-minimo-vital/)
+- **Ciberataque a Redsys** - Un ataque a la plataforma de pagos el 30 de noviembre habría expuesto los datos de unas 500.000 tarjetas bancarias. [Infobae](https://www.infobae.com/espana/2026/12/15/un-ciberataque-a-redsys-expuso-los-datos-de-500000-tarjetas-bancarias-el-pasado-30-de-noviembre/)
+- **El Supremo endurece los requisitos para la nacionalidad de los sefardíes** - La sentencia dificulta que los descendientes de judíos sefardíes obtengan la nacionalidad española. [elDiario.es](https://www.eldiario.es/politica/supremo-endurece-requisitos-descendientes-sefardies-obtengan-nacionalidad-espanola_1_13734802.html)
 
 ## Conviene saber
-- **Campaña de la DGT contra la conducción bajo los efectos del alcohol y las drogas** - Controles especiales en Andalucía del 14 al 20 de diciembre. [Canal Sur](https://www.canalsur.es/noticias/andalucia/dgt-activa-andalucia-campana-especial_1_1460916.html)
-- **Renovación del firme de la A-385** - Se ha repavimentado un tramo de cinco kilómetros entre Alhendín y La Malahá. [Ahora Granada](https://www.ahoragranada.com/noticias/renovado-el-firme-de-un-tramo-de-cinco-kilometros-de-la-a385-entre-alhendin-y-la-malaha/)
+
+- **Cambio de tiempo:** la AEMET avisa de la llegada de un frente a partir del miércoles que dejará lluvias en varias zonas de España. [Infobae](https://www.infobae.com/espana/2026/12/15/la-aemet-avisa-de-un-cambio-de-tiempo-a-partir-del-miercoles-la-llegada-de-un-frente-dejara-lluvias-en-estas-zonas-de-espana/)
+- **Zonas de bajas emisiones:** la normativa cambia en 2027. [The Local](https://www.thelocal.es/20261214/zbe-the-changes-to-low-emission-zones-in-spain-in-2027)
+- **Ferrocarril:** The Local informa de incertidumbre sobre la reapertura de la línea de alta velocidad Madrid-Andalucía. [The Local](https://www.thelocal.es/20261215/today-in-spain-a-roundup-of-the-latest-news-on-tuesday-109)
+- **Controles de tráfico:** la Policía Local de Pinos Puente realiza esta semana controles de alcohol y drogas. [Ahora Granada](https://www.ahoragranada.com/noticias/la-policia-local-de-pinos-puente-se-suma-a-la-campana-de-control-de-alcohol-y-drogas-esta-semana/)
