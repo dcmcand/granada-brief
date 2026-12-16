@@ -5,52 +5,50 @@ lang: es
 
 [English](/) | **Español**
 
-# Resumen de Granada - martes 15 de diciembre de 2026
+# Resumen de Granada - miércoles 16 de diciembre de 2026
 
-**De un vistazo:** la AEMET prevé para Granada una máxima de 18 °C y una mínima de 4 °C, con jornada seca. Se esperan lluvias desde la tarde del miércoles hasta el sábado, y el domingo las temperaturas bajarán hasta los 2/11 °C. La huelga del Metro de Granada continúa después de que la plantilla rechazara un preacuerdo.
+**De un vistazo:** hoy Granada amanece despejada y sin lluvia, con una mínima de 4 °C y una máxima de 18 °C, según la AEMET. A partir del jueves 17 de diciembre se prevén precipitaciones, con tormentas ese mismo día y lluvia probable en la mayoría de los días hasta el martes. Los trabajadores del Metro de Granada mantienen paros parciales hasta el sábado 19 de diciembre. Los trenes de alta velocidad a Madrid y Sevilla se reanudan el jueves.
 
 ## Próximos eventos
 
-**Hoy, martes 15 de diciembre**
-- **Pista de patinaje de Navidad, Otura** - Almacén de los Ajos, Otura, de 16:00 a 22:00 h (también abierta el 16 de diciembre). Pista de hielo temporal, la principal novedad de la programación navideña del municipio. [Granada Digital](https://www.granadadigital.es/pista-patinaje-otura-navidad/)
-
 **Miércoles 16 de diciembre**
-- **Tormenta de Otoño** - Granada, fecha única. En la ficha no constan el lugar, la hora ni el precio. [Turismo de Granada](https://www.turgranada.es/es/eventos/tormenta-de-oto%C3%B1o)
-- **Cartero Real Navidad 2026** - Granada, del 16 de diciembre al 4 de enero. Actividad navideña para niños. [Turismo de Granada](https://www.turgranada.es/es/eventos/cartero-real-navidad-2025)
+- **Cartero Real Navidad 2026** - ciudad de Granada, desde hoy hasta el 4 de enero. Programa navideño del «Cartero Real». Horarios y precios no indicados. [TurGranada](https://www.turgranada.es/es/eventos/cartero-real-navidad-2025)
+- **Tormenta de Otoño** - Granada, una única fecha, hoy. La ficha no ofrece más detalles. [TurGranada](https://www.turgranada.es/es/eventos/tormenta-de-oto%C3%B1o)
 
-**Durante toda la semana (en curso)**
-- **Mercados Navideños de Granada** - Granada, hasta el 6 de enero. [Turismo de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
-- **Videomapping navideño** - Granada, hasta el 6 de enero. [Turismo de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
-- **Ruta de Belenes 2026-2027** - Granada, hasta el 5 de enero. Itinerario de belenes. [Turismo de Granada](https://www.turgranada.es/es/eventos/ruta-de-belenes-2026)
-- **Inverland Navidad 2026** - Granada, hasta el 7 de enero. [Turismo de Granada](https://www.turgranada.es/es/eventos/inverland-navidad-2025)
-- **Programación navideña de Granada** - fechas, horarios y lugares de las actividades festivas de la ciudad. [Ahora Granada](https://www.ahoragranada.com/noticias/toda-la-programacion-esta-navidad-en-granada/)
-
-**Este fin de semana (19 y 20 de diciembre, según Granada Digital)**
-- **LibroFest** - Jardines del Triunfo, entrada gratuita. Festival literario con 60 autores y una programación multidisciplinar. [Granada Digital](https://www.granadadigital.es/librofest-granada-60-autores-programacion/)
+**Durante toda la semana** (horarios y precios no indicados)
+- **Mercados Navideños de Granada** - ciudad de Granada, hasta el 6 de enero. Mercadillos de Navidad. [TurGranada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
+- **Videomapping navideño** - ciudad de Granada, hasta el 6 de enero. Proyección de videomapping con motivos navideños. [TurGranada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
+- **Inverland Navidad 2026** - ciudad de Granada, hasta el 7 de enero. Atracción de temporada. [TurGranada](https://www.turgranada.es/es/eventos/inverland-navidad-2025)
+- **Ruta de Belenes 2026-2027** - ciudad de Granada, hasta el 5 de enero. Recorrido por belenes. [TurGranada](https://www.turgranada.es/es/eventos/ruta-de-belenes-2026)
+- **Mercado Tradicional Belenes** - ciudad de Granada, hasta el 6 de enero. Mercado tradicional de figuras de belén. [TurGranada](https://www.turgranada.es/es/eventos/mercado-tradicional-belenes)
+- **Circuito de Navidad 2026 Diputación de Granada** - provincia, hasta el 30 de diciembre. Circuito provincial de actividades navideñas. [TurGranada](https://www.turgranada.es/es/eventos/circuito-de-navidad-2026-diputaci%C3%B3n-de-granada)
+- **Programación de Navidad en Motril** - Motril, hasta el 31 de diciembre. Programación navideña del municipio. [TurGranada](https://www.turgranada.es/es/eventos/programaci%C3%B3n-de-navidad-2026-2027-en-motril)
+- **Navidad en Lanjarón** - Lanjarón, hasta el 5 de enero. [TurGranada](https://www.turgranada.es/es/eventos/navidad-en-lanjar%C3%B3n)
+- **Belén Monumental de La Zubia** - La Zubia, hasta el 6 de enero. [TurGranada](https://www.turgranada.es/es/eventos/bel%C3%A9n-monumental-de-la-zubia)
 
 ## Noticias locales
 
-- **Continúa la huelga del Metro de Granada** - Los trabajadores rechazaron el lunes, en asamblea, un preacuerdo con la operadora Avanza. La empresa considera agotada la fase actual de negociación. [Granada Digital](https://www.granadadigital.es/metro-granada-mantiene-huelga-avanza/) / [Ahora Granada](https://www.ahoragranada.com/noticias/trabajadores-del-metro-de-granada-seguiran-con-los-paros-al-rechazar-un-preacuerdo-entre-el-comite-y-la-empresa/)
-- **Los guías denuncian insultos y amenazas en el Albaicín** - Los guías turísticos aseguran que los abusos se han normalizado, tras la agresión a una guía. [Granada Digital](https://www.granadadigital.es/guias-granada-insultos-amenazas-albaicin/)
-- **El Ayuntamiento negocia la compra de los Multicines Centro** - El Consistorio mantiene conversaciones para adquirir el complejo de cines y convertirlo en un espacio cultural polivalente con capacidad para hasta 1.800 personas, como proyecto de legado de Granada 2031. [Granada Digital](https://www.granadadigital.es/ayuntamiento-granada-negocia-compra-multicines-centro/)
-- **Se abren los nuevos viales de Los Mondragones** - Los 90.000 m² de nuevos viales conectan los barrios de Doctores y La Cruz. La zona contempla 595 viviendas, 402 de ellas protegidas. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-abre-los-nuevos-viales-de-los-mondragones-para-conectar-los-barrios-doctores-y-la-cruz/)
-- **Hallan una granada de mortero en una vivienda del centro de Granada** - Los artificieros retiraron el proyectil de un inmueble recién comprado para su análisis y neutralización. [Ahora Granada](https://www.ahoragranada.com/noticias/retiran-una-granada-de-mortero-hallada-en-una-vivienda-recien-adquirida-en-el-centro-de-la-capital/)
-- **Debate sobre la presión turística** - Granada Digital compara las medidas que aplican otras ciudades para frenar la presión turística, mientras continúa el debate en la propia Granada. [Granada Digital](https://www.granadadigital.es/medidas-ciudades-presion-turistica/)
-- **Premios Galatino** - La federación provincial de hostelería y turismo distinguió al Hotel Santos Saray, al Grupo Carmela y a Conde de Benalúa. [Granada Digital](https://www.granadadigital.es/premios-galatino-reconocen-trayectorias-quilates-futuro-sector/)
-- **Churriana de la Vega, designada Ciudad Amiga de la Infancia por Unicef** - El municipio se compromete a desarrollar durante cuatro años una serie de acciones en el marco de su plan municipal. [Ahora Granada](https://www.ahoragranada.com/noticias/churriana-de-la-vega-designada-como-ciudad-amiga-de-la-infancia-de-unicef/)
+- **La Policía desmantela seis plantaciones de marihuana en el norte de Granada** - Los agentes hallaron casi 2.000 plantas en seis pisos con enganches ilegales a la luz. Una mujer ha sido detenida y la operación sigue abierta. Canal Sur informa de un dispositivo más amplio, con 22 registros, armas incautadas y al menos cinco detenidos. [Ahora Granada](https://www.ahoragranada.com/noticias/desmanteladas-casi-2-000-plantas-de-marihuana-en-seis-pisos-de-granada-con-enganches-ilegales/) / [Canal Sur](https://www.canalsur.es/noticias/andalucia/granada/golpe-trafico-armas-marihuana-granada_1_1461468.html)
+- **Continúan las huelgas en el Metro de Granada** - La plantilla ha rechazado el preacuerdo alcanzado entre el comité de empresa y la compañía, por lo que los paros parciales siguen adelante. Se prolongan durante seis días consecutivos, hasta el sábado. [Ahora Granada](https://www.ahoragranada.com/noticias/trabajadores-del-metro-de-granada-seguiran-con-los-paros-al-rechazar-un-preacuerdo-entre-el-comite-y-la-empresa/)
+- **La alta velocidad a Madrid y Sevilla vuelve el jueves** - Renfe restablecerá el AVE entre Granada y Madrid, con 42 servicios semanales en ambos sentidos y los billetes ya a la venta. [Ahora Granada](https://www.ahoragranada.com/noticias/renfe-restablecera-este-jueves-el-ave-entre-granada-y-madrid/)
+- **Agredido un guía turístico en el Albaicín** - Miguel Campos, presidente de los guías turísticos de Granada, ha asegurado que acepta las disculpas, pero que no retirará la denuncia. CCOO ha pedido «replantear» el modelo turístico de la ciudad. [Canal Sur](https://www.canalsur.es/noticias/despierta-andalucia/miguel-campos-guia-turistico-agredido_1_1461333.html) / [Ahora Granada](https://www.ahoragranada.com/noticias/ccoo-llama-a-replantear-el-modelo-turistico-de-granada-tras-la-agresion-a-un-guia/)
+- **La plantilla del Ayuntamiento exige la dimisión del concejal de Recursos Humanos** - La Junta de Personal del Ayuntamiento de Granada alega la falta de plantilla municipal. [Motril Digital](https://www.motrildigital.news/la-junta-de-personal-del-ayuntamiento-de-granada-exige-la-dimision-del-concejal-de-recursos-humanos-por-la-falta-de-plantilla-municipal)
+- **Hallada en Orce una fortificación de la Edad del Bronce** - Las excavaciones han sacado a la luz una muralla de 4.500 años de antigüedad, de unos 45 metros de longitud, y una vivienda con enterramientos infantiles. Se retoman las excavaciones de la Universidad de Granada en el Cerro de la Virgen. [Motril Digital](https://www.motrildigital.news/granada-orce-desentierra-un-tesoro-de-hace-4-500-anos-aparece-una-muralla-prehistorica-de-45-metros-y-una-vivienda-con-enterramientos-infantiles)
+- **La Junta concede 5,17 millones de euros a 109 municipios granadinos** - El dinero se destinará a reparar los daños causados por las borrascas. [Motril Digital](https://www.motrildigital.news/la-junta-concede-517-millones-de-euros-a-109-municipios-de-granada-para-reparar-los-danos-de-las-borrascas)
+- **Granada plantará 1.518 árboles este invierno** - La campaña abarca los ocho distritos, se prolongará hasta marzo de 2027 y cuenta con un presupuesto superior a los 200.000 euros. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-plantara-1-518-arboles-en-sus-ocho-distritos-durante-el-invierno/)
 
 ## Noticias nacionales
 
-- **Conversaciones sobre el traspaso de poderes** - El presidente del Gobierno, Sánchez, y el líder de la oposición, Feijóo, se reunieron para tratar el traspaso de poderes. Según se informa, el probable próximo presidente estaría integrando a la extrema derecha en el proceso de transición. [The Local](https://www.thelocal.es/20261214/sanchez-and-feijoo-meet-to-discuss-power-handover-in-spain)
-- **La inmigración, escollo para el nuevo Gobierno** - Se señala la inmigración como fuente de fricciones en la formación del Gobierno. [The Local](https://www.thelocal.es/20261214/immigration-emerges-as-stumbling-block-for-spains-new-government)
-- **Feijóo afronta semanas de negociación con Vox** - Según Infobae, dispone de poco margen de maniobra de cara a una votación del presupuesto de la UE en enero. [Infobae](https://www.infobae.com/espana/2026/12/15/pesadilla-antes-de-navidad-para-feijoo-el-lider-del-pp-tiene-semanas-para-negociar-con-vox-y-26-lideres-europeos-tres-presupuestos/)
-- **Subida de las pensiones en 2027** - El Gobierno en funciones aprobará el incremento, según elDiario.es. El titular y la URL indican días distintos. [elDiario.es](https://www.eldiario.es/economia/gobierno-funciones-aprobara-martes-subida-pensiones-2027_1_13734049.html) / [Infobae breakdown](https://www.infobae.com/espana/2026/12/15/asi-quedan-las-pensiones-de-2027-tras-la-subida-del-gobierno-de-las-no-contributivas-a-las-de-jubilacion-y-el-ingreso-minimo-vital/)
-- **Ciberataque a Redsys** - Un ataque a la plataforma de pagos el 30 de noviembre habría expuesto los datos de unas 500.000 tarjetas bancarias. [Infobae](https://www.infobae.com/espana/2026/12/15/un-ciberataque-a-redsys-expuso-los-datos-de-500000-tarjetas-bancarias-el-pasado-30-de-noviembre/)
-- **El Supremo endurece los requisitos para la nacionalidad de los sefardíes** - La sentencia dificulta que los descendientes de judíos sefardíes obtengan la nacionalidad española. [elDiario.es](https://www.eldiario.es/politica/supremo-endurece-requisitos-descendientes-sefardies-obtengan-nacionalidad-espanola_1_13734802.html)
+- **Condenado a 12 años de cárcel el exministro del Interior en el caso Kitchen** - La Audiencia Nacional ha condenado a Jorge Fernández Díaz. Según Público, la sentencia señala a Rajoy y Cospedal en una operación para proteger a la cúpula del PP. [elDiario.es](https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html) / [Público](https://www.publico.es/politica/tribunales/sentencia-kitchen-senala-rajoy-cospedal-acreditar-operacion-proteger-cupula-pp.html)
+- **Ciberataque a la infraestructura de pagos de Redsys e Indra** - Según se informa, hay unas 500.000 tarjetas bancarias afectadas. Indra investiga si se han sustraído datos sensibles. [The Local](https://www.thelocal.es/20261215/what-to-know-about-the-cyberattack-affecting-500000-bank-cards-in-spain) / [Infobae](https://www.infobae.com/espana/2026/12/15/indra-sufre-un-ciberataque-que-paraliza-su-infraestructura-de-pagos-e-investiga-si-se-han-extraido-informacion-sensible/)
+- **Los trenes de alta velocidad Madrid-Andalucía vuelven a circular el jueves** - La línea Madrid-Sevilla reabre tras el accidente mortal cerca de Urda. [elDiario.es](https://www.eldiario.es/economia/trenes-alta-velocidad-madrid-andalucia-volveran-circular-jueves-17-diciembre_1_13736759.html)
+- **Las pensiones subirán un 3,5 % en 2027** - También aumentan las pensiones mínimas y no contributivas y el IMV. [elDiario.es](https://www.eldiario.es/economia/pensiones-subiran-3-5-2027-aumentan-minimas-no-contributivas-imv_1_13736640.html)
+- **El Tribunal Constitucional suspende la ley madrileña del «concebido no nacido»** - La suspensión llega tras el recurso del Gobierno central. [Público](https://www.publico.es/politica/tribunales/constitucional-suspende-ley-concebido-nacido-ayuso-recurso-gobierno.html)
+- **Las huelgas en los aeropuertos amenazan los viajes navideños** - The Local recoge los distintos paros convocados en aeropuertos españoles. [The Local](https://www.thelocal.es/20261215/the-different-airport-strikes-that-will-disrupt-christmas-travel-in-spain)
 
 ## Conviene saber
 
-- **Cambio de tiempo:** la AEMET avisa de la llegada de un frente a partir del miércoles que dejará lluvias en varias zonas de España. [Infobae](https://www.infobae.com/espana/2026/12/15/la-aemet-avisa-de-un-cambio-de-tiempo-a-partir-del-miercoles-la-llegada-de-un-frente-dejara-lluvias-en-estas-zonas-de-espana/)
-- **Zonas de bajas emisiones:** la normativa cambia en 2027. [The Local](https://www.thelocal.es/20261214/zbe-the-changes-to-low-emission-zones-in-spain-in-2027)
-- **Ferrocarril:** The Local informa de incertidumbre sobre la reapertura de la línea de alta velocidad Madrid-Andalucía. [The Local](https://www.thelocal.es/20261215/today-in-spain-a-roundup-of-the-latest-news-on-tuesday-109)
-- **Controles de tráfico:** la Policía Local de Pinos Puente realiza esta semana controles de alcohol y drogas. [Ahora Granada](https://www.ahoragranada.com/noticias/la-policia-local-de-pinos-puente-se-suma-a-la-campana-de-control-de-alcohol-y-drogas-esta-semana/)
+- Los paros parciales del Metro de Granada se prolongan hasta el sábado 19 de diciembre, así que conviene salir con tiempo de sobra.
+- El AVE a Madrid se reanuda el jueves 17 de diciembre. Consulte los horarios concretos en Renfe.
+- Las cuotas de los autónomos de 2026 se prorrogarán a 2027, según Infobae. [Infobae](https://www.infobae.com/espana/2026/12/15/ultima-hora-para-los-autonomos-el-gobierno-prorroga-las-cuotas-de-2026-a-2027/)
+- Los bancos vigilan las tarjetas potencialmente afectadas por el ataque a Redsys. [Público](https://www.publico.es/economia/banca-vigila-monitoriza-tarjetas-potencialmente-afectadas-ciberataque-redsys.html)
