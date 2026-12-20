@@ -5,48 +5,45 @@ lang: es
 
 [English](/) | **Español**
 
-# Resumen de Granada - sábado 19 de diciembre de 2026
+# Resumen de Granada - domingo 20 de diciembre de 2026
 
-**De un vistazo:** Se prevé lluvia durante todo el día en Granada, con una máxima de 16 °C y una mínima de 5 °C, según la AEMET. Un aviso amarillo por viento afecta a tres comarcas granadinas y se esperan nuevas nevadas en Sierra Nevada hasta el lunes. La DGT mantiene su operación especial de tráfico de Navidad hasta el 6 de enero.
+**De un vistazo:** Lluvia y nubes en Granada, con máxima de 11 °C y mínima de 3 °C. La AEMET mantiene un aviso amarillo por nevadas en la cuenca del Genil, con cota de nieve en torno a los 1.300-1.800 m. Sierra Nevada permanece cerrada por el temporal y hay aviso naranja por fenómenos costeros (oleaje) en Andalucía oriental.
 
 ## Próximos eventos
-Los horarios y precios de los eventos no figuraban en los listados consultados.
 
-**Sábado 19 de diciembre**
-- **El sastrecillo valiente (Títeres Etcétera)** - Granada, del 19 de diciembre al 3 de enero. Espectáculo de títeres para niños. Horario y precio no indicados. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/el-sastrecillo-valiente-c%C3%ADa-t%C3%ADteres-etc%C3%A9tera)
+**Hoy, domingo 20 de diciembre**
+- **Granada CF - CD Castellón (LaLiga Hypermotion, jornada 19)** - Estadio Municipal de Castalia. La hora del partido no está confirmada: las fuentes discrepan y lo más probable es que sea a las 21:00 h. Es el último partido liguero del Granada en 2026. [Granada Digital](https://www.granadadigital.es/granada-golpe-final-castellon-previa/)
+- **Covirán Granada - Menorca (baloncesto, Primera FEB)** - Palacio de Deportes. Hora sin confirmar. El conjunto local aspira a mantenerse en la lucha por los *playoffs*. [Granada Digital](https://www.granadadigital.es/previa-coviran-granada-talis-mernoca-feb-12/)
 
-**A lo largo de la semana (programación navideña en curso)**
-- **Mercados Navideños de Granada** - Granada, hasta el 6 de enero. Mercadillos de temporada. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
-- **Videomapping navideño** - Granada, hasta el 6 de enero. Espectáculo de luces navideñas basado en proyecciones. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
-- **Ruta de Belenes 2026-2027** - Granada, hasta el 5 de enero. Recorrido por belenes y nacimientos. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/ruta-de-belenes-2026)
-- **Cartero Real Navidad 2026** - Granada, hasta el 3 de enero. Actividad navideña con el cartero real. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/cartero-real-navidad-2025)
-- **Belén Monumental de La Zubia** - La Zubia, hasta el 6 de enero. Gran belén expuesto al público. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/bel%C3%A9n-monumental-de-la-zubia)
-- **Programaciones navideñas en la provincia** - Lanjarón, Monachil, Güéjar Sierra, Alhama de Granada y Motril ofrecen agendas festivas que se prolongan hasta enero. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/programaci%C3%B3n-de-navidad-2026-2027-en-motril)
-- **Actividades navideñas en el área metropolitana** - Ahora Granada ha recopilado las programaciones de los municipios del entorno de la capital. [Ahora Granada](https://www.ahoragranada.com/noticias/todas-las-actividades-programadas-por-navidad-en-los-pueblos-del-area-metropolitana-de-granada/)
-- **Programación navideña de la ciudad** - listado completo de eventos en Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/toda-la-programacion-esta-navidad-en-granada/)
+**A lo largo de la semana**
+- **Mercados Navideños de Granada** - centro de la ciudad, hasta el 6 de enero. [Turismo de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
+- **Videomapping navideño** - Granada, hasta el 7 de enero. [Turismo de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
+- **Ruta de Belenes 2026-2027** - recorrido por los belenes de la ciudad, hasta el 5 de enero. [Turismo de Granada](https://www.turgranada.es/es/eventos/ruta-de-belenes-2026)
+- **Cartero Real Navidad 2026** - hasta el 3 de enero. [Turismo de Granada](https://www.turgranada.es/es/eventos/cartero-real-navidad-2025)
+- **El sastrecillo valiente (Cía Títeres Etcétera)** - espectáculo de títeres para niños, del 19 de diciembre al 3 de enero. No se indican lugar ni horarios. [Turismo de Granada](https://www.turgranada.es/es/eventos/el-sastrecillo-valiente-c%C3%ADa-t%C3%ADteres-etc%C3%A9tera)
+- **Navidad en Lanjarón** - Lanjarón, hasta el 5 de enero. [Turismo de Granada](https://www.turgranada.es/es/eventos/navidad-en-lanjar%C3%B3n)
 
 ## Noticias locales
-- **La Policía desarticula una organización criminal en Granada** - La Policía ha detenido a 13 personas en una operación con más de 200 agentes y 15 registros en Pinos Puente, Cájar y Atarfe. El grupo presuntamente planeaba un asesinato. [Granada Digital](https://www.granadadigital.es/organizacion-criminal-granada-asesinato/)
-- **Hallan 10.500 plantas de cannabis en Pinos Puente** - La Guardia Civil descubrió las plantas en 35 viviendas destinadas a la producción de droga. Tres personas han pasado a disposición judicial. [Granada Digital](https://www.granadadigital.es/marihuana-narcoviviendas-pinos-puente/)
-- **Las multas de la Zona de Bajas Emisiones superan las 55.000** - La ZBE ha recaudado 2,3 millones de euros, según los concejales de la oposición. [Granada Digital](https://www.granadadigital.es/zbe-granada-55000-multas-recaudacion/)
-- **El Plan Especial del Albaicín recibirá la aprobación inicial** - Tras nueve años de tramitación, la aprobación inicial está prevista para el 30 de diciembre, a la que seguirá un periodo de información pública. [Granada Digital](https://www.granadadigital.es/granada-plan-especial-albaicin-aprobacion/)
-- **La Junta deja sin financiación los cinco proyectos de excelencia de la UGR** - La Universidad de Granada se muestra sorprendida y en desacuerdo, y espera una nueva convocatoria en enero. [Granada Digital](https://www.granadadigital.es/junta-sin-fondos-proyectos-ugr/)
-- **Armilla aprueba un presupuesto récord de 28 millones de euros para 2027** - El mayor de la historia del municipio. [Granada Digital](https://www.granadadigital.es/presupuesto-armilla-2027-record-historico/)
-- **El puerto de Motril elevará su inversión a 9 millones de euros en 2027** - La autoridad portuaria cerró 2026 con un récord de cruceristas y un 17,3 % más de ingresos. [Granada Digital](https://www.granadadigital.es/puerto-motril-2027-inversion-millonaria/)
-- **El Granada CF pierde 0-6 ante el Athletic Club en la Copa del Rey** - El Granada alineó un equipo plagado de suplentes. [Granada Digital](https://www.granadadigital.es/granada-athletic-club-goleada-copa/)
+
+- **Aviso amarillo por nevadas en Granada y cierre de Sierra Nevada** - Hoy rige un aviso amarillo por posibles nevadas, con un descenso de las temperaturas. Sierra Nevada ha cerrado por el temporal y ofrece la devolución de los forfaits, con hasta 30 cm de nieve previstos en cotas altas. [Ahora Granada](https://www.ahoragranada.com/noticias/sierra-nevada-cierra-por-el-temporal-y-ofrece-devoluciones-de-los-forfaits/)
+- **Aviso naranja por oleaje en el litoral y alerta por nieve en el interior** - elDiario.es informa de un aviso naranja por oleaje en Andalucía oriental y de un aviso amarillo por nieve en Granada y Jaén. [elDiario.es](https://www.eldiario.es/andalucia/el_tiempo/aviso-naranja-domingo-oleaje-andalucia-oriental-amarillo-nieve-granada-jaen_1_13748729.html)
+- **El plan especial del Albaicín, listo para su aprobación tras nueve años** - El Ayuntamiento prepara la sustitución del obsoleto plan urbanístico del Albaicín, que ya no refleja un barrio transformado por el turismo. [Granada Digital](https://www.granadadigital.es/granada-plan-especial-albaicin-aprobacion/)
+- **Granada, elegida Capital Europea de la Cultura 2031** - elDiario.es informa de que la ciudad se ha alzado con la designación. [elDiario.es](https://www.eldiario.es/andalucia/granada/granada-impone-sera-capital-cultura-europea-2031_1_13714089.html)
+- **El Consorcio de Seguros ha abonado 167 millones por los terremotos de Granada** - Prevé que el coste total supere los 269 millones. [Ahora Granada](https://www.ahoragranada.com/noticias/el-consorcio-de-seguros-abona-167-millones-por-los-terremotos-de-granada-y-preve-un-coste-superior-a-los-269/)
+- **Desarticulada en Granada y Málaga una organización dedicada al tráfico de cannabis y el blanqueo de capitales** - La operación Norrington se saldó con la incautación de unos 318.955 euros en efectivo, el bloqueo de 23 cuentas bancarias y el embargo de bienes por más de 2 millones de euros. [Ahora Granada](https://www.ahoragranada.com/noticias/cae-una-organizacion-criminal-dedicada-al-trafico-de-marihuana-y-blanqueo-de-capitales-en-granada-y-malaga/)
+- **Dos accidentes de tráfico dejan cuatro heridos** - El sábado por la tarde colisionaron un turismo y un camión en Alhama, y un vehículo volcó en la A-92. [Granada Digital](https://www.granadadigital.es/accidentes-granada-cuatro-heridos-carretera/)
+- **La Navidad en Granada, un 4 % más cara que hace un año** - Según Ahora Granada, la subida de precios se está moderando. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-afronta-la-navidad-un-4-mas-cara-que-hace-un-ano-pese-a-ralentizarse-la-subida-de-precios/)
 
 ## Noticias nacionales
-- **España sufre una serie de ciberataques** - Empresas y organismos han sido objetivo de los ataques, entre ellos la plataforma de pagos Redsys y la Agencia Tributaria. [The Local](https://www.thelocal.es/20261218/spain-hit-by-series-of-cyberattacks)
-- **Renfe sufre un ciberataque** - Según parece, se han robado datos personales de clientes. [eldiario.es](https://www.eldiario.es/economia/renfe-sufre-ciberataque-roban-datos-personales-clientes_1_13747644.html)
-- **Hacienda detecta un acceso no autorizado a datos personales** - El artículo detalla qué información pudo haber sido consultada. [Público](https://www.publico.es/sociedad/hacienda-detecta-acceso-autorizado-datos-personales-informacion-podido-consultarse.html)
-- **La Policía registra la sede de Vox en plena investigación por fraude** - El registro se conoció el 17 de diciembre. [The Local](https://www.thelocal.es/20261217/police-search-hq-of-spains-far-right-vox-party-amid-fraud-inquiry)
-- **Operación policial contra el partido de Alvise Pérez** - Tres detenidos por una presunta financiación ilegal. [eldiario.es](https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html)
-- **Mercadona subirá el sueldo a su plantilla un 6,5 %** - El incremento supone unos 1.300 millones de euros. [eldiario.es](https://www.eldiario.es/economia/mercadona-subira-sueldo-plantilla-6-5-ipc-equivalente-1-300-millones-euros_1_13745941.html)
+
+- **Ciberataque contra Renfe** - El operador ferroviario estatal fue objetivo de un ataque el 19 de diciembre, dentro de una serie de ciberataques en España. [The Local](https://www.thelocal.es/20261219/spains-rail-operator-renfe-hit-by-cyberattack)
+- **Un ataque a Redsys pone en riesgo 500.000 tarjetas bancarias** - El ciberataque contra la plataforma de pagos podría afectar a unas medio millón de tarjetas. [The Local](https://www.thelocal.es/20261215/what-to-know-about-the-cyberattack-affecting-500000-bank-cards-in-spain)
+- **Restablecidos los trenes de alta velocidad entre Madrid y Andalucía** - El servicio se reanudó tras una interrupción provocada por el viento. [Granada Digital](https://www.granadadigital.es/interrumpido-trenes-madrid-andalucia-viento/)
+- **Condenado a 12 años de cárcel el exministro del Interior por la operación de espionaje** - La condena se enmarca en el caso Kitchen. [The Local](https://www.thelocal.es/20261216/spains-ex-interior-minister-jailed-for-12-years-over-spying-operation)
+- **La Policía registra la sede de Vox en una investigación por fraude** - El registro tuvo lugar el 17 de diciembre. [The Local](https://www.thelocal.es/20261217/police-search-hq-of-spains-far-right-vox-party-amid-fraud-inquiry)
+- **El PSOE debate la sucesión de Sánchez** - Según elDiario.es, cada vez más líderes territoriales son partidarios de abordar ya un congreso extraordinario del partido. [elDiario.es](https://www.eldiario.es/politica/psoe-discute-sucesion-sanchez-lideres-territoriales-favor-abordar-congreso-extraordinario_1_13746462.html)
 
 ## Conviene saber
-- **Tiempo:** Se esperan lluvias hasta la mañana del lunes, con una mejoría el martes y nuevas precipitaciones el miércoles 23 de diciembre. Nochebuena y Navidad se presentan secas (1-14 °C). La AEMET mantiene además un aviso especial por temporal marítimo, viento, nieve y lluvia. [AEMET](https://www.aemet.es/es/eltiempo/prediccion/municipios/granada-id18087)
-- **Aviso por viento:** Tres comarcas granadinas permanecen hoy en aviso amarillo por fuertes vientos. [Ahora Granada](https://www.ahoragranada.com/noticias/tres-comarcas-de-granada-permaneceran-en-aviso-amarillo-por-fuertes-vientos-este-sabado/)
-- **Sierra Nevada:** Se prevén nuevas nevadas hasta el lunes. [Ahora Granada](https://www.ahoragranada.com/noticias/la-nieve-vuelve-a-sierra-nevada-con-prevision-de-nuevas-precipitaciones-hasta-el-lunes/)
-- **Carreteras:** La DGT prevé casi 600.000 desplazamientos por las carreteras de Granada durante las fiestas navideñas. [Ahora Granada](https://www.ahoragranada.com/noticias/trafico-preve-casi-600-000-desplazamientos-por-las-carreteras-de-granada-durante-las-navidades/) La A-92G sufrirá cortes de tráfico el martes y el miércoles por trabajos de instalación de señalización. [Ahora Granada](https://www.ahoragranada.com/noticias/cortes-trafico-este-martes-y-miercoles-en-la-a92g-por-la-instalacion-de-la-senalizacion-vertical-de-la-gr43/)
-- **Ferrocarril:** Renfe ha restablecido el servicio de AVE entre Granada y Madrid. [Ahora Granada](https://www.ahoragranada.com/noticias/renfe-restablece-el-ave-entre-granada-y-madrid/)
-- **Lotería:** La AECC de Granada advierte de que una de sus participaciones de la Lotería de Navidad lleva el número 75884 en lugar del 75844 reservado. [Ahora Granada](https://www.ahoragranada.com/noticias/la-asociacion-contra-el-cancer-en-granada-avisa-de-un-error-en-un-numero-de-sus-participaciones-de-loteria-de-navidad/)
+
+- **Huelgas en los aeropuertos en Navidad** - Varias huelgas alterarán el tráfico aéreo en España durante las fiestas. [The Local](https://www.thelocal.es/20261215/the-different-airport-strikes-that-will-disrupt-christmas-travel-in-spain)
+- **Previsión del tiempo** - La AEMET anuncia una mínima de 0 °C para el lunes 21, temperaturas más suaves a partir de mitad de semana y entre 17 y 20 °C los días 25 y 26 de diciembre. [AEMET](https://www.aemet.es/es/eltiempo/prediccion/municipios/granada-id18087)

@@ -5,49 +5,46 @@ lang: en
 
 **English** | [Español](/es/)
 
-# Granada Briefing - Saturday 19 December 2026
+# Granada Briefing - Sunday 20 December 2026
 
-**Today at a glance:** Rain is forecast all day in Granada, with a high of 16°C and a low of 5°C, according to AEMET. A yellow wind warning covers three Granada comarcas, and more snow is expected in Sierra Nevada until Monday. A DGT Christmas traffic operation runs until 6 January.
+**Today at a glance:** Rain and cloud in Granada, high 11°C, low 3°C. AEMET has a yellow snow warning for the Genil basin, with snow levels around 1,300-1,800 m. Sierra Nevada is closed because of the storm, and an orange swell warning is in force for eastern Andalucía.
 
 ## Upcoming happenings
-Event times and prices were not published in the listings read.
 
-**Saturday 19 December**
-- **El sastrecillo valiente (Títeres Etcétera)** - Granada, running 19 December to 3 January. Children's puppet show. Time and price not listed. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/el-sastrecillo-valiente-c%C3%ADa-t%C3%ADteres-etc%C3%A9tera)
+**Today, Sunday 20 December**
+- **Granada CF at CD Castellón (LaLiga Hypermotion, round 19)** - Estadio Municipal de Castalia. Kick-off is unconfirmed: sources conflict, and 21:00 is the likeliest. This is Granada's last league match of 2026. [Granada Digital](https://www.granadadigital.es/granada-golpe-final-castellon-previa/)
+- **Covirán Granada v Menorca (basketball, Primera FEB)** - Palacio de Deportes. Time unconfirmed. The home side aims to stay in playoff contention. [Granada Digital](https://www.granadadigital.es/previa-coviran-granada-talis-mernoca-feb-12/)
 
-**Through the week (ongoing Christmas programme)**
-- **Mercados Navideños de Granada** - Granada, to 6 January. Seasonal Christmas markets. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
-- **Videomapping navideño** - Granada, to 6 January. Projection-based Christmas light show. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
-- **Ruta de Belenes 2026-2027** - Granada, to 5 January. Route of nativity scenes. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/ruta-de-belenes-2026)
-- **Cartero Real Navidad 2026** - Granada, to 3 January. Royal Postman Christmas activity. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/cartero-real-navidad-2025)
-- **Belén Monumental de La Zubia** - La Zubia, to 6 January. Large nativity display. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/bel%C3%A9n-monumental-de-la-zubia)
-- **Christmas programmes in the province** - Lanjarón, Monachil, Güéjar Sierra, Alhama de Granada and Motril all run festive agendas into January. [Turismo de la Provincia de Granada](https://www.turgranada.es/es/eventos/programaci%C3%B3n-de-navidad-2026-2027-en-motril)
-- **Metropolitan-area Christmas activities** - Ahora Granada has compiled the programmes of towns around the city. [Ahora Granada](https://www.ahoragranada.com/noticias/todas-las-actividades-programadas-por-navidad-en-los-pueblos-del-area-metropolitana-de-granada/)
-- **City Christmas programme** - full listing of events in Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/toda-la-programacion-esta-navidad-en-granada/)
+**Running through the week**
+- **Mercados Navideños de Granada** - city centre, until 6 January. [Turismo de Granada](https://www.turgranada.es/es/eventos/mercado-navide%C3%B1o-de-granada)
+- **Videomapping navideño** - Granada, until 7 January. [Turismo de Granada](https://www.turgranada.es/es/eventos/videomapping-navide%C3%B1o)
+- **Ruta de Belenes 2026-2027** - nativity scene route, until 5 January. [Turismo de Granada](https://www.turgranada.es/es/eventos/ruta-de-belenes-2026)
+- **Cartero Real Navidad 2026** - until 3 January. [Turismo de Granada](https://www.turgranada.es/es/eventos/cartero-real-navidad-2025)
+- **El sastrecillo valiente (Cía Títeres Etcétera)** - puppet show for children, 19 December to 3 January. Venue and times are not listed. [Turismo de Granada](https://www.turgranada.es/es/eventos/el-sastrecillo-valiente-c%C3%ADa-t%C3%ADteres-etc%C3%A9tera)
+- **Navidad en Lanjarón** - Lanjarón, until 5 January. [Turismo de Granada](https://www.turgranada.es/es/eventos/navidad-en-lanjar%C3%B3n)
 
 ## Local news
-- **Police dismantle criminal organisation in Granada** - Police arrested 13 people in an operation with more than 200 agents, with 15 searches in Pinos Puente, Cájar and Atarfe. The group allegedly planned a killing. [Granada Digital](https://www.granadadigital.es/organizacion-criminal-granada-asesinato/)
-- **10,500 cannabis plants found in Pinos Puente** - The Guardia Civil discovered the plants in 35 homes used for drug production. Three people were placed at judicial disposal. [Granada Digital](https://www.granadadigital.es/marihuana-narcoviviendas-pinos-puente/)
-- **Low Emission Zone fines pass 55,000** - The ZBE has raised €2.3 million, according to opposition councillors. [Granada Digital](https://www.granadadigital.es/zbe-granada-55000-multas-recaudacion/)
-- **Albaicín Special Plan to get initial approval** - After nine years of processing, initial approval is scheduled for 30 December, followed by public consultation. [Granada Digital](https://www.granadadigital.es/granada-plan-especial-albaicin-aprobacion/)
-- **Junta leaves UGR's five excellence projects unfunded** - The University of Granada says it is surprised and disagrees, and expects a new call in January. [Granada Digital](https://www.granadadigital.es/junta-sin-fondos-proyectos-ugr/)
-- **Armilla approves record €28 million budget for 2027** - The largest in the municipality's history. [Granada Digital](https://www.granadadigital.es/presupuesto-armilla-2027-record-historico/)
-- **Motril port to raise investment to €9 million in 2027** - The port authority closed 2026 with record cruise passengers and 17.3% more income. [Granada Digital](https://www.granadadigital.es/puerto-motril-2027-inversion-millonaria/)
-- **Granada CF lose 0-6 to Athletic Club in Copa del Rey** - Granada fielded a largely reserve side. [Granada Digital](https://www.granadadigital.es/granada-athletic-club-goleada-copa/)
+
+- **Yellow snow warning for Granada, Sierra Nevada shut** - A yellow warning for possible snow is in force today as temperatures drop. Sierra Nevada has closed because of the storm and is offering ski-pass refunds, with up to 30 cm expected at altitude. [Ahora Granada](https://www.ahoragranada.com/noticias/sierra-nevada-cierra-por-el-temporal-y-ofrece-devoluciones-de-los-forfaits/)
+- **Orange swell warning on the coast, snow alert inland** - elDiario.es reports an orange warning for swell in eastern Andalucía and a yellow snow warning for Granada and Jaén. [elDiario.es](https://www.eldiario.es/andalucia/el_tiempo/aviso-naranja-domingo-oleaje-andalucia-oriental-amarillo-nieve-granada-jaen_1_13748729.html)
+- **Albaicín special plan set for approval after nine years** - The council is preparing to replace the Albaicín's outdated urban plan, which no longer reflects a neighbourhood reshaped by tourism. [Granada Digital](https://www.granadadigital.es/granada-plan-especial-albaicin-aprobacion/)
+- **Granada chosen as European Capital of Culture 2031** - elDiario.es reports the city has won the designation. [elDiario.es](https://www.eldiario.es/andalucia/granada/granada-impone-sera-capital-cultura-europea-2031_1_13714089.html)
+- **Insurance Consortium has paid €167m for Granada earthquakes** - It expects the total cost to exceed €269m. [Ahora Granada](https://www.ahoragranada.com/noticias/el-consorcio-de-seguros-abona-167-millones-por-los-terremotos-de-granada-y-preve-un-coste-superior-a-los-269/)
+- **Cannabis-trafficking and money-laundering ring dismantled in Granada and Málaga** - Operation Norrington seized about €318,955 in cash, froze 23 bank accounts and attached more than €2m in assets. [Ahora Granada](https://www.ahoragranada.com/noticias/cae-una-organizacion-criminal-dedicada-al-trafico-de-marihuana-y-blanqueo-de-capitales-en-granada-y-malaga/)
+- **Two road accidents leave four injured** - On Saturday afternoon a car and a truck collided in Alhama, and a vehicle rolled over on the A-92. [Granada Digital](https://www.granadadigital.es/accidentes-granada-cuatro-heridos-carretera/)
+- **Christmas in Granada about 4% dearer than a year ago** - Price rises are slowing, according to Ahora Granada. [Ahora Granada](https://www.ahoragranada.com/noticias/granada-afronta-la-navidad-un-4-mas-cara-que-hace-un-ano-pese-a-ralentizarse-la-subida-de-precios/)
 
 ## National news
-- **Spain hit by series of cyberattacks** - Companies and agencies have been targeted, including payment platform Redsys and the tax authority. [The Local](https://www.thelocal.es/20261218/spain-hit-by-series-of-cyberattacks)
-- **Renfe suffers cyberattack** - Customer personal data was reportedly stolen. [eldiario.es](https://www.eldiario.es/economia/renfe-sufre-ciberataque-roban-datos-personales-clientes_1_13747644.html)
-- **Hacienda detects unauthorised access to personal data** - The article sets out what information may have been viewed. [Público](https://www.publico.es/sociedad/hacienda-detecta-acceso-autorizado-datos-personales-informacion-podido-consultarse.html)
-- **Police search Vox headquarters amid fraud inquiry** - The search was reported on 17 December. [The Local](https://www.thelocal.es/20261217/police-search-hq-of-spains-far-right-vox-party-amid-fraud-inquiry)
-- **Police operation against Alvise Pérez's party** - Three arrests over alleged illegal financing. [eldiario.es](https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html)
-- **Mercadona to raise staff pay by 6.5%** - The increase is worth about €1.3 billion. [eldiario.es](https://www.eldiario.es/economia/mercadona-subira-sueldo-plantilla-6-5-ipc-equivalente-1-300-millones-euros_1_13745941.html)
+
+- **Renfe hit by cyberattack** - The state rail operator was targeted on 19 December, part of a series of cyberattacks in Spain. [The Local](https://www.thelocal.es/20261219/spains-rail-operator-renfe-hit-by-cyberattack)
+- **Attack on Redsys puts 500,000 bank cards at risk** - A cyberattack on the payment platform may affect around half a million cards. [The Local](https://www.thelocal.es/20261215/what-to-know-about-the-cyberattack-affecting-500000-bank-cards-in-spain)
+- **High-speed trains between Madrid and Andalucía restored** - Service resumed after an interruption linked to wind. [Granada Digital](https://www.granadadigital.es/interrumpido-trenes-madrid-andalucia-viento/)
+- **Ex-interior minister jailed for 12 years over spying operation** - The sentence relates to the Kitchen case. [The Local](https://www.thelocal.es/20261216/spains-ex-interior-minister-jailed-for-12-years-over-spying-operation)
+- **Police search Vox headquarters in fraud inquiry** - The search took place on 17 December. [The Local](https://www.thelocal.es/20261217/police-search-hq-of-spains-far-right-vox-party-amid-fraud-inquiry)
+- **PSOE debates Sánchez succession** - More regional leaders favour tackling an extraordinary party congress now, according to elDiario.es. [elDiario.es](https://www.eldiario.es/politica/psoe-discute-sucesion-sanchez-lideres-territoriales-favor-abordar-congreso-extraordinario_1_13746462.html)
 
 ## Good to know
-- **Weather:** Rain is forecast through Monday morning, easing on Tuesday, with more rain on Wednesday 23 December. Christmas Eve and Christmas Day are forecast dry (1-14°C). AEMET also has a special warning for maritime storm, wind, snow and rain. [AEMET](https://www.aemet.es/es/eltiempo/prediccion/municipios/granada-id18087)
-- **Wind warning:** Three Granada comarcas are under a yellow wind warning today. [Ahora Granada](https://www.ahoragranada.com/noticias/tres-comarcas-de-granada-permaneceran-en-aviso-amarillo-por-fuertes-vientos-este-sabado/)
-- **Sierra Nevada:** New snow is forecast until Monday. [Ahora Granada](https://www.ahoragranada.com/noticias/la-nieve-vuelve-a-sierra-nevada-con-prevision-de-nuevas-precipitaciones-hasta-el-lunes/)
-- **Roads:** DGT expects almost 600,000 trips on Granada's roads over Christmas. [Ahora Granada](https://www.ahoragranada.com/noticias/trafico-preve-casi-600-000-desplazamientos-por-las-carreteras-de-granada-durante-las-navidades/) The A-92G will see traffic cuts on Tuesday and Wednesday for signage work. [Ahora Granada](https://www.ahoragranada.com/noticias/cortes-trafico-este-martes-y-miercoles-en-la-a92g-por-la-instalacion-de-la-senalizacion-vertical-de-la-gr43/)
-- **Rail:** Renfe has restored the Granada-Madrid AVE service. [Ahora Granada](https://www.ahoragranada.com/noticias/renfe-restablece-el-ave-entre-granada-y-madrid/)
-- **Lottery:** AECC Granada warns that one of its Christmas Lottery tickets carries number 75884 instead of the reserved 75844. [Ahora Granada](https://www.ahoragranada.com/noticias/la-asociacion-contra-el-cancer-en-granada-avisa-de-un-error-en-un-numero-de-sus-participaciones-de-loteria-de-navidad/)
+
+- **Christmas airport strikes** - Several strikes are due to disrupt air travel in Spain over the holidays. [The Local](https://www.thelocal.es/20261215/the-different-airport-strikes-that-will-disrupt-christmas-travel-in-spain)
+- **Forecast** - AEMET shows a low of 0°C on Monday 21, milder weather from midweek, and 17-20°C by 25-26 December. [AEMET](https://www.aemet.es/es/eltiempo/prediccion/municipios/granada-id18087)
 
